@@ -1,0 +1,25 @@
+{
+  "task": "push_T",
+  "seed": 0,
+  "layout": 0,
+  "elapsed_ms": 71861,
+  "exit": "DONE",
+  "clock": "request",
+  "final": {
+    "event": "final",
+    "run_id": "ten-fpush",
+    "utc_ms": 1797362252141,
+    "steps": 303,
+    "step_limit": 600,
+    "end_flag": true,
+    "valid": true,
+    "success": true,
+    "score": 1.0,
+    "reason": "success"
+  },
+  "timing": {
+    "present_ms": 1797362144377,
+    "end_ms": 1797362251523,
+    "request_ms": 1797362179662
+  }
+}

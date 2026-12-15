@@ -1,0 +1,24 @@
+{
+  "task": "deposit_coin",
+  "seed": 0,
+  "layout": 0,
+  "elapsed_ms": 82538,
+  "exit": "STOP",
+  "clock": "present",
+  "final": {
+    "event": "final",
+    "run_id": "ten-coin2",
+    "utc_ms": 1797358638461,
+    "steps": 300,
+    "step_limit": 300,
+    "end_flag": true,
+    "valid": true,
+    "success": false,
+    "score": 0.2,
+    "reason": "step_limit"
+  },
+  "timing": {
+    "present_ms": 1797358555180,
+    "end_ms": 1797358637718
+  }
+}

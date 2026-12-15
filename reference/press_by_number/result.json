@@ -1,0 +1,25 @@
+{
+  "task": "press_by_number",
+  "seed": 0,
+  "layout": 0,
+  "elapsed_ms": 67866,
+  "exit": "DONE",
+  "clock": "request",
+  "final": {
+    "event": "final",
+    "run_id": "isaac-e1",
+    "utc_ms": 1797354744374,
+    "steps": 570,
+    "step_limit": 700,
+    "end_flag": true,
+    "valid": true,
+    "success": true,
+    "score": 1.0,
+    "reason": "success"
+  },
+  "timing": {
+    "present_ms": 1797354650638,
+    "end_ms": 1797354743621,
+    "request_ms": 1797354675755
+  }
+}

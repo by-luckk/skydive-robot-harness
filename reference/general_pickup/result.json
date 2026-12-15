@@ -1,0 +1,25 @@
+{
+  "task": "general_pickup",
+  "seed": 0,
+  "layout": 0,
+  "elapsed_ms": 30355,
+  "exit": "DONE",
+  "clock": "request",
+  "final": {
+    "event": "final",
+    "run_id": "ten-rgrab",
+    "utc_ms": 1797362530390,
+    "steps": 130,
+    "step_limit": 200,
+    "end_flag": true,
+    "valid": true,
+    "success": true,
+    "score": 1.0,
+    "reason": "success"
+  },
+  "timing": {
+    "present_ms": 1797362470972,
+    "end_ms": 1797362529775,
+    "request_ms": 1797362499420
+  }
+}

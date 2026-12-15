@@ -1,0 +1,24 @@
+{
+  "task": "swap_blocks",
+  "seed": 0,
+  "layout": 0,
+  "elapsed_ms": 63527,
+  "exit": "DONE",
+  "clock": "present",
+  "final": {
+    "event": "final",
+    "run_id": "ten-swap2",
+    "utc_ms": 1797358555672,
+    "steps": 470,
+    "step_limit": 700,
+    "end_flag": true,
+    "valid": true,
+    "success": true,
+    "score": 1.0,
+    "reason": "success"
+  },
+  "timing": {
+    "present_ms": 1797358491401,
+    "end_ms": 1797358554928
+  }
+}

@@ -1,0 +1,11 @@
+task,profile,replay_run_id,valid,success,score,steps,step_limit,reason
+general_pickup,v1,replay-general_pickup-3e8b2c8ff4,True,True,1.0,130,200,success
+stack_blocks,v1,replay-stack_blocks-86cc83c28f,True,True,1.0,381,550,success
+press_by_number,v3,replay-press_by_number-86bd691128,True,True,1.0,570,700,success
+stack_bowls,v6,replay-stack_bowls-21cbefb0be,True,True,1.0,460,800,success
+hang_mugs,v6,replay-hang_mugs-cd0f4a325f,True,False,0.15,800,800,step_limit
+deposit_coin,v7,replay-deposit_coin-12820d988c,True,False,0.2,300,300,step_limit
+push_T,v8,replay-push_T-ea056ff335,True,True,1.0,303,600,success
+swap_blocks,v7,replay-swap_blocks-588821313a,True,True,1.0,470,700,success
+insert_tubes,v8,replay-insert_tubes-5c4daeeafb,True,True,1.0,459,500,success
+put_bottles_into_dustbin,v8,replay-put_bottles_into_dustbin-5554237ef9,True,False,0.0,642,700,policy_eof

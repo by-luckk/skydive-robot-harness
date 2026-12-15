@@ -1,0 +1,25 @@
+{
+  "task": "put_bottles_into_dustbin",
+  "seed": 0,
+  "layout": 0,
+  "elapsed_ms": 140694,
+  "exit": "STOP",
+  "clock": "request",
+  "final": {
+    "event": "final",
+    "run_id": "ten-rebin16",
+    "utc_ms": 1797363353937,
+    "steps": 642,
+    "step_limit": 700,
+    "end_flag": true,
+    "valid": true,
+    "success": false,
+    "score": 0.0,
+    "reason": "policy_eof"
+  },
+  "timing": {
+    "present_ms": 1797363189710,
+    "end_ms": 1797363353319,
+    "request_ms": 1797363212625
+  }
+}

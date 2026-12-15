@@ -1,0 +1,24 @@
+{
+  "task": "hang_mugs",
+  "seed": 0,
+  "layout": 0,
+  "elapsed_ms": 321026,
+  "exit": "limit",
+  "clock": "present",
+  "final": {
+    "event": "final",
+    "run_id": "ten-mug2",
+    "utc_ms": 1797358406371,
+    "steps": 800,
+    "step_limit": 800,
+    "end_flag": true,
+    "valid": true,
+    "success": false,
+    "score": 0.15,
+    "reason": "step_limit"
+  },
+  "timing": {
+    "present_ms": 1797358084599,
+    "end_ms": 1797358405625
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "task": "stack_bowls",
+  "seed": 0,
+  "layout": 0,
+  "elapsed_ms": 63094,
+  "exit": "DONE",
+  "clock": "request",
+  "final": {
+    "event": "final",
+    "run_id": "ten-bowl2",
+    "utc_ms": 1797358085100,
+    "steps": 460,
+    "step_limit": 800,
+    "end_flag": true,
+    "valid": true,
+    "success": true,
+    "score": 1.0,
+    "reason": "success"
+  },
+  "timing": {
+    "present_ms": 1797357993246,
+    "end_ms": 1797358084349,
+    "request_ms": 1797358021255
+  }
+}

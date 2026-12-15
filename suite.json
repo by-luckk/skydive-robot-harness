@@ -1,0 +1,52 @@
+{
+  "general_pickup": {
+    "version": "v1",
+    "goal": "抓起目标 scissor 并抬高至少 100 mm，保持夹住",
+    "run": "ten-rgrab"
+  },
+  "stack_blocks": {
+    "version": "v1",
+    "goal": "把三个不同纹理的积木叠成稳定的一摞，松开并让用过的手臂 HOME",
+    "run": "ten-rstack"
+  },
+  "press_by_number": {
+    "version": "v3",
+    "goal": "依次按左、中红键各卡片所示次数，每组按蓝键确认，松开并让用过的手臂 HOME",
+    "run": "isaac-e1"
+  },
+  "stack_bowls": {
+    "version": "v6",
+    "goal": "将三个碗依次套叠，松手后保持稳定，松开并让用过的手臂 HOME",
+    "run": "ten-bowl2"
+  },
+  "hang_mugs": {
+    "version": "v6",
+    "goal": "抓起杯子，将各个杯柄挂上杯架，松开并让用过的手臂 HOME",
+    "run": "ten-mug2"
+  },
+  "deposit_coin": {
+    "version": "v7",
+    "goal": "从支架上取出硬币，投入储蓄罐，松开并让用过的手臂 HOME",
+    "run": "ten-coin2"
+  },
+  "push_T": {
+    "version": "v8",
+    "goal": "把 T 形块推到灰色轮廓上，位置和方向都要对齐，全程贴桌，禁止提起，松开并让用过的手臂 HOME",
+    "run": "ten-fpush"
+  },
+  "swap_blocks": {
+    "version": "v7",
+    "goal": "用空垫中转，交换两块积木，每次放好后按按钮，松开并让用过的手臂 HOME",
+    "run": "ten-swap2"
+  },
+  "insert_tubes": {
+    "version": "v8",
+    "goal": "依次把三支试管插入试管架，松开并让用过的手臂 HOME",
+    "run": "ten-ftube"
+  },
+  "put_bottles_into_dustbin": {
+    "version": "v8",
+    "goal": "双臂配合，把瓶子全部投入桌边垃圾桶，松开并让用过的手臂 HOME",
+    "run": "ten-rebin16"
+  }
+}

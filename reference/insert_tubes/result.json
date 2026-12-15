@@ -1,0 +1,24 @@
+{
+  "task": "insert_tubes",
+  "seed": 0,
+  "layout": 0,
+  "elapsed_ms": 74883,
+  "exit": "DONE",
+  "clock": "present",
+  "final": {
+    "event": "final",
+    "run_id": "ten-ftube",
+    "utc_ms": 1797362327276,
+    "steps": 459,
+    "step_limit": 500,
+    "end_flag": true,
+    "valid": true,
+    "success": true,
+    "score": 1.0,
+    "reason": "success"
+  },
+  "timing": {
+    "present_ms": 1797362251776,
+    "end_ms": 1797362326659
+  }
+}

@@ -1,0 +1,35 @@
+#!/usr/bin/env bash
+set -euo pipefail
+cd "$(dirname "$0")"
+mode="${1:-report}"
+if [ "$#" -gt 0 ]; then shift; fi
+py="${PYTHON:-python3}"
+case "$mode" in
+  prepare) exec bash prepare_worker.sh "$@" ;;
+  report) exec "$py" report.py ;;
+  assets) exec "$py" native_assets.py "$@" ;;
+  check|replay|live|movie|desktop) ;;
+  *) echo 'Usage: ./reproduce [report | check | prepare [--source-only] | assets [--robot-only] | replay TASK_OR_all | desktop TASK_OR_all | live TASK... | movie RUN_ID]' >&2; exit 2 ;;
+esac
+if [[ -z "${SKY_CLIENT_PYTHON:-}" ]]; then
+  if [[ ! -x .venv/bin/python ]]; then
+    "$py" -c 'import sys; assert sys.version_info >= (3,12), "Set PYTHON=python3.12"'
+    "$py" -m venv .venv
+  fi
+  SKY_CLIENT_PYTHON=.venv/bin/python
+  if ! cmp -s requirements.txt .venv/installed.txt; then
+    "$SKY_CLIENT_PYTHON" -m pip install -r requirements.txt
+    cp requirements.txt .venv/installed.txt
+  fi
+fi
+case "$mode" in
+  check)
+    "$SKY_CLIENT_PYTHON" native_assets.py --robot-only
+    PYTHONPATH=profiles/v8 "$SKY_CLIENT_PYTHON" -m unittest -q test_sky
+    exec "$SKY_CLIENT_PYTHON" check_motion.py ;;
+  replay) exec "$SKY_CLIENT_PYTHON" replay.py "$@" ;;
+  live|desktop)
+    "$SKY_CLIENT_PYTHON" native_assets.py --robot-only
+    exec "$SKY_CLIENT_PYTHON" "$mode.py" "$@" ;;
+  movie) exec "$SKY_CLIENT_PYTHON" sky_movie.py "$@" ;;
+esac
