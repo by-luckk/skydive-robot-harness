@@ -4,29 +4,32 @@
 
 **Two simulated arms, three camera views, one command at a time.**
 
-[Watch five replays](https://by-luckk.github.io/skydive-robot-harness/) · [Results](RESULTS.md) · [Reproduce](#reproduce) · [Run Skydive](guides/running.md#live-skydive) · [GPU setup](WORKER.md)
+[Explore 34 tasks](https://by-luckk.github.io/skydive-robot-harness/) · [Latest runs](latest/) · [MIT](LICENSE) · [Reproduce](#reproduce) · [Run Skydive](guides/running.md#live-skydive) · [GPU setup](WORKER.md)
 
 [![Two ARX X5 arms nest three bowls, seen from the head and both wrists. Open the interactive replay.](validation/stack-bowls.webp)](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls)
 
-<sub>Stack bowls · 8× preview · 21 submissions · 63.094 seconds in real time</sub>
+<sub>Stack bowls · 8× preview · 44 submissions · 172.480 seconds in real time</sub>
 
 </div>
 
 Skydive reads a desktop window and types commands to control two ARX X5 arms in Isaac Sim. The harness turns a command into motion, returns fresh RGB images and robot readings, and saves the interaction for replay. RoboDojo scores the episode independently.
 
-**2 of 10 first attempts passed.** After revisions to the prompts and tools, **7 of 10 fixed-layout retests passed** and earned **735/1,000 points**. These are results on familiar scenes. The [attempt history](reference/history.csv) includes every completed attempt, including failures.
+## One replay per task
 
-中文速览 · [查看逐指令回放](https://by-luckk.github.io/skydive-robot-harness/) · 运行 `./reproduce` 即可离线复算十项复测。首次通过 2 项，固定布局复测通过 7 项。
+The [interactive gallery](https://by-luckk.github.io/skydive-robot-harness/) keeps the **latest completed autonomous run for each task ID**, including failures. The [manifest](latest/episodes.csv) records the operator, version, seed, layout, score, time and video checksum. Use the arrows to step through the commands or switch to **Desktop** to see the full observation.
 
-## Watch the agent work
+| Operator | Tasks | Passed | Examples |
+| --- | ---: | ---: | --- |
+| Skydive · desktop | 24 | 7 | [Stack bowls](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls) · [Bin the bottles](https://by-luckk.github.io/skydive-robot-harness/#put_bottles_into_dustbin) · [Hang mugs](https://by-luckk.github.io/skydive-robot-harness/#hang_mugs) |
+| Codex · direct visual client | 10 | 3 | [Arrange digits](https://by-luckk.github.io/skydive-robot-harness/#arrange_largest_number) · [Align blocks](https://by-luckk.github.io/skydive-robot-harness/#align_blocks) · [Fill a pen holder](https://by-luckk.github.io/skydive-robot-harness/#fill_pen_holder) |
 
-[Stack bowls](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls) · [Swap blocks](https://by-luckk.github.io/skydive-robot-harness/#swap_blocks) · [Insert tubes](https://by-luckk.github.io/skydive-robot-harness/#insert_tubes) · [Push the T](https://by-luckk.github.io/skydive-robot-harness/#push_T) · [Hang mugs](https://by-luckk.github.io/skydive-robot-harness/#hang_mugs)
+These groups used different tasks, layouts and controller versions. The counts cannot establish which operator performs better. [Selection and timing](guides/gallery.md) · [All 34 command traces](latest/commands/)
 
-Use the arrows under the player to step between commands. **Desktop** shows the window Skydive saw. The three cameras update when a new observation arrives. Pauses include decision time and simulator round trips.
-
-The mug run shows where the approach struggles. A handle can overlap a peg in the head view while missing it in depth. Only one mug stayed on the rack before the step limit. [Inspect the 50 submissions](reference/hang_mugs/turns.csv).
+中文速览 · [查看 34 个任务](https://by-luckk.github.io/skydive-robot-harness/)，每个任务只展示最新一次有正式判分的自主操作。下方复现命令对应原始十题固定布局实验。
 
 ## Reproduce
+
+The [original ten-task suite](RESULTS.md) stays fixed at seed 0 and layout 0. Two first attempts and seven retests passed. The gallery includes later runs on other layouts, so individual outcomes may differ.
 
 Run on macOS or Linux with Bash and Python 3.9+. The default check works offline after cloning.
 
@@ -49,6 +52,8 @@ The two scripted replays reuse saved decisions. See the [run guide](guides/runni
 
 ## Protocol
 
+The following protocol describes the fixed-layout suite.
+
 - **Inputs.** The window shows the task, head and wrist RGB images, and robot state. Tools use camera calibration and table height. The [observation filter](policy_io.py) excludes object poses, depth maps, segmentation, rewards and success signals.
 - **Control.** Each typed command can span multiple 40 ms steps. MuJoCo handles robot kinematics. Isaac Sim handles physics and rendering on a remote GPU. Physics pauses between commands while the wall clock continues.
 - **Selection.** We use the latest complete retest per task at seed 0 and layout 0. The [history](reference/history.csv) contains 10 first attempts and 11 completed retests. Interrupted runs are excluded. Some runs shared session context. Earlier attempts informed the prompts and tools. The agent received no task-specific weight updates or demonstration trajectories.
@@ -59,10 +64,16 @@ The two scripted replays reuse saved decisions. See the [run guide](guides/runni
 
 | Path | Contents |
 | --- | --- |
+| [latest/](latest/) | One run per task, with scores and time-aligned commands |
 | [reference/](reference/) | Initial state, timestamped commands, motion requests and evaluations |
 | [profiles/](profiles/) · [prompts/](prompts/) | Five historical controller versions and the original Chinese prompts |
 | [suite.json](suite.json) · [assets.lock.json](assets.lock.json) | Task definitions, run IDs and upstream asset hashes |
 | [validation/](validation/) | Replay checks, differences on fresh renders and preview media |
-| [docs/](docs/) | [Interactive replay site](https://by-luckk.github.io/skydive-robot-harness/) and five recordings · [Local preview](guides/gallery.md) |
+| [docs/](docs/) | [Interactive replay site](https://by-luckk.github.io/skydive-robot-harness/) and 34 recordings · [Local preview](guides/gallery.md) |
 
 The project uses [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) and Isaac Sim. See [worker setup](WORKER.md) for pinned sources, asset terms and installation. Simulator binaries and scene assets are excluded.
+
+
+## License
+
+The original software and accompanying documentation are available under the [MIT License](LICENSE). Third-party software, robot models, assets and rendered content remain subject to their respective terms.
