@@ -7,7 +7,7 @@ const player = $("player");
 const repo = "https://github.com/by-luckk/skydive-robot-harness/blob/main/";
 const tasks = gallery.tasks;
 const seconds = t => Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0");
-const trace = key => repo + "reference/" + key + "/turns.csv";
+const trace = key => repo + "latest/commands/" + key + ".csv";
 const result = t => t.passed ? '<span class="pass">Passed</span>' : '<span class="fail">Failed</span>';
 let current;
 let speed = 1;
@@ -17,8 +17,8 @@ for (const key of gallery.playlist) {
   const button = document.createElement("button");
   button.className = "item";
   button.dataset.key = key;
-  button.innerHTML = '<img alt="" src="media/' + key + '.jpg"><span><strong>' + task.title +
-    '</strong><small>' + seconds(task.elapsed_ms / 1000) + ' · ' + result(task) + '</small></span>';
+  button.innerHTML = '<img alt="" src="media/' + key + '.jpg?run=' + task.run + '"><span><strong>' + task.title +
+    '</strong><small>' + task.operator + ' · ' + seconds(task.elapsed_ms / 1000) + ' · ' + result(task) + '</small></span>';
   button.onclick = () => {
     if (current !== task) load(key);
     history.replaceState(null, "", "#" + key);
@@ -27,21 +27,54 @@ for (const key of gallery.playlist) {
   };
   $("playlist").append(button);
 }
+function filter() {
+  const query = $("find").value.trim().toLowerCase();
+  let visible = 0;
+  for (const b of $("playlist").children) {
+    const t = tasks[b.dataset.key];
+    b.hidden = !!($("operator").value && t.operator !== $("operator").value) ||
+      ![t.title, t.task, t.run, t.version].some(x => x.toLowerCase().includes(query));
+    if (!b.hidden) visible++;
+  }
+  $("count").textContent = visible + " / " + gallery.playlist.length;
+  $("empty").hidden = visible !== 0;
+  $("playlist").scrollTop = 0;
+}
+$("find").oninput = $("operator").onchange = filter;
+filter();
 for (const t of Object.values(tasks)) {
   const row = $("records").insertRow();
-  for (const x of [t.title, result(t), t.points, t.steps + " / " + t.limit,
-    (t.elapsed_ms / 1000).toFixed(3), '<a href="' + trace(t.task) + '">' + t.submits + ' ↗</a>']) {
-    row.insertCell().innerHTML = x;
-  }
+  const button = document.createElement("button");
+  button.textContent = t.title;
+  button.onclick = () => {
+    $("find").value = $("operator").value = "";
+    filter();
+    const entry = $("playlist").querySelector('[data-key="' + t.task + '"]');
+    $("playlist").scrollTop = entry.offsetTop;
+    entry.click();
+    $("player").scrollIntoView({block:"center"});
+  };
+  row.insertCell().append(button);
+  row.insertCell().textContent = t.operator;
+  row.insertCell().innerHTML = result(t);
+  row.insertCell().textContent = t.points;
+  row.insertCell().textContent = (t.elapsed_ms / 1000).toFixed(3);
+  row.insertCell().innerHTML = '<a href="' + trace(t.task) + '">' + t.submits + ' ↗</a>';
 }
 
-// One decoded frame drives all three views. The rectangles refer to the
-// 1920 × 1080 station recording, including its timestamp strip.
+// Source rectangles for the four station layouts, in encoded pixels.
+const views = {
+  legacy: [[318,182,730,546],[1250,162,352,264],[1250,464,352,264]],
+  station: [[180,154,610,456],[966,138,292,218],[966,392,292,218]],
+  row: [[20,148,456,342],[492,148,456,342],[962,148,456,342]],
+  direct: [[2,78,476,356],[482,78,476,356],[962,78,476,356]]
+};
 function draw() {
   if (video.readyState < 2) return;
-  ctx.drawImage(video,318,182,730,546,0,0,732,552);
-  ctx.drawImage(video,1250,162,352,264,736,0,368,274);
-  ctx.drawImage(video,1250,464,352,264,736,278,368,274);
+  const [head, left, right] = views[current.view];
+  ctx.drawImage(video,...head,0,0,732,552);
+  ctx.drawImage(video,...left,736,0,368,274);
+  ctx.drawImage(video,...right,736,278,368,274);
 }
 function update() {
   const t = video.currentTime || 0;
@@ -62,13 +95,15 @@ function load(key) {
   current = tasks[key];
   $("error").hidden = true;
   $("title").textContent = current.title;
+  $("byline").textContent = [current.operator, current.version, "Seed " + current.seed,
+    "Layout " + current.layout, current.points + "/100", current.passed ? "Passed" : "Failed"].join("  ·  ");
   $("goal").textContent = current.goal;
   $("trace").href = trace(key);
   $("length").textContent = seconds(current.elapsed_ms / 1000);
   $("seek").max = current.elapsed_ms / 1000;
   for (const b of $("playlist").children) b.setAttribute("aria-current", b.dataset.key === key);
   ctx.clearRect(0,0,canvas.width,canvas.height);
-  video.src = $("fallback").href = "media/" + key + ".mp4";
+  video.src = $("fallback").href = "media/" + key + ".mp4?run=" + current.run;
   video.preload = "auto";
   video.defaultPlaybackRate = speed;
   video.playbackRate = speed;
@@ -125,3 +160,4 @@ if (video.requestVideoFrameCallback) {
 }
 const entry = location.hash.slice(1);
 load(gallery.playlist.includes(entry) ? entry : gallery.playlist[0]);
+$("playlist").scrollTop = $("playlist").querySelector('[aria-current="true"]').offsetTop;
