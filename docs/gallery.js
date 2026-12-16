@@ -10,6 +10,7 @@ const gallery = {
     "general_pickup",
     "press_by_number",
     "stack_blocks_by_language",
+    "solve_equation",
     "hang_mugs",
     "deposit_coin",
     "fasten_screws",
@@ -26,7 +27,14 @@ const gallery = {
     "store_laptop_and_headphones_random",
     "sweep_blocks",
     "sweep_blocks_random",
-    "hang_mugs_random"
+    "hang_mugs_random",
+    "stack_blocks_random",
+    "push_T_random",
+    "arrange_largest_number_random",
+    "play_stacking_toy",
+    "pick_from_conveyor_by_image",
+    "play_tic_tac_toe",
+    "fill_pen_holder"
   ],
   "tasks": {
     "stack_bowls": {
@@ -1135,6 +1143,100 @@ const gallery = {
         [
           228482,
           "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "solve_equation": {
+      "task": "solve_equation",
+      "title": "Solve equation",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1202403548-02",
+      "seed": 0,
+      "layout": 0,
+      "passed": true,
+      "points": 100,
+      "submits": 18,
+      "steps": 189,
+      "step_limit": 300,
+      "reason": "success",
+      "clock": "request",
+      "elapsed_ms": 68442,
+      "view": "row",
+      "goal": "Complete the equation by selecting the correct missing number or operator and placing it on the pad, then reset the robot arm.",
+      "turns": [
+        [
+          10187,
+          "L LOOK 295 322 5 20"
+        ],
+        [
+          13593,
+          "L TRI 295 320 390 240"
+        ],
+        [
+          17853,
+          "L TRI 402 320 459 343"
+        ],
+        [
+          21419,
+          "R LOOK 402 320 0 15"
+        ],
+        [
+          27025,
+          "R TRI 402 320 256 250"
+        ],
+        [
+          29895,
+          "R ? GRIP 14 90 150 TO 283 205 3 19"
+        ],
+        [
+          32118,
+          "R ? GRIP 14 0 150 TO 283 205 3 19"
+        ],
+        [
+          33775,
+          "R ? GRIP 14 -45 150 TO 283 205 3 19"
+        ],
+        [
+          34760,
+          "R ? GRIP 14 45 150 TO 283 205 3 19"
+        ],
+        [
+          36227,
+          "R ? GRIP 14 0 150"
+        ],
+        [
+          39054,
+          "GO"
+        ],
+        [
+          43514,
+          "R ? PUT 283 205 3 19 150"
+        ],
+        [
+          49530,
+          "R ? PUT 283 205 3 36 150"
+        ],
+        [
+          54026,
+          "GO"
+        ],
+        [
+          58912,
+          "L HOME | R HOME"
+        ],
+        [
+          62914,
+          "R HOME"
+        ],
+        [
+          67089,
+          "R VIEW"
+        ],
+        [
+          68406,
+          "STOP"
         ]
       ],
       "waits": []
@@ -4221,6 +4323,888 @@ const gallery = {
           472637
         ]
       ]
+    },
+    "stack_blocks_random": {
+      "task": "stack_blocks_random",
+      "title": "Stack blocks \u00b7 random",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1202403548-03",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 7,
+      "steps": 144,
+      "step_limit": 550,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 58169,
+      "view": "row",
+      "goal": "Stack the three blocks with different textures.",
+      "turns": [
+        [
+          14141,
+          "L LOOK 167 230 15 40"
+        ],
+        [
+          18647,
+          "L TRI 167 230 377 139"
+        ],
+        [
+          20667,
+          "L ? GRIP 14 0 150 TO 451 278 12 26"
+        ],
+        [
+          27535,
+          "L ? GRIP 14 90 150 TO 451 278 12 26"
+        ],
+        [
+          36440,
+          "GO"
+        ],
+        [
+          49990,
+          "L PLACE"
+        ],
+        [
+          58133,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "push_T_random": {
+      "task": "push_T_random",
+      "title": "Push the T \u00b7 random",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1202403548-04",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 23,
+      "steps": 201,
+      "step_limit": 600,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 152273,
+      "view": "row",
+      "goal": "Push the T-shaped block to align it precisely with the gray T-shaped pad.",
+      "turns": [
+        [
+          14743,
+          "R LOOK 408 274 5 30"
+        ],
+        [
+          21896,
+          "R TRI 408 274 250 144"
+        ],
+        [
+          27120,
+          "R SITE 348 303 0"
+        ],
+        [
+          29390,
+          "R ? GRIP 14 0 120"
+        ],
+        [
+          33243,
+          "R ? GRIP 14 90 120"
+        ],
+        [
+          41769,
+          "R F"
+        ],
+        [
+          47412,
+          "R POSE 210 -120 16 90 0"
+        ],
+        [
+          51575,
+          "R D -50 -25 0"
+        ],
+        [
+          62917,
+          "R Z 100"
+        ],
+        [
+          67895,
+          "R XY 260 -170"
+        ],
+        [
+          70516,
+          "R Z 16"
+        ],
+        [
+          87552,
+          "R D -80 -40 0"
+        ],
+        [
+          97064,
+          "R MAP 312 353 1"
+        ],
+        [
+          104105,
+          "R Z 100"
+        ],
+        [
+          107466,
+          "R MAP 240 390 1"
+        ],
+        [
+          115422,
+          "WAIT"
+        ],
+        [
+          118562,
+          "R G | R HOME"
+        ],
+        [
+          124049,
+          "L F | L POSE -160 -425 16 90 0"
+        ],
+        [
+          128162,
+          "L VIEW"
+        ],
+        [
+          138406,
+          "L F | L POSE -170 -415 16 90 0"
+        ],
+        [
+          145538,
+          "L D 72 57 0"
+        ],
+        [
+          150115,
+          "WAIT"
+        ],
+        [
+          152241,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "arrange_largest_number_random": {
+      "task": "arrange_largest_number_random",
+      "title": "Arrange digits \u00b7 random",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1202403548-05",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 9,
+      "steps": 165,
+      "step_limit": 1050,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 57293,
+      "view": "row",
+      "goal": "Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",
+      "turns": [
+        [
+          13771,
+          "L LOOK 395 296 5 30"
+        ],
+        [
+          18607,
+          "L TRI 395 296 316 178"
+        ],
+        [
+          22923,
+          "L TRI 390 295 306 178"
+        ],
+        [
+          25783,
+          "L ? TAKE 395 296 10 14 0 120 TO 262 241 2 16"
+        ],
+        [
+          29881,
+          "GO"
+        ],
+        [
+          43347,
+          "L D 30 0 0"
+        ],
+        [
+          47246,
+          "L FLEX 112 -224 120 60 0"
+        ],
+        [
+          54099,
+          "L G | L HOME"
+        ],
+        [
+          57256,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "play_stacking_toy": {
+      "task": "play_stacking_toy",
+      "title": "Stack on pegs",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1206403972-06",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 44,
+      "steps": 769,
+      "step_limit": 1200,
+      "reason": "policy_eof",
+      "clock": "request",
+      "elapsed_ms": 283259,
+      "view": "row",
+      "goal": "Place all stacking toy pieces onto the correct pegs.",
+      "turns": [
+        [
+          9235,
+          "L LOOK 312 297 10 70"
+        ],
+        [
+          27369,
+          "L TRI 368 286 470 289"
+        ],
+        [
+          31392,
+          "L TRI 372 280 467 280"
+        ],
+        [
+          36700,
+          "L TRI 365 280 466 281"
+        ],
+        [
+          40188,
+          "L SITE"
+        ],
+        [
+          43999,
+          "R ? TAKE 433 223 15 15 0 130 TO 365 280 13 30"
+        ],
+        [
+          45964,
+          "R LOOK 433 223 10 30"
+        ],
+        [
+          50748,
+          "R TRI 433 223 246 235"
+        ],
+        [
+          54122,
+          "R ? GRIP 14 0 130 TO 365 280 13 28"
+        ],
+        [
+          57506,
+          "R GO"
+        ],
+        [
+          68443,
+          "R PLACE"
+        ],
+        [
+          77164,
+          "L TRI 336 282 430 248"
+        ],
+        [
+          80986,
+          "R HOME"
+        ],
+        [
+          88259,
+          "L TRI 325 286 430 248"
+        ],
+        [
+          90523,
+          "L SITE"
+        ],
+        [
+          98633,
+          "L ? TAKE 244 268 10 14 45 130 TO 325 286 28 43"
+        ],
+        [
+          101182,
+          "L GO"
+        ],
+        [
+          105373,
+          "L PLACE"
+        ],
+        [
+          114918,
+          "L ? TAKE 131 227 10 14 45 130 TO 325 286 28 43"
+        ],
+        [
+          118467,
+          "L VIEW"
+        ],
+        [
+          122089,
+          "L ? TAKE 131 227 10 14 45 130 TO 325 286 28 43"
+        ],
+        [
+          123691,
+          "L GO"
+        ],
+        [
+          131940,
+          "L PLACE"
+        ],
+        [
+          154326,
+          "L VIEW"
+        ],
+        [
+          164988,
+          "L ? TAKE 234 236 10 14 -45 130 TO 285 292 43 58"
+        ],
+        [
+          172817,
+          "L LOOK 285 292 35 55"
+        ],
+        [
+          179955,
+          "L TRI 285 289 396 238"
+        ],
+        [
+          186329,
+          "L ? TAKE 234 236 10 14 -45 130 TO 285 289 36 51"
+        ],
+        [
+          187909,
+          "L GO"
+        ],
+        [
+          193089,
+          "L PLACE"
+        ],
+        [
+          200980,
+          "L ? TAKE 164 250 10 14 -30 130 TO 285 289 36 51"
+        ],
+        [
+          203238,
+          "L GO"
+        ],
+        [
+          208088,
+          "L PLACE"
+        ],
+        [
+          215314,
+          "L ? TAKE 189 227 10 14 45 130 TO 285 289 36 51"
+        ],
+        [
+          217017,
+          "L GO"
+        ],
+        [
+          223381,
+          "L PLACE"
+        ],
+        [
+          231958,
+          "L HOME | R HOME"
+        ],
+        [
+          243075,
+          "L LOOK 255 285 5 80"
+        ],
+        [
+          255009,
+          "L TRI 255 285 380 263"
+        ],
+        [
+          257463,
+          "L SITE"
+        ],
+        [
+          264680,
+          "L ? TAKE 125 278 10 14 0 130 TO 255 285 50 20"
+        ],
+        [
+          267040,
+          "L GO"
+        ],
+        [
+          271977,
+          "L PLACE"
+        ],
+        [
+          283220,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "pick_from_conveyor_by_image": {
+      "task": "pick_from_conveyor_by_image",
+      "title": "Pick from conveyor",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1206403972-07",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 14,
+      "steps": 700,
+      "step_limit": 700,
+      "reason": "step_limit",
+      "clock": "present",
+      "elapsed_ms": 139907,
+      "view": "row",
+      "goal": "Lift the basket more than 8 cm, identify the target object on the conveyor according to the image on the board, pick it up, and place it into the basket.",
+      "turns": [
+        [
+          9503,
+          "L LOOK 150 165 60 160"
+        ],
+        [
+          32228,
+          "R ? EDGE 320 130 320 200 100 95 200"
+        ],
+        [
+          34076,
+          "R VIEW"
+        ],
+        [
+          40880,
+          "R ? EDGE 363 130 363 200 100 95 200"
+        ],
+        [
+          46347,
+          "R GO"
+        ],
+        [
+          58544,
+          "L LOOK 320 320 0 120"
+        ],
+        [
+          62232,
+          "L VIEW"
+        ],
+        [
+          68304,
+          "L LOOK 320 320 30 100"
+        ],
+        [
+          81974,
+          "L ? TILT 0"
+        ],
+        [
+          87390,
+          "L ? FLEX -100 -250 200 0 0"
+        ],
+        [
+          90234,
+          "L GO"
+        ],
+        [
+          100898,
+          "L ? FLEX -100 -250 200 0 180"
+        ],
+        [
+          102428,
+          "L GO"
+        ],
+        [
+          139870,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "play_tic_tac_toe": {
+      "task": "play_tic_tac_toe",
+      "title": "Play tic tac toe",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1206403972-08",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 50,
+      "submits": 35,
+      "steps": 547,
+      "step_limit": 1100,
+      "reason": "failure",
+      "clock": "present",
+      "elapsed_ms": 222012,
+      "view": "row",
+      "goal": "Play tic-tac-toe as the first player and fill the board with the opponent.",
+      "turns": [
+        [
+          6501,
+          "L VIEW"
+        ],
+        [
+          11059,
+          "L ? TAKE 215 310 4 14 0 100 TO 322 232 3 17"
+        ],
+        [
+          17920,
+          "L ? TAKE 267 310 4 15 90 100 TO 322 232 3 18"
+        ],
+        [
+          24458,
+          "L GO"
+        ],
+        [
+          31953,
+          "L PLACE"
+        ],
+        [
+          41651,
+          "L HOME"
+        ],
+        [
+          50638,
+          "L VIEW"
+        ],
+        [
+          61477,
+          "L ? TAKE 320 310 4 15 90 100 TO 360 263 3 18"
+        ],
+        [
+          63165,
+          "L GO"
+        ],
+        [
+          77748,
+          "L WAIT"
+        ],
+        [
+          82408,
+          "L D -100 -50 0"
+        ],
+        [
+          88366,
+          "L ? PUT 285 263 3 18 100"
+        ],
+        [
+          90838,
+          "L GO"
+        ],
+        [
+          98576,
+          "L VIEW"
+        ],
+        [
+          104235,
+          "L ? TAKE 215 310 4 15 90 100 TO 285 202 3 18"
+        ],
+        [
+          108267,
+          "L ? TAKE 215 310 4 15 0 100 TO 285 202 3 18"
+        ],
+        [
+          110057,
+          "L GO"
+        ],
+        [
+          123301,
+          "L WAIT"
+        ],
+        [
+          134841,
+          "L ? PUT 215 310 4 18 100"
+        ],
+        [
+          136479,
+          "L GO"
+        ],
+        [
+          143110,
+          "L HOME"
+        ],
+        [
+          150589,
+          "L VIEW"
+        ],
+        [
+          155228,
+          "L ? TAKE 215 310 4 15 0 100 TO 285 202 3 18"
+        ],
+        [
+          156428,
+          "L GO"
+        ],
+        [
+          169702,
+          "L WAIT"
+        ],
+        [
+          177589,
+          "L ? PUT 322 263 3 18 100"
+        ],
+        [
+          179297,
+          "L GO"
+        ],
+        [
+          184888,
+          "L HOME"
+        ],
+        [
+          191531,
+          "R VIEW"
+        ],
+        [
+          200451,
+          "R ? TAKE 373 310 4 15 90 100 TO 285 232 3 18"
+        ],
+        [
+          202308,
+          "R ? TAKE 373 310 4 15 0 100 TO 285 232 3 18"
+        ],
+        [
+          209746,
+          "R GO"
+        ],
+        [
+          216779,
+          "R PLACE"
+        ],
+        [
+          219753,
+          "R PLACE"
+        ],
+        [
+          221976,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "fill_pen_holder": {
+      "task": "fill_pen_holder",
+      "title": "Fill pen holder",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1206403972-09",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 40,
+      "submits": 50,
+      "steps": 755,
+      "step_limit": 1100,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 292234,
+      "view": "row",
+      "goal": "Hold the pen holder with one hand, place all pens into it with the other hand, then put it back down.",
+      "turns": [
+        [
+          5732,
+          "R LOOK 336 217 20 90"
+        ],
+        [
+          21880,
+          "R ? TAKE 334 215 100 60 0 90"
+        ],
+        [
+          26279,
+          "R GO"
+        ],
+        [
+          34398,
+          "R G"
+        ],
+        [
+          37089,
+          "R VIEW"
+        ],
+        [
+          50053,
+          "R LOOK 328 193 0 80"
+        ],
+        [
+          57591,
+          "R TRI 328 193 254 160"
+        ],
+        [
+          70007,
+          "R ? GRIP 30 160 150"
+        ],
+        [
+          76144,
+          "R ? EDGE 318 174 342 205 48 30 150"
+        ],
+        [
+          78268,
+          "R GO"
+        ],
+        [
+          86011,
+          "R ? TILT 0"
+        ],
+        [
+          87787,
+          "R GO"
+        ],
+        [
+          97834,
+          "L LOOK 211 236 0 30"
+        ],
+        [
+          106028,
+          "L ? WEDGE 315 240 470 248 5 15 180"
+        ],
+        [
+          108772,
+          "L GO"
+        ],
+        [
+          118542,
+          "L ? TILT 0"
+        ],
+        [
+          120125,
+          "L GO"
+        ],
+        [
+          130489,
+          "L SITE 328 123 210"
+        ],
+        [
+          135193,
+          "L ? FLEX -50 18 330 0 -4"
+        ],
+        [
+          136796,
+          "L GO"
+        ],
+        [
+          141242,
+          "L ? FLEX 14 18 330 0 -4"
+        ],
+        [
+          142696,
+          "L GO"
+        ],
+        [
+          147826,
+          "L ? Z 290"
+        ],
+        [
+          149307,
+          "L GO"
+        ],
+        [
+          153521,
+          "L Z 260"
+        ],
+        [
+          156753,
+          "L G"
+        ],
+        [
+          161303,
+          "L Z 330"
+        ],
+        [
+          166210,
+          "L VIEW"
+        ],
+        [
+          172435,
+          "L ? EDGE 265 262 289 216 12 17 200"
+        ],
+        [
+          174680,
+          "L GO"
+        ],
+        [
+          180468,
+          "L ? TILT 0"
+        ],
+        [
+          182051,
+          "L GO"
+        ],
+        [
+          188976,
+          "L ? FLEX 30 18 330 0 -21"
+        ],
+        [
+          190324,
+          "L GO"
+        ],
+        [
+          193557,
+          "L Z 290"
+        ],
+        [
+          198725,
+          "L Z 260"
+        ],
+        [
+          201528,
+          "L G"
+        ],
+        [
+          207438,
+          "L Z 330"
+        ],
+        [
+          214842,
+          "L VIEW"
+        ],
+        [
+          227695,
+          "L ? EDGE 243 220 286 189 10 16 180"
+        ],
+        [
+          229008,
+          "L GO"
+        ],
+        [
+          244963,
+          "L ? FLEX -126 -6 250 0 -46"
+        ],
+        [
+          245823,
+          "L GO"
+        ],
+        [
+          254471,
+          "L ? LAND 20 0 260 320"
+        ],
+        [
+          257630,
+          "L GO"
+        ],
+        [
+          262875,
+          "L VIEW"
+        ],
+        [
+          268604,
+          "L EDGE 145 182 215 182 10 16 180"
+        ],
+        [
+          277125,
+          "L TAKE 180 182 10 16 -90 150"
+        ],
+        [
+          286277,
+          "R DROP 60 150"
+        ],
+        [
+          289381,
+          "L HOME | R HOME"
+        ]
+      ],
+      "waits": []
     }
   }
 };
