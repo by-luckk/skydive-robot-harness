@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skydive × RoboDojo — Robot Harness</title>
+<meta name="description" content="Watch a desktop agent control two simulated ARX X5 arms. Step through timestamped commands and inspect all ten fixed-layout RoboDojo retests.">
+<meta property="og:title" content="Skydive × RoboDojo">
+<meta property="og:description" content="Five interactive replays, ten fixed-layout retests and every typed command.">
+<meta property="og:image" content="https://by-luckk.github.io/skydive-robot-harness/media/preview.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="gallery.js"></script>
+<script defer src="player.js"></script>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="./"><img src="mark.svg" alt="" width="30" height="30">Robot Harness</a>
+  <a href="#replays">Replays</a><a href="#results">Results</a><a href="#protocol">Protocol</a>
+  <a class="github" href="https://github.com/by-luckk/skydive-robot-harness">GitHub <span aria-hidden="true">↗</span></a>
+</nav></header>
+<main class="wrap">
+  <section id="replays" aria-label="Experiment replays">
+    <div class="intro">
+      <h1>Skydive <span>×</span> RoboDojo</h1>
+      <p>A desktop agent controls two simulated ARX X5 arms with three camera views and a keyboard.</p>
+    </div>
+    <noscript>Enable JavaScript for the synchronized player or <a href="media/stack_bowls.mp4">watch the bowl replay</a>.</noscript>
+    <div class="gallery">
+      <div>
+        <div class="player" id="player">
+          <div id="stage">
+            <video id="video" playsinline muted preload="metadata" aria-label="Desktop replay"></video>
+            <canvas id="frames" width="1104" height="552" aria-label="Head camera, left wrist and right wrist"></canvas>
+            <div class="tags"><span>Head</span><span>Left wrist</span><span>Right wrist</span></div>
+            <button id="surface" aria-label="Play replay"><span class="bigplay"></span></button>
+            <p id="error" role="alert" hidden>Replay unavailable. <a id="fallback">Open the MP4</a></p>
+          </div>
+          <div class="controls">
+            <button id="play" aria-label="Play"><i class="triangle"></i></button>
+            <output id="clock">0:00</output>
+            <input type="range" id="seek" min="0" value="0" step="0.001" aria-label="Playback position">
+            <span id="length"></span>
+            <button id="speed" title="Playback speed">1×</button>
+            <button id="mode" title="Toggle between camera views and desktop">Desktop</button>
+            <button id="full" aria-label="Full screen"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 7V2h5m6 0h5v5m0 6v5h-5m-6 0H2v-5"/></svg></button>
+          </div>
+          <div class="telemetry">
+            <button id="back" aria-label="Previous command">‹</button>
+            <span id="turn"></span>
+            <button id="next" aria-label="Next command">›</button>
+            <code id="cmd"></code>
+            <a id="trace">Trace ↗</a>
+          </div>
+        </div>
+        <div class="caption" aria-live="polite"><h2 id="title"></h2><p id="goal"></p></div>
+      </div>
+      <aside>
+        <h2>Selected replays <span>05</span></h2>
+        <div id="playlist"></div>
+        <p class="note">Recorded observations update on commands and responses. Pauses preserve the original timing.</p>
+      </aside>
+    </div>
+  </section>
+  <section id="results" class="lower">
+    <h2>All ten retests</h2>
+    <p>Seed 0 · Layout 0 · Latest complete retest for each task</p>
+    <div class="stats"><div><b>7 <small>/ 10</small></b>Passed</div><div><b>735 <small>/ 1,000</small></b>Points</div><div><b>236</b>Submissions</div><div><b>16m 32s</b>Wall time</div></div>
+    <div class="scroll"><table aria-label="Ten fixed-layout retests">
+      <thead><tr><th>Task</th><th>Result</th><th>Points</th><th>Steps / limit</th><th>Seconds</th><th>Commands</th></tr></thead>
+      <tbody id="records"></tbody>
+    </table></div>
+  </section>
+  <section id="protocol" class="lower">
+    <h2>Protocol</h2>
+    <div class="method">
+      <div><h3>Observe</h3><p>Skydive sees the task, three RGB views and robot readings on a Mac. The tools use camera calibration and table height. Object poses, depth and scores stay outside the observation.</p></div>
+      <div><h3>Act</h3><p>One typed command can span many control steps. Isaac Sim runs on a remote GPU. Physics pauses while Skydive reads the next observation and decides what to type.</p></div>
+      <div><h3>Evaluate</h3><p>RoboDojo scores each episode independently. Partial credit counts toward points only. Two of ten first attempts passed. Earlier attempts informed the prompts and tools used in the retests.</p></div>
+    </div>
+    <a class="more" href="https://github.com/by-luckk/skydive-robot-harness#reproduce">Reproduce the results ↗</a>
+  </section>
+</main>
+<footer class="wrap"><span>Skydive Robot Harness</span><a href="https://github.com/by-luckk/skydive-robot-harness/blob/main/RESULTS.md">Full results ↗</a></footer>
+</body></html>

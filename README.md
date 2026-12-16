@@ -1,10 +1,34 @@
-# Skydive Robot Harness · RoboDojo
+<div align="center">
 
-Skydive controlled two simulated ARX X5 arms by looking at a desktop window and typing one command at a time. **7 of 10 fixed-layout retests passed, scoring 735/1000.** [Results and all ten command traces](RESULTS.md) · [Protocol](#protocol) · [GPU setup](WORKER.md)
+# Skydive × RoboDojo
 
-中文速览　运行 `./reproduce` 即可离线复算十项复测。要重新跑物理仿真，请先按 [工作站配置](WORKER.md) 准备环境，再运行 `./reproduce replay all`。只有 [Live Skydive](#live-skydive) 会让桌面智能体重新看图决策。
+**Two simulated arms, three camera views, one command at a time.**
 
-## Start here
+[Watch five replays](https://by-luckk.github.io/skydive-robot-harness/) · [Results](RESULTS.md) · [Reproduce](#reproduce) · [Run Skydive](guides/running.md#live-skydive) · [GPU setup](WORKER.md)
+
+[![Two ARX X5 arms nest three bowls, seen from the head and both wrists. Open the interactive replay.](validation/stack-bowls.webp)](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls)
+
+<sub>Stack bowls · 8× preview · 21 submissions · 63.094 seconds in real time</sub>
+
+</div>
+
+Skydive reads a desktop window and types commands to control two ARX X5 arms in Isaac Sim. The harness turns a command into motion, returns fresh RGB images and robot readings, and saves the interaction for replay. RoboDojo scores the episode independently.
+
+**2 of 10 first attempts passed.** After revisions to the prompts and tools, **7 of 10 fixed-layout retests passed** and earned **735/1,000 points**. These are results on familiar scenes. The [attempt history](reference/history.csv) includes every completed attempt, including failures.
+
+中文速览 · [查看逐指令回放](https://by-luckk.github.io/skydive-robot-harness/) · 运行 `./reproduce` 即可离线复算十项复测。首次通过 2 项，固定布局复测通过 7 项。
+
+## Watch the agent work
+
+[Stack bowls](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls) · [Swap blocks](https://by-luckk.github.io/skydive-robot-harness/#swap_blocks) · [Insert tubes](https://by-luckk.github.io/skydive-robot-harness/#insert_tubes) · [Push the T](https://by-luckk.github.io/skydive-robot-harness/#push_T) · [Hang mugs](https://by-luckk.github.io/skydive-robot-harness/#hang_mugs)
+
+Use the arrows under the player to step between commands. **Desktop** shows the window Skydive saw. The three cameras update when a new observation arrives. Pauses include decision time and simulator round trips.
+
+The mug run shows where the approach struggles. A handle can overlap a peg in the head view while missing it in depth. Only one mug stayed on the rack before the step limit. [Inspect the 50 submissions](reference/hang_mugs/turns.csv).
+
+## Reproduce
+
+Run on macOS or Linux with Bash and Python 3.9+. The default check works offline after cloning.
 
 ```bash
 git clone https://github.com/by-luckk/skydive-robot-harness.git
@@ -12,98 +36,33 @@ cd skydive-robot-harness
 ./reproduce
 ```
 
-Run this first on macOS or Linux with Bash and Python 3.9+. It checks the input hashes, recomputes [RESULTS.md](RESULTS.md) from the recorded evaluations and individual submissions, and writes `results/summary.csv`. It works offline after cloning. Expect **7/10**, **735 points**, **236 submissions**, **991.519 s**. A checksum or report mismatch exits nonzero.
+This checks the input hashes, recomputes [RESULTS.md](RESULTS.md) and writes `results/summary.csv`. Expect **7/10**, **735 points**, **236 submissions** and **991.519 seconds**. A checksum or report mismatch exits nonzero.
 
-Choose the next command according to the claim you want to test.
-
-| Command | What runs | Needs |
+| To check | Run | Requirements |
 | --- | --- | --- |
-| `./reproduce check` | Calibration, observation filtering, IK and controller step traces for all ten tasks | Python 3.12, pip, curl, one small URDF |
-| `./reproduce replay all` | Recorded robot requests in fresh Isaac Sim episodes, scored again by RoboDojo | [Prepared GPU worker](WORKER.md) |
-| `./reproduce desktop push_T` | Original typed commands through the Qt interface and vision tools on newly rendered RGB | Same worker and a Qt-capable client |
-| `./reproduce live general_pickup` | New decisions by a separately launched Skydive session | Same worker, Mac desktop and Skydive access |
+| Robot kinematics and step counts | `./reproduce check` | Python 3.12, pip, curl, X5 URDF |
+| Recorded motion requests in fresh simulations | `./reproduce replay all` | [Isaac Sim worker](WORKER.md) |
+| Recorded commands on new RGB renders | `./reproduce desktop push_T` | Worker and Qt client |
+| New agent decisions | `./reproduce live general_pickup` | Worker, Mac and Skydive access |
 
-For the last four commands use `export PYTHON=python3.12` if `python3` is older. The launcher creates a local `.venv` and installs [pinned client dependencies](requirements.txt) once. Use `SKY_CLIENT_PYTHON` to supply an already configured interpreter. Keep the client and Isaac Sim in separate environments.
-
-### Agent runbook
-
-1. Run `./reproduce` and `./reproduce check`. Report which checks ran. The CPU check replays request acceptance and step counts. For an early success it verifies that the logged terminal step lies inside the final path. Only the simulator determines exactly when the task ends.
-2. With [the worker ready](WORKER.md), smoke-test `./reproduce replay general_pickup`. Expect a valid success at step 130. Run `./reproduce replay all` to execute the full suite sequentially. Each run gets a new directory under `results/sky-isaac/`.
-3. Read `comparison.json` and the final line of `evaluation.jsonl`. Open `index.html` locally for a three-camera viewer with a command slider. Report mismatches, including failures that now pass. Keep the original `reference/` unchanged.
-4. If the question concerns perception, run `./reproduce desktop TASK` or `./reproduce desktop all`. This runs the interface offscreen, feeds the saved text into its input field and compares the newly generated requests, acceptance and cumulative steps per turn. `./reproduce movie RUN_ID` turns a desktop or live UI recording into `replay.mp4`. A scripted desktop run uses its own clock.
-
-The default desktop check fails on a changed submission, acceptance, step trace or final outcome. If only the generated motion request changes, it records the exact difference in `comparison.json`. Use `./reproduce desktop all --strict` to fail on those differences as well.
-
-The [native replay check](replay-validation.csv) matched all ten original pass flags, scores, step counts and termination reasons. The [desktop check](desktop-validation.csv) also matched all ten pass flags and scores. Five tasks produced different [vision-derived requests](desktop-differences.csv) on new renders. For `stack_blocks`, the same turn 3 `SNAP` command gave Y = −222.22 mm on the original image and −221.22 mm on the new image. Turn 4 ended one step earlier and the task passed in 380 steps instead of 381. The step check flagged this difference.
-
-Both scripted modes reuse past decisions. They do not measure new agent performance. Physics, rendering and image-derived coordinates can vary across machines.
-
-## How a command moves the robot
-
-```mermaid
-flowchart LR
-  A["Skydive on Mac mini"] -->|"one command"| B["RUA desktop<br/>RGB tools and calibration"]
-  B -->|"motion request over SSH"| C["X5 inverse kinematics<br/>joint targets"]
-  C --> D["Isaac Sim and PhysX<br/>RTX PRO 6000"]
-  D -->|"head, wrists, arm state"| B
-  B -->|"updated screen"| A
-  D --> E["RoboDojo evaluator"]
-  E --> F["Post-run score"]
-```
-
-On [turn 3 of the pickup](reference/general_pickup/turns.csv), Skydive typed `R AIM 495 224 4`. The last number is an estimated height of 4 mm above the table. [Camera calibration](sky_calibration.py) intersects the pixel ray with that horizontal plane. The result is `R XY 390.53 -57.58` in millimetres. The controller turns this into joint targets. The right arm moves above the scissors and the next image informs the descent.
-
-![The original desktop at turn five of push_T showing the head view, both wrists, gripper state and the input field](station.jpg)
-
-*The original [push_T retest](reference/push_T/turns.csv) after turn 5. The red T must slide onto the grey outline. The status line shows the position and angle estimated from RGB before the first push.*
-
-The client displays three 640 × 480 RGB views, the task and robot readings. The tools have camera calibration and table height. The [observation filter](policy_io.py) excludes object poses, depth maps, segmentation, reward and success. MuJoCo supplies robot kinematics. Isaac Sim advances the scene, including contact and gravity. A command can span many 40 ms control steps. Physics pauses between commands while the wall clock keeps running.
-
-## Live Skydive
-
-Use a Mac with [Skydive access](https://learn.chatgpt.com/docs/features/skydive) and a configured [remote worker](WORKER.md). The repository supplies the station and original Chinese prompts. The desktop agent runs separately.
-
-```bash
-export SKY_HOST=isaac-worker   # a working SSH alias for the Linux host
-export PYTHON=python3.12
-./reproduce live general_pickup
-```
-
-1. Copy the prompt printed at startup. Wait for **可输入** in the full-screen station, then send that prompt to a fresh Skydive session. Keep the station visible. Only use the task window. Do not give the agent the repository, evaluation logs, previous commands or simulator internals.
-2. The agent enters one command at the bottom and presses Return. Wait for **可输入** and an updated view before the next command. `DONE` declares completion and `STOP` gives up. Each task has at most 50 submissions, including checks, rejected commands and termination. A separate simulator step budget applies.
-3. After the group closes, read the printed summary and `turns.csv`. Use `./reproduce movie RUN_ID` for a video of the UI with its real submission and response times. Frames change on submission or return, with no synthesized intermediate motion. Record any human intervention or changed prompt.
-
-The keys of [suite.json](suite.json) are case-sensitive task IDs. The launcher selects the historical controller under [profiles/](profiles/) and the corresponding [prompt](prompts/). It accepts up to four different tasks sharing the same prompt and profile, for example `./reproduce live general_pickup stack_blocks`. Each preloaded task requires its own simulator process. Single-task runs minimize GPU memory and avoid carry-over context.
-
-### Task groups
-
-These invocations cover the selected tasks with their corresponding prompts. Run one line per session. For the button task the archived prompt was `prompt-v3.txt`, included here as [press_by_number.txt](prompts/press_by_number.txt).
-
-```bash
-./reproduce live general_pickup stack_blocks
-./reproduce live press_by_number
-./reproduce live stack_bowls hang_mugs
-./reproduce live swap_blocks deposit_coin
-./reproduce live push_T insert_tubes
-./reproduce live put_bottles_into_dustbin
-```
-
-The original swap and coin session followed an earlier T push. The selected T push and tubes preceded an interrupted bottle attempt. The commands above omit those other attempts and cannot recreate the previous conversational context. The final bottle retry ran on its own.
+The two scripted replays reuse saved decisions. See the [run guide](guides/running.md) for setup, expected differences and the live task groups.
 
 ## Protocol
 
-**Selection.** The table takes the latest complete retest of each task at seed 0, layout 0. It includes one `push_T` and the last complete bottle retry. The [history](reference/history.csv) separately lists 10 first attempts and 11 complete retests. Interrupted episodes are excluded. Some tasks ran in groups and could share preceding session context.
+- **Inputs.** The window shows the task, head and wrist RGB images, and robot state. Tools use camera calibration and table height. The [observation filter](policy_io.py) excludes object poses, depth maps, segmentation, rewards and success signals.
+- **Control.** Each typed command can span multiple 40 ms steps. MuJoCo handles robot kinematics. Isaac Sim handles physics and rendering on a remote GPU. Physics pauses between commands while the wall clock continues.
+- **Selection.** We use the latest complete retest per task at seed 0 and layout 0. The [history](reference/history.csv) contains 10 first attempts and 11 completed retests. Interrupted runs are excluded. Some runs shared session context. Earlier attempts informed the prompts and tools. The agent received no task-specific weight updates or demonstration trajectories.
+- **Scoring.** A pass requires both `valid` and `success` from the [evaluator](sky_score.py). Partial credit contributes only to points. The three failed retests were hanging mugs, depositing a coin and binning bottles.
+- **Timing.** The first task in a group starts at prompt submission and later tasks start at presentation. All end at the task end event. The [timing notes](guides/running.md#timing) explain what the measurements include.
 
-**Zero-shot.** The agent received no task-specific weight updates or demonstration trajectories. Humans wrote prompts, calibration and motion tools, refining some after earlier attempts. These are retests on fixed scenes, so the pass fraction does not estimate first-try performance or generalization to unseen layouts.
+## Repository map
 
-**Scoring.** [The worker](sky_score.py) records RoboDojo's terminal outcome independently of the UI. A pass requires both `valid` and `success`. Partial points count toward the score only. The mug run left one mug hanging, the coin landed on the box beside the slot, and all four bottles stayed on the table. Submitting `DONE` cannot award a pass.
+| Path | Contents |
+| --- | --- |
+| [reference/](reference/) | Initial state, timestamped commands, motion requests and evaluations |
+| [profiles/](profiles/) · [prompts/](prompts/) | Five historical controller versions and the original Chinese prompts |
+| [suite.json](suite.json) · [assets.lock.json](assets.lock.json) | Task definitions, run IDs and upstream asset hashes |
+| [validation/](validation/) | Replay checks, differences on fresh renders and preview media |
+| [docs/](docs/) | [Interactive replay site](https://by-luckk.github.io/skydive-robot-harness/) and five recordings · [Local preview](guides/gallery.md) |
 
-**Timing.** The Mac mini communicated with a Linux RTX PRO 6000 Blackwell worker over SSH via Tailscale. The median ready-to-submit interval was **1.429 s** across 226 noninitial turns. This includes observing, deciding, scheduling and typing. The median action round trip was **1.520 s** across 192 returned observations, including transport, simulation, rendering and image encoding/decoding. Neither isolates model inference.
-
-The original first task in a group was timed from prompt submission. Later tasks start at presentation. All end at the task's end event and exclude environment preload. The launcher defaults to presentation time unless a `request.json` containing `{"request_ms": ...}` in Unix milliseconds is supplied in the run directory before summarization. Compare timing only with the same clock origin. The offline verifier checks task duration against `timing` in each `result.json` and every wait interval against `ready_ms` and `submit_ms`. The transport measures `rtt_ms` separately using a monotonic clock.
-
-## What's included
-
-- [Reference records](reference/) contain initial arm state, the original desktop timestamps and offsets, commands, post-vision requests and final evaluations. A blank `request` marks a local operation. A sent request with a blank `rtt_ms` was rejected.
-- [Controller profiles](profiles/) preserve five versions used by the recorded tasks. The release extracts the relevant RUA code, replaces machine-specific launch paths, and omits unrelated scenes and rendering meshes from the IK model.
-- [Asset manifest](assets.lock.json) lists sizes and SHA-256 hashes. [Worker setup](WORKER.md) links upstream source and assets. The repository excludes simulator binaries, USDs, videos, private workspace links and credentials.
+The project uses [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) and Isaac Sim. See [worker setup](WORKER.md) for pinned sources, asset terms and installation. Simulator binaries and scene assets are excluded.
