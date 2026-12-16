@@ -19,6 +19,16 @@ The [manifest](../latest/episodes.csv) lists each run, operator, version, seed, 
 - The [wait log](../latest/waits.csv) marks intervals that include a desktop lock. Each interval runs from the last ready observation to the next command. The exact lock duration is unknown. The player offers a skip button during these intervals and the raw video keeps the entire wait.
 - The [original ten-task benchmark](../RESULTS.md) stays frozen for reproducibility. Later versions and layouts in the gallery can have different outcomes. The archived controllers support the original ten-task suite. The expanded gallery provides recorded evidence and commands.
 
+## G12 sessions
+
+The gallery draws on 100 completed Skydive attempts across 54 task IDs. The earlier 69 attempts covered 24 IDs. The G12 sessions added 30 IDs in 31 attempts, including one follow-up. Seven of those 30 tasks passed. All 31 G12 attempts use seed 0, layout 0 and the [same Chinese instructions](../latest/g12.txt). The station presents the benchmark goal in English. Skydive sees three RGB views, robot readings and calibration overlays. The worker sends no object state, reward or pass signal to the controller.
+
+Each session starts with one prompt and runs up to four tasks in sequence. Skydive can retain context across tasks in that session. Every task has a 50-submission limit and a separate simulator step limit. A submission can be a measurement, a preview, an action sequence or an end command. The evaluator can report success even if Skydive stops without declaring completion.
+
+One follow-up was triggered by a zero-step run. When the previous task reached the 50-submission limit, the station switched to sorting nesting dolls. Skydive submitted only `DONE` on that task. The evaluator recorded a failure with zero simulation steps. We repeated it in a separate session with the same instructions and layout. The selected replay shows 14 submissions and 214 simulator steps. It also ended without a pass.
+
+The [manifest](../latest/episodes.csv) identifies the controller version for each video. The G12 prompt documents what the operator received. The ten-task reproduction commands use the controllers from that earlier experiment.
+
 ## Updating the page
 
 Replace a task's MP4, thumbnail, manifest row and command CSV together. Keep one row per task ID. Then run `python3 tools/gallery.py` to rebuild [gallery.js](../docs/gallery.js) and verify hashes and timestamps. Check the homepage counts, preview and documentation before publishing.

@@ -11,6 +11,11 @@ const gallery = {
     "press_by_number",
     "stack_blocks_by_language",
     "solve_equation",
+    "cover_blocks",
+    "arrange_largest_number",
+    "classify_objects_by_language",
+    "classify_objects",
+    "match_and_pick_from_conveyor",
     "hang_mugs",
     "deposit_coin",
     "fasten_screws",
@@ -34,7 +39,22 @@ const gallery = {
     "play_stacking_toy",
     "pick_from_conveyor_by_image",
     "play_tic_tac_toe",
-    "fill_pen_holder"
+    "fill_pen_holder",
+    "stack_bowls_random",
+    "play_Xylophone",
+    "swap_T",
+    "sort_nesting_dolls_by_size",
+    "organize_table",
+    "make_toast_random",
+    "imitate_sorting_sequence",
+    "insert_key",
+    "align_blocks",
+    "pack_objects_into_box_random",
+    "make_toast",
+    "store_tools_in_toolbox",
+    "build_tower",
+    "plug_in_charger",
+    "pour_by_language"
   ],
   "tasks": {
     "stack_bowls": {
@@ -1237,6 +1257,804 @@ const gallery = {
         [
           68406,
           "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "cover_blocks": {
+      "task": "cover_blocks",
+      "title": "Cover blocks",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1210404989-11",
+      "seed": 0,
+      "layout": 0,
+      "passed": true,
+      "points": 100,
+      "submits": 28,
+      "steps": 587,
+      "step_limit": 800,
+      "reason": "success",
+      "clock": "present",
+      "elapsed_ms": 106158,
+      "view": "row",
+      "goal": "Cover the blocks from left to right, remember their colors, then uncover them in the order: red, green, and blue.",
+      "turns": [
+        [
+          5919,
+          "L LOOK 212 295 20 60"
+        ],
+        [
+          14232,
+          "L TRI 206 290 396 278"
+        ],
+        [
+          18350,
+          "L TRI 210 289 396 278"
+        ],
+        [
+          22403,
+          "L ? GRIP 40 0 140 TO 224 252 20 40"
+        ],
+        [
+          23623,
+          "L GO"
+        ],
+        [
+          29930,
+          "L PLACE"
+        ],
+        [
+          35169,
+          "L ? TAKE 320 289 64 40 0 140 TO 322 252 20 40"
+        ],
+        [
+          36196,
+          "L GO"
+        ],
+        [
+          41450,
+          "L PLACE"
+        ],
+        [
+          45940,
+          "L HOME"
+        ],
+        [
+          49894,
+          "R LOOK 435 289 50 75"
+        ],
+        [
+          56480,
+          "R TRI 435 289 255 263"
+        ],
+        [
+          58025,
+          "R ? GRIP 40 0 140 TO 417 252 20 40"
+        ],
+        [
+          58998,
+          "R GO"
+        ],
+        [
+          62765,
+          "R PLACE"
+        ],
+        [
+          66808,
+          "L LOOK 217 238 50 75"
+        ],
+        [
+          70641,
+          "L TRI 217 238 379 184"
+        ],
+        [
+          72499,
+          "L ? GRIP 40 0 140 TO 210 289 64 40"
+        ],
+        [
+          73251,
+          "L GO"
+        ],
+        [
+          77484,
+          "L PLACE"
+        ],
+        [
+          82576,
+          "R ? TAKE 425 238 70 40 0 140 TO 435 289 69 40"
+        ],
+        [
+          83328,
+          "R GO"
+        ],
+        [
+          86779,
+          "R PLACE"
+        ],
+        [
+          90759,
+          "L ? TAKE 322 238 70 40 0 140 TO 320 289 64 40"
+        ],
+        [
+          91792,
+          "L GO"
+        ],
+        [
+          96008,
+          "L PLACE"
+        ],
+        [
+          99632,
+          "L HOME | R HOME"
+        ],
+        [
+          106125,
+          "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "arrange_largest_number": {
+      "task": "arrange_largest_number",
+      "title": "Arrange digits",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1210404989-13",
+      "seed": 0,
+      "layout": 0,
+      "passed": true,
+      "points": 100,
+      "submits": 35,
+      "steps": 506,
+      "step_limit": 1050,
+      "reason": "success",
+      "clock": "present",
+      "elapsed_ms": 158417,
+      "view": "row",
+      "goal": "Arrange the numbers from left to right to form the largest possible number, and place them on the pad.",
+      "turns": [
+        [
+          10466,
+          "L LOOK 188 284 5 25"
+        ],
+        [
+          19405,
+          "L TRI 188 284 384 157"
+        ],
+        [
+          25487,
+          "L ? GRIP 14 0 100 TO 264 225 5 19"
+        ],
+        [
+          27399,
+          "L GO"
+        ],
+        [
+          32099,
+          "L PLACE"
+        ],
+        [
+          39368,
+          "L ? TAKE 224 248 8 14 0 100 TO 303 225 5 19"
+        ],
+        [
+          44640,
+          "L GO"
+        ],
+        [
+          54400,
+          "L PLACE"
+        ],
+        [
+          61832,
+          "L HOME"
+        ],
+        [
+          66021,
+          "L ? FLEX -38 -61 200 90 0"
+        ],
+        [
+          67183,
+          "L GO"
+        ],
+        [
+          69488,
+          "L HOME"
+        ],
+        [
+          73669,
+          "R LOOK 448 271 5 25"
+        ],
+        [
+          78416,
+          "R TRI 448 271 252 154"
+        ],
+        [
+          79874,
+          "R ? GRIP 14 0 100 TO 341 225 5 19"
+        ],
+        [
+          81302,
+          "R GO"
+        ],
+        [
+          86325,
+          "R PLACE"
+        ],
+        [
+          93908,
+          "R ? FLEX 47 -61 200 90 0"
+        ],
+        [
+          94696,
+          "R GO"
+        ],
+        [
+          96666,
+          "R HOME"
+        ],
+        [
+          99541,
+          "L LOOK 147 231 5 25"
+        ],
+        [
+          103268,
+          "L ? TAKE 147 231 8 14 0 100 TO 379 225 5 19"
+        ],
+        [
+          106202,
+          "L ? TAKE 147 231 8 14 90 100 TO 379 225 5 19"
+        ],
+        [
+          109930,
+          "L ? TAKE 147 231 8 14 0 100"
+        ],
+        [
+          117638,
+          "L GO"
+        ],
+        [
+          120923,
+          "L ? PUT 379 225 5 19 100"
+        ],
+        [
+          129688,
+          "L ? PUT 379 225 5 26 100"
+        ],
+        [
+          133216,
+          "L ? PUT 373 225 5 22 100"
+        ],
+        [
+          136066,
+          "L ? PUT 379 225 5 26 100"
+        ],
+        [
+          137192,
+          "L GO"
+        ],
+        [
+          145403,
+          "L ? FLEX 131 -61 200 60 -15"
+        ],
+        [
+          146505,
+          "L GO"
+        ],
+        [
+          148759,
+          "L HOME"
+        ],
+        [
+          156340,
+          "L HOME"
+        ],
+        [
+          158381,
+          "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "classify_objects_by_language": {
+      "task": "classify_objects_by_language",
+      "title": "Sort by instruction",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1214405787-15",
+      "seed": 0,
+      "layout": 0,
+      "passed": true,
+      "points": 100,
+      "submits": 50,
+      "steps": 999,
+      "step_limit": 1100,
+      "reason": "success",
+      "clock": "present",
+      "elapsed_ms": 239212,
+      "view": "row",
+      "goal": "Put car objects into the left basket, watch objects into the middle basket, and wooden_toy objects into the right basket, then reset the robot arm.",
+      "turns": [
+        [
+          10842,
+          "L LOOK 190 295 10 45"
+        ],
+        [
+          20003,
+          "L RAY 190 276"
+        ],
+        [
+          23862,
+          "L TRI 190 276 434 140"
+        ],
+        [
+          28140,
+          "L ? GRIP 22 90 180 TO 190 175 60 150"
+        ],
+        [
+          31937,
+          "L ? GRIP 22 90 160"
+        ],
+        [
+          35096,
+          "L ? GRIP 22 60 180 TO 190 175 60 150"
+        ],
+        [
+          39559,
+          "GO"
+        ],
+        [
+          48401,
+          "L PLACE"
+        ],
+        [
+          54844,
+          "R LOOK 490 238 15 70"
+        ],
+        [
+          60935,
+          "R TRI 490 238 245 219"
+        ],
+        [
+          63781,
+          "R ? GRIP 25 -60 180 TO 450 175 60 150"
+        ],
+        [
+          66083,
+          "GO"
+        ],
+        [
+          71476,
+          "R PLACE"
+        ],
+        [
+          81298,
+          "L ? TAKE 350 274 30 22 -45 180 TO 190 175 60 150"
+        ],
+        [
+          84254,
+          "L GO"
+        ],
+        [
+          90732,
+          "L G"
+        ],
+        [
+          96526,
+          "L TRI 322 302 315 360"
+        ],
+        [
+          99846,
+          "L TRI 322 302 315 385"
+        ],
+        [
+          104429,
+          "L ? GRIP 18 -45 180 TO 190 175 60 150"
+        ],
+        [
+          105845,
+          "L GO"
+        ],
+        [
+          110227,
+          "L PLACE"
+        ],
+        [
+          117013,
+          "L HOME"
+        ],
+        [
+          121732,
+          "R LOOK 190 235 0 80"
+        ],
+        [
+          124749,
+          "R VIEW"
+        ],
+        [
+          128992,
+          "R LOOK 190 235 0 80"
+        ],
+        [
+          135369,
+          "R TRI 190 235 259 165"
+        ],
+        [
+          139802,
+          "R ? GRIP 30 0 180 TO 450 175 60 150"
+        ],
+        [
+          142204,
+          "R ? GRIP 30 -60 180 TO 450 175 60 150"
+        ],
+        [
+          146773,
+          "R HOME"
+        ],
+        [
+          150820,
+          "L LOOK 190 235 0 70"
+        ],
+        [
+          156685,
+          "L ? TAKE 190 235 42 30 60 180 TO 450 175 60 150"
+        ],
+        [
+          160278,
+          "L ? TAKE 190 235 42 30 60 180"
+        ],
+        [
+          162275,
+          "L GO"
+        ],
+        [
+          167937,
+          "L ? PUT 450 175 60 150 200"
+        ],
+        [
+          170713,
+          "L ? PUT 370 320 0 40 200"
+        ],
+        [
+          172783,
+          "L GO"
+        ],
+        [
+          180129,
+          "L HOME"
+        ],
+        [
+          184522,
+          "R LOOK 373 316 0 60"
+        ],
+        [
+          189369,
+          "R ? TAKE 373 316 25 22 -60 180 TO 450 175 60 150"
+        ],
+        [
+          191249,
+          "R GO"
+        ],
+        [
+          196455,
+          "R PLACE"
+        ],
+        [
+          208714,
+          "L ? TAKE 258 267 8 16 0 150 TO 320 175 35 60"
+        ],
+        [
+          210130,
+          "L VIEW"
+        ],
+        [
+          213867,
+          "L ? TAKE 258 267 8 16 0 150 TO 320 175 35 60"
+        ],
+        [
+          215223,
+          "L GO"
+        ],
+        [
+          219836,
+          "L PLACE"
+        ],
+        [
+          226230,
+          "L ? TAKE 307 236 8 16 0 150 TO 340 180 35 60"
+        ],
+        [
+          227317,
+          "L GO"
+        ],
+        [
+          231364,
+          "L PLACE"
+        ],
+        [
+          235692,
+          "L HOME | R HOME"
+        ]
+      ],
+      "waits": []
+    },
+    "classify_objects": {
+      "task": "classify_objects",
+      "title": "Classify objects",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1222407099-23",
+      "seed": 0,
+      "layout": 0,
+      "passed": true,
+      "points": 100,
+      "submits": 45,
+      "steps": 1038,
+      "step_limit": 1100,
+      "reason": "success",
+      "clock": "present",
+      "elapsed_ms": 218524,
+      "view": "row",
+      "goal": "Sort the objects by category into the three baskets.",
+      "turns": [
+        [
+          7667,
+          "L LOOK 183 240 10 45"
+        ],
+        [
+          15437,
+          "L ? TAKE 183 240 30 22 115 160 TO 322 175 5 85"
+        ],
+        [
+          17658,
+          "L GO"
+        ],
+        [
+          29657,
+          "L PLACE"
+        ],
+        [
+          35574,
+          "L VIEW"
+        ],
+        [
+          38050,
+          "L LOOK 118 250 10 45"
+        ],
+        [
+          42382,
+          "L ? TAKE 118 250 30 22 45 160 TO 300 180 5 100"
+        ],
+        [
+          45275,
+          "L ? TAKE 118 250 30 22 90 160 TO 300 180 5 100"
+        ],
+        [
+          46592,
+          "L ? TAKE 118 250 30 22 45 160"
+        ],
+        [
+          47764,
+          "L GO"
+        ],
+        [
+          52409,
+          "L ? PUT 300 180 5 100 170"
+        ],
+        [
+          54685,
+          "L GO"
+        ],
+        [
+          60037,
+          "L HOME"
+        ],
+        [
+          63245,
+          "R LOOK 520 260 10 45"
+        ],
+        [
+          72026,
+          "R ? TAKE 520 260 30 22 -45 180 TO 320 180 5 130"
+        ],
+        [
+          73092,
+          "R ? TAKE 520 260 30 22 -45 180"
+        ],
+        [
+          73891,
+          "R GO"
+        ],
+        [
+          77776,
+          "R ? PUT 320 180 5 130 180"
+        ],
+        [
+          80002,
+          "R GO"
+        ],
+        [
+          87245,
+          "R HOME"
+        ],
+        [
+          91723,
+          "L LOOK 358 251 0 20"
+        ],
+        [
+          104168,
+          "L ? TAKE 358 251 5 15 0 180 TO 190 175 60 100"
+        ],
+        [
+          108493,
+          "L GO"
+        ],
+        [
+          118932,
+          "L PLACE"
+        ],
+        [
+          126612,
+          "L ? TAKE 398 277 5 15 0 180 TO 190 175 60 100"
+        ],
+        [
+          129329,
+          "L GO"
+        ],
+        [
+          138398,
+          "L PLACE"
+        ],
+        [
+          145260,
+          "L HOME"
+        ],
+        [
+          149043,
+          "R ? TAKE 426 234 8 16 90 170 TO 449 175 60 100"
+        ],
+        [
+          151011,
+          "R VIEW"
+        ],
+        [
+          154492,
+          "R ? TAKE 426 234 8 16 90 170 TO 449 175 60 100"
+        ],
+        [
+          157872,
+          "R ? TAKE 426 234 8 16 80 170 TO 449 175 60 100"
+        ],
+        [
+          159983,
+          "R ? TAKE 426 234 8 16 90 170"
+        ],
+        [
+          162498,
+          "R GO"
+        ],
+        [
+          168515,
+          "R ? PUT 449 175 60 120 170"
+        ],
+        [
+          171144,
+          "R GO"
+        ],
+        [
+          181912,
+          "R ? TAKE 426 234 8 16 60 170 TO 449 175 60 120"
+        ],
+        [
+          183699,
+          "R GO"
+        ],
+        [
+          191053,
+          "R G"
+        ],
+        [
+          196500,
+          "R LOOK 426 234 0 20"
+        ],
+        [
+          200531,
+          "R ? EDGE 330 285 390 318 5 15 170 TO 449 175 60 120"
+        ],
+        [
+          202485,
+          "R GO"
+        ],
+        [
+          207468,
+          "R PLACE"
+        ],
+        [
+          213122,
+          "R HOME"
+        ],
+        [
+          218485,
+          "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "match_and_pick_from_conveyor": {
+      "task": "match_and_pick_from_conveyor",
+      "title": "Match on conveyor",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1226408237-26",
+      "seed": 0,
+      "layout": 0,
+      "passed": true,
+      "points": 100,
+      "submits": 14,
+      "steps": 329,
+      "step_limit": 700,
+      "reason": "success",
+      "clock": "request",
+      "elapsed_ms": 89024,
+      "view": "row",
+      "goal": "Remember the first object on the conveyor, then pick the matching object when it appears again.",
+      "turns": [
+        [
+          8680,
+          "R WAIT"
+        ],
+        [
+          12323,
+          "L VIEW"
+        ],
+        [
+          16327,
+          "R VIEW"
+        ],
+        [
+          19845,
+          "L HOME | R HOME"
+        ],
+        [
+          25901,
+          "L VIEW"
+        ],
+        [
+          30057,
+          "L HOME | R HOME"
+        ],
+        [
+          36308,
+          "R HOME | L HOME | R HOME | L HOME"
+        ],
+        [
+          43302,
+          "L HOME | R HOME"
+        ],
+        [
+          54348,
+          "L LOOK 100 215 5 25"
+        ],
+        [
+          62017,
+          "L TRI 139 214 493 212"
+        ],
+        [
+          71813,
+          "L ? TAKE 225 214 7 14 90 120"
+        ],
+        [
+          77812,
+          "L ? TAKE 195 214 7 14 90 120"
+        ],
+        [
+          82730,
+          "L GO"
+        ],
+        [
+          88985,
+          "DONE"
         ]
       ],
       "waits": []
@@ -5202,6 +6020,2312 @@ const gallery = {
         [
           289381,
           "L HOME | R HOME"
+        ]
+      ],
+      "waits": []
+    },
+    "stack_bowls_random": {
+      "task": "stack_bowls_random",
+      "title": "Stack bowls \u00b7 random",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1210404989-10",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 32,
+      "steps": 498,
+      "step_limit": 800,
+      "reason": "policy_eof",
+      "clock": "request",
+      "elapsed_ms": 166155,
+      "view": "row",
+      "goal": "Stack the three bowls together.",
+      "turns": [
+        [
+          8589,
+          "L LOOK 160 208 20 50"
+        ],
+        [
+          24044,
+          "L ? WEDGE 390 390 440 390 35 28 170"
+        ],
+        [
+          32413,
+          "L GO"
+        ],
+        [
+          38962,
+          "L BEFORE"
+        ],
+        [
+          44876,
+          "L ? SHIFT 160 200 25 460 300 25 75 200"
+        ],
+        [
+          47695,
+          "L ? SHIFT 160 200 25 300 315 25 35 180"
+        ],
+        [
+          48834,
+          "L GO"
+        ],
+        [
+          55735,
+          "L HOME"
+        ],
+        [
+          61512,
+          "R LOOK 490 190 20 50"
+        ],
+        [
+          68454,
+          "R ? WTAKE 230 160 20 18 0 170"
+        ],
+        [
+          72728,
+          "R ? WEDGE 210 270 260 270 35 28 170"
+        ],
+        [
+          74802,
+          "R GO"
+        ],
+        [
+          89231,
+          "R TILT 45"
+        ],
+        [
+          93924,
+          "R PIN 505 160 140"
+        ],
+        [
+          96021,
+          "R ? PUT 465 300 25 95 200"
+        ],
+        [
+          97343,
+          "R GO"
+        ],
+        [
+          103597,
+          "R HOME"
+        ],
+        [
+          108573,
+          "L LOOK 355 390 20 80"
+        ],
+        [
+          115858,
+          "L TRI 355 332 400 145"
+        ],
+        [
+          118077,
+          "L TRI 355 332 495 160"
+        ],
+        [
+          122664,
+          "L TRI 355 332 520 230"
+        ],
+        [
+          126506,
+          "L TRI 355 332 480 160"
+        ],
+        [
+          130943,
+          "L ? EDGE 335 335 375 335 44 40 170"
+        ],
+        [
+          132593,
+          "L GO"
+        ],
+        [
+          138480,
+          "L TILT 45"
+        ],
+        [
+          142512,
+          "L ? FLEX 80 -240 200 45 90"
+        ],
+        [
+          145642,
+          "L PIN 370 385 100"
+        ],
+        [
+          148509,
+          "L ? PUT 460 300 25 140 220"
+        ],
+        [
+          151477,
+          "L ? PUT 400 340 25 110 200"
+        ],
+        [
+          155568,
+          "L GO"
+        ],
+        [
+          161869,
+          "L HOME"
+        ],
+        [
+          166124,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "play_Xylophone": {
+      "task": "play_Xylophone",
+      "title": "Play the xylophone",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1210404989-12",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 31,
+      "steps": 455,
+      "step_limit": 500,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 247542,
+      "view": "row",
+      "goal": "Pick up the mallet and strike all xylophone keys from left to right.",
+      "turns": [
+        [
+          5043,
+          "L LOOK 225 278 8 22"
+        ],
+        [
+          14576,
+          "L ? WEDGE 373 30 380 95 10 16 140"
+        ],
+        [
+          16852,
+          "L GO"
+        ],
+        [
+          30223,
+          "L D 0 0 40"
+        ],
+        [
+          41709,
+          "R LOOK 250 260 80 180"
+        ],
+        [
+          47358,
+          "R TRI 250 260 245 147"
+        ],
+        [
+          48553,
+          "L PIN 250 260 152"
+        ],
+        [
+          49669,
+          "R HOME"
+        ],
+        [
+          57259,
+          "L TRI 224 204 523 102"
+        ],
+        [
+          62352,
+          "L MAP 224 205 25"
+        ],
+        [
+          70668,
+          "L TRI 215 226 526 104"
+        ],
+        [
+          74401,
+          "L ? CARRY -214 -21 100 90 72"
+        ],
+        [
+          76745,
+          "L ? GUIDE -214 -21 100 90 72"
+        ],
+        [
+          78162,
+          "L GO"
+        ],
+        [
+          87128,
+          "L ? CARRY -214 -21 60 90 87"
+        ],
+        [
+          88194,
+          "L GO"
+        ],
+        [
+          93985,
+          "L ? CARRY -214 -21 40 90 87"
+        ],
+        [
+          100859,
+          "L GO"
+        ],
+        [
+          109142,
+          "L MAP 355 214 25"
+        ],
+        [
+          112723,
+          "L MAP 215 203 25"
+        ],
+        [
+          128060,
+          "L D 0 0 20 | L D 40 -4 0 | L D 0 0 -20"
+        ],
+        [
+          157238,
+          "L D 0 0 20 | L D 40 -4 0 | L D 0 0 -20"
+        ],
+        [
+          177621,
+          "L D 0 0 20 | L D 40 -4 0 | L D 0 0 -20"
+        ],
+        [
+          190318,
+          "L D 0 0 20 | L D 40 -4 0 | L D 0 0 -20"
+        ],
+        [
+          195781,
+          "L D 0 0 20 | L D 40 -4 0 | L D 0 0 -20"
+        ],
+        [
+          205555,
+          "L D 0 0 20 | L D 40 -4 0 | L D 0 0 -20"
+        ],
+        [
+          210944,
+          "L D 0 0 20 | L D 40 -4 0 | L D 0 0 -20"
+        ],
+        [
+          227988,
+          "L ? PUT 300 330 0 40 120"
+        ],
+        [
+          230834,
+          "L GO"
+        ],
+        [
+          237652,
+          "L HOME | R HOME"
+        ],
+        [
+          247511,
+          "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "swap_T": {
+      "task": "swap_T",
+      "title": "Swap T blocks",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1214405787-14",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 23,
+      "steps": 400,
+      "step_limit": 400,
+      "reason": "step_limit",
+      "clock": "request",
+      "elapsed_ms": 112293,
+      "view": "row",
+      "goal": "Pick up the two T-shaped blocks, swap their positions, and place them back with the correct orientations.",
+      "turns": [
+        [
+          7060,
+          "L LOOK 280 273 10 30"
+        ],
+        [
+          15721,
+          "L TRI 280 273 387 231"
+        ],
+        [
+          21055,
+          "L TRI 280 273 387 245"
+        ],
+        [
+          27289,
+          "L SITE"
+        ],
+        [
+          29779,
+          "L ? GRIP 15 90 140 TO 200 250 0 15"
+        ],
+        [
+          32595,
+          "GO"
+        ],
+        [
+          37662,
+          "L PLACE"
+        ],
+        [
+          43223,
+          "L HOME"
+        ],
+        [
+          51476,
+          "R LOOK 364 282 10 25"
+        ],
+        [
+          56864,
+          "R TRI 364 282 260 244"
+        ],
+        [
+          63956,
+          "R SITE"
+        ],
+        [
+          66087,
+          "R ? GRIP 15 45 140 TO 290 276 14 15"
+        ],
+        [
+          67983,
+          "GO"
+        ],
+        [
+          76275,
+          "R PLACE"
+        ],
+        [
+          81210,
+          "R HOME"
+        ],
+        [
+          86862,
+          "L LOOK 195 247 10 25"
+        ],
+        [
+          91863,
+          "L TRI 195 247 395 155"
+        ],
+        [
+          93967,
+          "L ? GRIP 15 90 140 TO 350 276 14 15"
+        ],
+        [
+          96184,
+          "GO"
+        ],
+        [
+          99951,
+          "L PLACE"
+        ],
+        [
+          107443,
+          "L Z 140"
+        ],
+        [
+          110468,
+          "L Z 60"
+        ],
+        [
+          112255,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "sort_nesting_dolls_by_size": {
+      "task": "sort_nesting_dolls_by_size",
+      "title": "Sort nesting dolls",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1216409242-16",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 14,
+      "steps": 214,
+      "step_limit": 1050,
+      "reason": "policy_eof",
+      "clock": "request",
+      "elapsed_ms": 132010,
+      "view": "row",
+      "goal": "Arrange the five nesting dolls in a row from left to right, from smallest to largest.",
+      "turns": [
+        [
+          13978,
+          "L VIEW"
+        ],
+        [
+          26077,
+          "L LOOK 130 240 40 160"
+        ],
+        [
+          43441,
+          "L TRI 130 240 336 247"
+        ],
+        [
+          49117,
+          "L TRI 120 275 265 196"
+        ],
+        [
+          63275,
+          "L ? GRIP 55 0 180 TO 400 340 0 55"
+        ],
+        [
+          76064,
+          "L GO"
+        ],
+        [
+          91478,
+          "L G"
+        ],
+        [
+          97699,
+          "L VIEW"
+        ],
+        [
+          108813,
+          "L ? TAKE 232 282 35 30 90 180"
+        ],
+        [
+          113412,
+          "L GO"
+        ],
+        [
+          118832,
+          "L G"
+        ],
+        [
+          121197,
+          "L VIEW"
+        ],
+        [
+          128231,
+          "L HOME"
+        ],
+        [
+          131972,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "organize_table": {
+      "task": "organize_table",
+      "title": "Organize table",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1214405787-17",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 50,
+      "submits": 47,
+      "steps": 778,
+      "step_limit": 1000,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 344195,
+      "view": "row",
+      "goal": "Place the alarm clock on the drawer, put the figurine on the stand, place the mouse on the mouse pad, and push the keyboard into the frame.",
+      "turns": [
+        [
+          14110,
+          "R VIEW"
+        ],
+        [
+          20119,
+          "R ? TAKE 475 225 20 20 0 140 TO 540 210 1 21"
+        ],
+        [
+          21125,
+          "R GO"
+        ],
+        [
+          30126,
+          "R PLACE"
+        ],
+        [
+          36285,
+          "L LOOK 254 190 0 80"
+        ],
+        [
+          61077,
+          "L TRI 254 190 392 172"
+        ],
+        [
+          64451,
+          "L TRI 252 176 390 129"
+        ],
+        [
+          67767,
+          "L LOOK 196 100 100 250"
+        ],
+        [
+          70349,
+          "L VIEW"
+        ],
+        [
+          77522,
+          "L LOOK 196 100 100 250"
+        ],
+        [
+          87798,
+          "L TRI 196 100 356 189"
+        ],
+        [
+          93184,
+          "L TRI 177 119 359 196"
+        ],
+        [
+          96844,
+          "L ? TAKE 252 176 79 45 0 330 TO 100 85 197 243"
+        ],
+        [
+          98636,
+          "L ? TAKE 252 176 79 45 90 330 TO 100 85 197 243"
+        ],
+        [
+          101066,
+          "L ? TAKE 252 176 79 45 0 300 TO 150 95 197 243"
+        ],
+        [
+          103529,
+          "L GO"
+        ],
+        [
+          113563,
+          "L PLACE"
+        ],
+        [
+          121220,
+          "R MAP 332 275 0"
+        ],
+        [
+          122122,
+          "R MAP 365 205 0"
+        ],
+        [
+          127815,
+          "R MAP 334 302 12"
+        ],
+        [
+          132272,
+          "R F | R POSE 27 -265 60 90 0"
+        ],
+        [
+          145349,
+          "R Z 20"
+        ],
+        [
+          151387,
+          "R MAP 365 205 0"
+        ],
+        [
+          155641,
+          "R D 0 120 0"
+        ],
+        [
+          161466,
+          "R Z 120 | R G | R HOME"
+        ],
+        [
+          173800,
+          "L MAP 260 208 10"
+        ],
+        [
+          177121,
+          "L F | L POSE -170 -18 60 90 0 | L Z 20"
+        ],
+        [
+          184696,
+          "L D 75 0 0"
+        ],
+        [
+          191499,
+          "L Z 120 | L G | L VIEW"
+        ],
+        [
+          193970,
+          "L PASS -95 -18 120"
+        ],
+        [
+          198479,
+          "L G | L HOME"
+        ],
+        [
+          208031,
+          "L LOOK 239 114 0 80"
+        ],
+        [
+          217269,
+          "L HOME"
+        ],
+        [
+          221384,
+          "R LOOK 239 114 0 80"
+        ],
+        [
+          231589,
+          "R HOME"
+        ],
+        [
+          237688,
+          "L LOOK 136 306 0 60"
+        ],
+        [
+          245587,
+          "L TRI 136 306 400 145"
+        ],
+        [
+          259155,
+          "L TRI 136 306 407 228"
+        ],
+        [
+          270234,
+          "L ? GRIP 65 0 200 TO 260 172 0 70"
+        ],
+        [
+          277224,
+          "L GO"
+        ],
+        [
+          287236,
+          "L G"
+        ],
+        [
+          294957,
+          "L ? WTAKE 310 310 30 24 90 180"
+        ],
+        [
+          297696,
+          "L GO"
+        ],
+        [
+          324396,
+          "L ? PUT 260 172 0 30 200"
+        ],
+        [
+          330357,
+          "L DROP 30 180"
+        ],
+        [
+          339706,
+          "L HOME"
+        ],
+        [
+          344157,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "make_toast_random": {
+      "task": "make_toast_random",
+      "title": "Make toast \u00b7 random",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1218406558-18",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 28,
+      "steps": 386,
+      "step_limit": 1400,
+      "reason": "policy_eof",
+      "clock": "request",
+      "elapsed_ms": 169272,
+      "view": "row",
+      "goal": "Pick up two slices of bread, place them into the toaster, and press the lever down.",
+      "turns": [
+        [
+          7608,
+          "L LOOK 285 185 20 80"
+        ],
+        [
+          19691,
+          "L TRI 270 173 450 131"
+        ],
+        [
+          26253,
+          "L ? GRIP 105 90 230 TO 389 185 100 125"
+        ],
+        [
+          29018,
+          "L ? GRIP 105 70 230 TO 389 185 100 125"
+        ],
+        [
+          29939,
+          "L ? GRIP 105 90 230"
+        ],
+        [
+          33000,
+          "GO"
+        ],
+        [
+          39613,
+          "L G"
+        ],
+        [
+          52435,
+          "L TRI 271 166 285 315"
+        ],
+        [
+          60092,
+          "L ? GRIP 110 0 230 TO 389 185 110 145"
+        ],
+        [
+          62435,
+          "L HOME"
+        ],
+        [
+          68436,
+          "R ? TAKE 271 166 131 110 90 230 TO 389 185 110 145"
+        ],
+        [
+          69693,
+          "R LOOK 271 166 100 140"
+        ],
+        [
+          82901,
+          "R TRI 271 166 289 174"
+        ],
+        [
+          86528,
+          "R TRI 271 166 289 185"
+        ],
+        [
+          95338,
+          "R ? WEDGE 185 170 300 158 83 65 220 TO 389 185 110 125"
+        ],
+        [
+          96505,
+          "R ? WEDGE 185 170 300 158 83 65 220"
+        ],
+        [
+          101211,
+          "R HOME"
+        ],
+        [
+          105137,
+          "L LOOK 271 166 60 100"
+        ],
+        [
+          118600,
+          "L ? WEDGE 334 96 434 127 120 100 220"
+        ],
+        [
+          126572,
+          "L ? WTAKE 384 111 120 95 90 220 TO 389 185 100 135"
+        ],
+        [
+          133619,
+          "GO"
+        ],
+        [
+          141137,
+          "L G"
+        ],
+        [
+          147723,
+          "L RAY 269 158"
+        ],
+        [
+          154190,
+          "L ? WTAKE 360 430 83 65 90 220 TO 389 185 100 115"
+        ],
+        [
+          156893,
+          "GO"
+        ],
+        [
+          162875,
+          "L G"
+        ],
+        [
+          166124,
+          "L HOME"
+        ],
+        [
+          169241,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "imitate_sorting_sequence": {
+      "task": "imitate_sorting_sequence",
+      "title": "Copy a sorting sequence",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1218406558-19",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 6,
+      "steps": 12,
+      "step_limit": 1600,
+      "reason": "failure",
+      "clock": "present",
+      "elapsed_ms": 18790,
+      "view": "row",
+      "goal": "Observe the object placement order, remember it, then place the corresponding objects into the basket in the same order.",
+      "turns": [
+        [
+          6893,
+          "L WAIT"
+        ],
+        [
+          11172,
+          "L VIEW"
+        ],
+        [
+          14798,
+          "L LOOK 270 292 8 30"
+        ],
+        [
+          15851,
+          "L HOME"
+        ],
+        [
+          17720,
+          "R VIEW"
+        ],
+        [
+          18752,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "insert_key": {
+      "task": "insert_key",
+      "title": "Insert key",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1218406558-20",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 15,
+      "submits": 28,
+      "steps": 300,
+      "step_limit": 300,
+      "reason": "step_limit",
+      "clock": "present",
+      "elapsed_ms": 169936,
+      "view": "row",
+      "goal": "Pick up the key, hand it over to the other hand, insert it into the keyhole, then turn it.",
+      "turns": [
+        [
+          2461,
+          "L LOOK 265 285 0 20"
+        ],
+        [
+          7227,
+          "L TRI 265 285 370 255"
+        ],
+        [
+          13518,
+          "L TRI 268 291 370 257"
+        ],
+        [
+          17804,
+          "L ? GRIP 15 0 140"
+        ],
+        [
+          18954,
+          "GO"
+        ],
+        [
+          28501,
+          "L ? FLEX 0 -170 180 90 0"
+        ],
+        [
+          30241,
+          "GO"
+        ],
+        [
+          45847,
+          "R VIEW"
+        ],
+        [
+          53873,
+          "R LOOK 320 200 150 185"
+        ],
+        [
+          64602,
+          "R ? WTAKE 232 172 170 180 0 220"
+        ],
+        [
+          72249,
+          "R ? WTAKE 245 171 170 180 0 220"
+        ],
+        [
+          80951,
+          "R ? FLEX 3 -127 220 60 0"
+        ],
+        [
+          84194,
+          "GO"
+        ],
+        [
+          91847,
+          "R ? D 175 -46 32"
+        ],
+        [
+          92619,
+          "GO"
+        ],
+        [
+          104798,
+          "L ? TILT 0"
+        ],
+        [
+          106691,
+          "GO"
+        ],
+        [
+          118930,
+          "R HOME"
+        ],
+        [
+          121950,
+          "R LOOK 320 210 200 240"
+        ],
+        [
+          135697,
+          "R TRI 320 193 286 141"
+        ],
+        [
+          143956,
+          "R ? FLEX 0 -152 215 0 180"
+        ],
+        [
+          146999,
+          "R ? FLEX 0 -152 215 0 90"
+        ],
+        [
+          151169,
+          "R ? FLEX 100 -152 215 0 90"
+        ],
+        [
+          152013,
+          "GO"
+        ],
+        [
+          160135,
+          "R ? D 55 -50 65"
+        ],
+        [
+          165127,
+          "R GO"
+        ],
+        [
+          168394,
+          "R HOME"
+        ],
+        [
+          169909,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "align_blocks": {
+      "task": "align_blocks",
+      "title": "Align blocks",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1218406558-21",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 29,
+      "steps": 200,
+      "step_limit": 200,
+      "reason": "step_limit",
+      "clock": "present",
+      "elapsed_ms": 99605,
+      "view": "row",
+      "goal": "Use the set square to push the three blocks into a straight, aligned row, then reset the robot arm.",
+      "turns": [
+        [
+          7962,
+          "L LOOK 295 280 5 20"
+        ],
+        [
+          15595,
+          "L ? EDGE 180 304 275 283 5 15 80"
+        ],
+        [
+          18412,
+          "L GO"
+        ],
+        [
+          24604,
+          "L G"
+        ],
+        [
+          30251,
+          "L ? WEDGE 320 100 320 360 2 13 80"
+        ],
+        [
+          35514,
+          "L ? WEDGE 320 270 320 440 2 13 80"
+        ],
+        [
+          37649,
+          "L ? WEDGE 320 10 320 100 2 13 80"
+        ],
+        [
+          39518,
+          "L GO"
+        ],
+        [
+          46621,
+          "L ? TURN 90"
+        ],
+        [
+          47671,
+          "L GO"
+        ],
+        [
+          52416,
+          "L ? Z 20"
+        ],
+        [
+          53231,
+          "L GO"
+        ],
+        [
+          56752,
+          "L MAP 250 267 0"
+        ],
+        [
+          58659,
+          "L ? D 0 40 0"
+        ],
+        [
+          59651,
+          "L GO"
+        ],
+        [
+          63685,
+          "L ? D 0 35 0"
+        ],
+        [
+          64500,
+          "L GO"
+        ],
+        [
+          67370,
+          "L ? D 0 25 0"
+        ],
+        [
+          68069,
+          "L GO"
+        ],
+        [
+          74731,
+          "L ? D 0 -50 0"
+        ],
+        [
+          75481,
+          "L GO"
+        ],
+        [
+          77168,
+          "L G"
+        ],
+        [
+          79014,
+          "L ? Z 100"
+        ],
+        [
+          79788,
+          "L GO"
+        ],
+        [
+          82003,
+          "L HOME | R HOME"
+        ],
+        [
+          86081,
+          "L HOME"
+        ],
+        [
+          95364,
+          "L ? D -20 -5 3"
+        ],
+        [
+          97006,
+          "L GO"
+        ],
+        [
+          99572,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "pack_objects_into_box_random": {
+      "task": "pack_objects_into_box_random",
+      "title": "Pack a box \u00b7 random",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1222407099-22",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 10,
+      "submits": 36,
+      "steps": 623,
+      "step_limit": 1300,
+      "reason": "policy_eof",
+      "clock": "request",
+      "elapsed_ms": 168163,
+      "view": "row",
+      "goal": "Place all the objects into the box with their front sides facing left.",
+      "turns": [
+        [
+          9268,
+          "L LOOK 217 306 10 45"
+        ],
+        [
+          18666,
+          "L TRI 217 303 410 185"
+        ],
+        [
+          21154,
+          "L TRI 217 303 380 160"
+        ],
+        [
+          24004,
+          "L ? TAKE 217 303 30 20 65 150"
+        ],
+        [
+          31309,
+          "L ? TAKE 217 303 30 20 115 150"
+        ],
+        [
+          33682,
+          "L GO"
+        ],
+        [
+          38127,
+          "L ? TURN 270"
+        ],
+        [
+          40914,
+          "L ? FLEX -100 -150 180 90 270"
+        ],
+        [
+          42260,
+          "L ? TURN 170"
+        ],
+        [
+          43979,
+          "L ? TURN 60"
+        ],
+        [
+          45556,
+          "L GO"
+        ],
+        [
+          48396,
+          "L ? TURN -90"
+        ],
+        [
+          49255,
+          "L GO"
+        ],
+        [
+          54775,
+          "L ? PUT 275 200 5 70 180"
+        ],
+        [
+          59919,
+          "L GO"
+        ],
+        [
+          66954,
+          "L HOME"
+        ],
+        [
+          70365,
+          "R LOOK 409 306 10 35"
+        ],
+        [
+          77887,
+          "R ? TAKE 409 306 25 20 -65 170 TO 275 200 5 90"
+        ],
+        [
+          80888,
+          "R HOME"
+        ],
+        [
+          83461,
+          "L LOOK 409 306 10 35"
+        ],
+        [
+          87818,
+          "L ? TAKE 409 306 25 20 115 170 TO 275 200 5 90"
+        ],
+        [
+          91052,
+          "L GO"
+        ],
+        [
+          98756,
+          "L PLACE"
+        ],
+        [
+          110222,
+          "L VIEW"
+        ],
+        [
+          115380,
+          "L ? TAKE 284 213 20 20 110 170"
+        ],
+        [
+          121239,
+          "L ? TAKE 284 213 20 20 20 170"
+        ],
+        [
+          122539,
+          "L GO"
+        ],
+        [
+          133482,
+          "L G | L HOME"
+        ],
+        [
+          137470,
+          "L LOOK 415 215 5 30"
+        ],
+        [
+          143647,
+          "L ? TAKE 415 215 10 16 0 170 TO 270 180 10 100"
+        ],
+        [
+          145117,
+          "L ? TAKE 415 215 10 18 0 160"
+        ],
+        [
+          149326,
+          "L HOME"
+        ],
+        [
+          155669,
+          "R LOOK 415 215 5 30"
+        ],
+        [
+          161500,
+          "R ? TAKE 415 215 10 18 0 170 TO 265 165 5 100"
+        ],
+        [
+          165604,
+          "R HOME"
+        ],
+        [
+          168131,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "make_toast": {
+      "task": "make_toast",
+      "title": "Make toast",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1222407099-24",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 39,
+      "steps": 586,
+      "step_limit": 1400,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 304568,
+      "view": "row",
+      "goal": "Pick up two slices of bread, place them into the toaster, and press the lever down.",
+      "turns": [
+        [
+          9379,
+          "L LOOK 145 168 80 160"
+        ],
+        [
+          25263,
+          "L TRI 145 168 366 176"
+        ],
+        [
+          38789,
+          "L ? WTAKE 492 170 110 95 0 260 TO 455 190 120 180"
+        ],
+        [
+          44615,
+          "L HOME"
+        ],
+        [
+          51563,
+          "R LOOK 178 168 80 160"
+        ],
+        [
+          61813,
+          "R ? TAKE 178 168 110 95 0 260 TO 455 190 120 180"
+        ],
+        [
+          64167,
+          "R ? TAKE 178 168 110 95 0 260"
+        ],
+        [
+          71816,
+          "R HOME"
+        ],
+        [
+          76645,
+          "L LOOK 185 226 0 70"
+        ],
+        [
+          92562,
+          "L RAY 188 205"
+        ],
+        [
+          103328,
+          "L ? WTAKE 545 130 110 95 0 200 TO 295 190 0 95"
+        ],
+        [
+          122715,
+          "L HOME"
+        ],
+        [
+          139204,
+          "L VIEW"
+        ],
+        [
+          143599,
+          "L LOOK 130 170 80 130"
+        ],
+        [
+          154871,
+          "L TRI 133 154 413 96"
+        ],
+        [
+          162670,
+          "L ? WEDGE 414 100 490 240 138 120 300"
+        ],
+        [
+          171364,
+          "L WIDTH 30"
+        ],
+        [
+          174987,
+          "L ? WEDGE 414 100 490 240 138 120 300"
+        ],
+        [
+          178173,
+          "GO"
+        ],
+        [
+          191472,
+          "L ? TURN 74"
+        ],
+        [
+          195598,
+          "L ? FLEX -120 -25 300 60 74"
+        ],
+        [
+          198470,
+          "L ? FLEX -250 -25 300 60 -16"
+        ],
+        [
+          200184,
+          "GO"
+        ],
+        [
+          203352,
+          "L ? TURN 74"
+        ],
+        [
+          206442,
+          "L ? PASS -100 -25 300"
+        ],
+        [
+          208513,
+          "GO"
+        ],
+        [
+          222351,
+          "L ? PUT 450 188 130 140 300"
+        ],
+        [
+          231329,
+          "L ? PUT 300 280 0 150 300"
+        ],
+        [
+          233096,
+          "GO"
+        ],
+        [
+          239282,
+          "L HOME"
+        ],
+        [
+          251376,
+          "R LOOK 160 170 100 150"
+        ],
+        [
+          265267,
+          "R WIDTH 30"
+        ],
+        [
+          270610,
+          "R ? WEDGE 157 169 306 196 138 120 300 TO 450 188 130 140"
+        ],
+        [
+          272980,
+          "R ? WEDGE 157 169 306 196 138 120 300"
+        ],
+        [
+          277291,
+          "R ? WEDGE 157 169 306 196 138 120 220"
+        ],
+        [
+          283567,
+          "R G | R HOME"
+        ],
+        [
+          289097,
+          "L LOOK 190 205 40 100"
+        ],
+        [
+          300884,
+          "L HOME"
+        ],
+        [
+          304530,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "store_tools_in_toolbox": {
+      "task": "store_tools_in_toolbox",
+      "title": "Pack the toolbox",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1222407099-25",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 46,
+      "steps": 737,
+      "step_limit": 900,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 377576,
+      "view": "row",
+      "goal": "Place each tool into its matching position in the toolbox, then reset the robot arm.",
+      "turns": [
+        [
+          7097,
+          "L LOOK 350 205 20 70"
+        ],
+        [
+          28780,
+          "L MAP 350 205 30"
+        ],
+        [
+          31029,
+          "L ? POSE 66 -24 300 90 0"
+        ],
+        [
+          33653,
+          "L ? FLEX 66 -24 300 90 0"
+        ],
+        [
+          37646,
+          "L HOME"
+        ],
+        [
+          40956,
+          "R VIEW"
+        ],
+        [
+          44172,
+          "R ? POSE 66 -24 300 90 0"
+        ],
+        [
+          47069,
+          "R ? FLEX 66 -24 250 75 0"
+        ],
+        [
+          49062,
+          "GO"
+        ],
+        [
+          60883,
+          "L ? TAKE 145 278 15 18 0 120"
+        ],
+        [
+          62965,
+          "L VIEW"
+        ],
+        [
+          68999,
+          "L LOOK 145 258 5 25"
+        ],
+        [
+          73032,
+          "L TRI 145 258 385 145"
+        ],
+        [
+          77413,
+          "L ? GRIP 16 0 150"
+        ],
+        [
+          79221,
+          "GO"
+        ],
+        [
+          91622,
+          "R HOME"
+        ],
+        [
+          96353,
+          "L BEFORE"
+        ],
+        [
+          102793,
+          "L ? PUT 320 210 20 35 180"
+        ],
+        [
+          108394,
+          "L ? PUT 310 210 20 35 180"
+        ],
+        [
+          111369,
+          "L ? PUT 320 210 20 65 180"
+        ],
+        [
+          122622,
+          "L ? FLEX 0 -31 150 60 0"
+        ],
+        [
+          124685,
+          "GO"
+        ],
+        [
+          133834,
+          "L ? FLEX 0 -31 80 60 0"
+        ],
+        [
+          136060,
+          "GO"
+        ],
+        [
+          142315,
+          "L ? DROP 45 115"
+        ],
+        [
+          144008,
+          "GO"
+        ],
+        [
+          148466,
+          "L HOME"
+        ],
+        [
+          154286,
+          "R LOOK 435 218 5 35"
+        ],
+        [
+          159717,
+          "R ? TAKE 435 218 25 20 0 160 TO 385 222 20 45"
+        ],
+        [
+          164248,
+          "R ? TAKE 435 218 25 20 90 160 TO 385 222 20 45"
+        ],
+        [
+          166441,
+          "GO"
+        ],
+        [
+          171282,
+          "R PLACE"
+        ],
+        [
+          177808,
+          "R VIEW"
+        ],
+        [
+          186088,
+          "R ? TAKE 497 220 15 17 0 160 TO 350 205 20 40"
+        ],
+        [
+          192243,
+          "GO"
+        ],
+        [
+          202144,
+          "R PLACE"
+        ],
+        [
+          220220,
+          "R HOME"
+        ],
+        [
+          223922,
+          "L LOOK 220 227 4 20"
+        ],
+        [
+          233405,
+          "L ? TAKE 220 227 8 16 0 160 TO 330 220 20 60"
+        ],
+        [
+          235693,
+          "GO"
+        ],
+        [
+          242472,
+          "L G"
+        ],
+        [
+          254287,
+          "L ? TAKE 229 232 12 18 0 160 TO 330 185 20 65"
+        ],
+        [
+          261025,
+          "GO"
+        ],
+        [
+          271399,
+          "L PLACE"
+        ],
+        [
+          363443,
+          "L HOME"
+        ],
+        [
+          377537,
+          "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "build_tower": {
+      "task": "build_tower",
+      "title": "Build tower",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1226408237-27",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 39,
+      "steps": 667,
+      "step_limit": 1050,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 196033,
+      "view": "row",
+      "goal": "Build a tower using the wooden blocks and wooden boards.",
+      "turns": [
+        [
+          8868,
+          "L LOOK 320 280 0 20"
+        ],
+        [
+          16754,
+          "L TRI 320 280 389 297"
+        ],
+        [
+          19117,
+          "L SITE 320 280 10"
+        ],
+        [
+          24222,
+          "L VIEW"
+        ],
+        [
+          27488,
+          "L LOOK 201 263 20 60"
+        ],
+        [
+          33734,
+          "L TRI 202 257 393 103"
+        ],
+        [
+          38606,
+          "L TRI 202 257 398 92"
+        ],
+        [
+          43606,
+          "L ? TAKE 202 257 40 22 0 130 TO 290 280 10 32"
+        ],
+        [
+          45783,
+          "L GO"
+        ],
+        [
+          50035,
+          "L PLACE"
+        ],
+        [
+          56139,
+          "L HOME"
+        ],
+        [
+          59956,
+          "R ? TAKE 411 214 40 22 0 130 TO 350 280 10 32"
+        ],
+        [
+          62115,
+          "R VIEW"
+        ],
+        [
+          65645,
+          "R ? TAKE 411 214 40 22 0 130 TO 350 280 10 32"
+        ],
+        [
+          67384,
+          "R GO"
+        ],
+        [
+          71773,
+          "R PLACE"
+        ],
+        [
+          79956,
+          "R HOME"
+        ],
+        [
+          87066,
+          "L VIEW"
+        ],
+        [
+          91172,
+          "L ? TAKE 320 335 10 14 90 160 TO 320 280 50 64"
+        ],
+        [
+          99003,
+          "L ? TAKE 320 335 10 14 90 160 TO 320 257 50 64"
+        ],
+        [
+          103293,
+          "L ? TAKE 320 335 10 14 90 160 TO 320 272 50 64"
+        ],
+        [
+          114560,
+          "L GOL GO"
+        ],
+        [
+          117168,
+          "L GO"
+        ],
+        [
+          118989,
+          "L ? TAKE 320 335 10 14 90 160 TO 320 272 50 64"
+        ],
+        [
+          120649,
+          "L GO"
+        ],
+        [
+          126721,
+          "L PLACE"
+        ],
+        [
+          131919,
+          "L HOME | R HOME"
+        ],
+        [
+          142189,
+          "L VIEW"
+        ],
+        [
+          154225,
+          "L ? TAKE 240 220 40 22 -35 160 TO 285 260 60 82"
+        ],
+        [
+          159919,
+          "L ? TAKE 240 220 40 22 -35 160 TO 290 270 60 82"
+        ],
+        [
+          161937,
+          "L GO"
+        ],
+        [
+          166658,
+          "L PLACE"
+        ],
+        [
+          171718,
+          "L HOME"
+        ],
+        [
+          175319,
+          "R VIEW"
+        ],
+        [
+          180428,
+          "R ? TAKE 462 220 40 22 10 160 TO 350 270 60 82"
+        ],
+        [
+          182336,
+          "R GO"
+        ],
+        [
+          186861,
+          "R PLACE"
+        ],
+        [
+          192339,
+          "R HOME"
+        ],
+        [
+          196007,
+          "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "plug_in_charger": {
+      "task": "plug_in_charger",
+      "title": "Plug in charger",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1226408237-28",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 46,
+      "steps": 400,
+      "step_limit": 400,
+      "reason": "step_limit",
+      "clock": "present",
+      "elapsed_ms": 271921,
+      "view": "row",
+      "goal": "Plug the charger into the power strip.",
+      "turns": [
+        [
+          5739,
+          "L LOOK 180 255 0 60"
+        ],
+        [
+          14783,
+          "L TRI 180 255 398 110"
+        ],
+        [
+          20366,
+          "L TRI 180 255 398 130"
+        ],
+        [
+          33502,
+          "R LOOK 405 250 0 50"
+        ],
+        [
+          40462,
+          "R TRI 405 250 257 200"
+        ],
+        [
+          49991,
+          "R TRI 405 250 250 235"
+        ],
+        [
+          51556,
+          "R SITE"
+        ],
+        [
+          54569,
+          "R HOME"
+        ],
+        [
+          58744,
+          "L TRI 180 255 398 130"
+        ],
+        [
+          61379,
+          "L ? GRIP 16 0 180 TO 405 250 11 80"
+        ],
+        [
+          68052,
+          "L GO"
+        ],
+        [
+          82453,
+          "L ? FLEX -100 -130 200 30 0"
+        ],
+        [
+          83914,
+          "L GO"
+        ],
+        [
+          99708,
+          "L ? FLEX -100 -130 200 -60 0"
+        ],
+        [
+          104887,
+          "L ? FLEX -100 -130 200 90 0"
+        ],
+        [
+          105899,
+          "L GO"
+        ],
+        [
+          116776,
+          "L PIN 252 192 190"
+        ],
+        [
+          124065,
+          "L ? CARRY 177.8 -128.3 120 90 0"
+        ],
+        [
+          129239,
+          "L ? CARRY 100 -128 180 90 0"
+        ],
+        [
+          131157,
+          "L ? CARRY 177.8 -128.3 180 90 90"
+        ],
+        [
+          138245,
+          "L ? CARRY 177.8 -128.3 180 90 180"
+        ],
+        [
+          141223,
+          "L LOCK 0 0 -1"
+        ],
+        [
+          142131,
+          "L ? DOCK 177.8 -128.3 180 0 0 -1"
+        ],
+        [
+          150588,
+          "R ? TAKE 427 258 11 16 90 100 TO 305 258 11 16"
+        ],
+        [
+          153039,
+          "R VIEW"
+        ],
+        [
+          157089,
+          "R ? TAKE 427 258 11 16 90 100 TO 305 258 11 16"
+        ],
+        [
+          160055,
+          "R GO"
+        ],
+        [
+          164990,
+          "R PLACE"
+        ],
+        [
+          174797,
+          "R HOME"
+        ],
+        [
+          184798,
+          "L TRI 307 239 440 38"
+        ],
+        [
+          199610,
+          "L ? FLEX -100 -130 200 0 0"
+        ],
+        [
+          201082,
+          "L GO"
+        ],
+        [
+          211261,
+          "L SITE 307 239 11"
+        ],
+        [
+          217199,
+          "L ? CARRY -27.8 -100.4 100 0 0"
+        ],
+        [
+          219307,
+          "L GO"
+        ],
+        [
+          231837,
+          "L ? FLEX -28 -100 70 0 0"
+        ],
+        [
+          232561,
+          "L GO"
+        ],
+        [
+          237711,
+          "L ? FLEX -28 -100 50 0 0"
+        ],
+        [
+          238421,
+          "L GO"
+        ],
+        [
+          243348,
+          "L ? FLEX -28 -100 40 0 0"
+        ],
+        [
+          244245,
+          "L GO"
+        ],
+        [
+          254835,
+          "L G"
+        ],
+        [
+          259894,
+          "L ? FLEX -28 -160 85 0 0"
+        ],
+        [
+          263161,
+          "L GO"
+        ],
+        [
+          269699,
+          "L HOME"
+        ],
+        [
+          271902,
+          "STOP"
+        ]
+      ],
+      "waits": []
+    },
+    "pour_by_language": {
+      "task": "pour_by_language",
+      "title": "Pour by language",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1226408237-29",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 50,
+      "steps": 583,
+      "step_limit": 800,
+      "reason": "policy_eof",
+      "clock": "present",
+      "elapsed_ms": 370470,
+      "view": "row",
+      "goal": "Pour the liquid from the first violet bottle into the first black bowl, from the second red bottle into the second white bowl, and from the third turquoise bottle into the third brown bowl. Then reset the robot arm.",
+      "turns": [
+        [
+          8898,
+          "L LOOK 229 190 40 100"
+        ],
+        [
+          17365,
+          "L TRI 229 190 366 176"
+        ],
+        [
+          21127,
+          "L ? GRIP 50 0 200"
+        ],
+        [
+          22392,
+          "L GO"
+        ],
+        [
+          37286,
+          "L SITE 398 255 20"
+        ],
+        [
+          40365,
+          "L PIN 203 125 280"
+        ],
+        [
+          54816,
+          "L G"
+        ],
+        [
+          64925,
+          "L RAY 220 193"
+        ],
+        [
+          66516,
+          "L TRI 220 193 299 207"
+        ],
+        [
+          68722,
+          "L TRI 220 193 288 207"
+        ],
+        [
+          70449,
+          "L ? GRIP 40 0 180"
+        ],
+        [
+          71381,
+          "L GO"
+        ],
+        [
+          83493,
+          "L ? FLEX -175 -7 180 75 0"
+        ],
+        [
+          84253,
+          "L GO"
+        ],
+        [
+          92675,
+          "L MAP 238 189 180"
+        ],
+        [
+          100110,
+          "L ? FLEX -175 -7 300 75 0"
+        ],
+        [
+          102188,
+          "L ? FLEX -175 -7 250 75 0"
+        ],
+        [
+          102963,
+          "L GO"
+        ],
+        [
+          108242,
+          "L ? FLEX 90 -143 250 60 0"
+        ],
+        [
+          109102,
+          "L GO"
+        ],
+        [
+          126488,
+          "L ? FLEX 120 -60 220 0 0"
+        ],
+        [
+          128100,
+          "L GO"
+        ],
+        [
+          144068,
+          "L PIN 408 137 300"
+        ],
+        [
+          148322,
+          "L LOCK -12 -64 80"
+        ],
+        [
+          149272,
+          "L ? DOCK 158.7 -143.3 130 0 0 -1"
+        ],
+        [
+          168887,
+          "L ? ROLL 120"
+        ],
+        [
+          170778,
+          "L ? FLEX 83 -79 190 0 0"
+        ],
+        [
+          171511,
+          "L GO"
+        ],
+        [
+          175713,
+          "L ? ROLL 120"
+        ],
+        [
+          176295,
+          "L GO"
+        ],
+        [
+          185546,
+          "L WAIT"
+        ],
+        [
+          190660,
+          "L ? ROLL 0"
+        ],
+        [
+          194942,
+          "L GO"
+        ],
+        [
+          207908,
+          "L ? PUT 180 170 0 100 220"
+        ],
+        [
+          216392,
+          "L GO"
+        ],
+        [
+          229306,
+          "L HOME | R VIEW"
+        ],
+        [
+          240562,
+          "R ? TAKE 443 129 180 110 0 210"
+        ],
+        [
+          244962,
+          "R GO"
+        ],
+        [
+          254833,
+          "R G"
+        ],
+        [
+          265627,
+          "R VIEW"
+        ],
+        [
+          272892,
+          "R LOOK 450 120 90 200"
+        ],
+        [
+          287342,
+          "R TRI 450 120 65 130"
+        ],
+        [
+          292017,
+          "R TRI 450 120 65 118"
+        ],
+        [
+          299625,
+          "R ? GRIP 160 0 250"
+        ],
+        [
+          302226,
+          "R GO"
+        ],
+        [
+          321573,
+          "R TILT 0"
+        ],
+        [
+          329009,
+          "R SITE 322 255 20"
+        ],
+        [
+          337980,
+          "R PIN 474 82 282"
+        ],
+        [
+          357138,
+          "R TILT 60"
+        ],
+        [
+          366162,
+          "R DROP 160 250"
         ]
       ],
       "waits": []
