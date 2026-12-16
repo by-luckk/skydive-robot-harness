@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Skydive × RoboDojo — Robot Harness</title>
-<meta name="description" content="Browse the latest autonomous episode for each of 34 RoboDojo tasks with synchronized camera views and commands.">
+<meta name="description" content="Watch Skydive control two simulated arms, with three synchronized camera views and every typed command.">
 <meta property="og:title" content="Skydive × RoboDojo">
-<meta property="og:description" content="34 tasks, one replay per task. Explore Skydive and Codex commanding two X5 arms.">
+<meta property="og:description" content="One Skydive replay per task, with successful attempts shown whenever available.">
 <meta property="og:image" content="https://by-luckk.github.io/skydive-robot-harness/media/preview.jpg">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="site.css?latest=34">
-<script defer src="gallery.js?latest=34"></script>
-<script defer src="player.js?latest=34"></script>
+<link rel="stylesheet" href="site.css?latest=24">
+<script defer src="gallery.js?latest=24"></script>
+<script defer src="player.js?latest=24"></script>
 </head>
 <body>
 <header><nav class="wrap">
@@ -25,7 +25,7 @@
   <section id="replays" aria-label="Experiment replays">
     <div class="intro">
       <h1>Skydive <span>×</span> RoboDojo</h1>
-      <p>Two simulated X5 arms. Three RGB cameras. The latest autonomous run for each of 34 tasks.</p>
+      <p>Skydive controls two simulated X5 arms using three RGB cameras and a keyboard.</p>
     </div>
     <noscript>Enable JavaScript for the synchronized player or <a href="media/stack_bowls.mp4">watch the bowl replay</a>.</noscript>
     <div class="gallery">
@@ -58,35 +58,35 @@
         <div class="caption" aria-live="polite"><h2 id="title"></h2><div id="byline"></div><p id="goal"></p></div>
       </div>
       <aside>
-        <h2>Task library <span id="count">34</span></h2>
+        <h2>Task library <span id="count"></span></h2>
         <div class="filters">
           <input id="find" type="search" placeholder="Search tasks" aria-label="Search tasks">
-          <select id="operator" aria-label="Filter by operator">
-            <option value="">All operators</option><option>Skydive</option><option>Codex</option>
+          <select id="outcome" aria-label="Filter by result">
+            <option value="">All results</option><option value="pass">Passed</option><option value="fail">Failed</option>
           </select>
         </div>
         <div id="playlist"></div>
-        <p id="empty" hidden>No matching tasks. Try another name or operator.</p>
+        <p id="empty" hidden>No matching tasks. Try another name or result.</p>
         <p class="note">Recorded observations update on commands and responses. Pauses preserve the original timing.</p>
       </aside>
     </div>
   </section>
   <section id="results" class="lower">
-    <h2>Latest results by task</h2>
-    <p>Each task appears once, including failures. Choose a name to watch that run.</p>
-    <div class="stats"><div><b>34</b>Tasks</div><div><b>7 <small>/ 24</small></b>Skydive passes</div><div><b>3 <small>/ 10</small></b>Codex passes</div><div><b>1,189</b>Submissions</div></div>
-    <p class="scope">Operators ran different tasks with different harness versions and layouts. These counts describe the collection and cannot rank the operators.</p>
-    <div class="scroll"><table aria-label="Latest completed autonomous run for each task">
-      <thead><tr><th>Task</th><th>Operator</th><th>Result</th><th>Points</th><th>Seconds</th><th>Commands</th></tr></thead>
+    <h2>One replay per task</h2>
+    <p>We show the most recent successful attempt when one exists. Otherwise we show the latest completed attempt.</p>
+    <div class="stats"><div><b id="tasks"></b>Tasks shown</div><div><b id="solved"></b>Passed at least once</div><div><b id="failed"></b>No pass recorded</div><div><b id="submissions"></b>Submissions shown</div></div>
+    <p class="scope">Tasks have different numbers of attempts across layouts and controller versions. These counts describe coverage. See the <a href="https://github.com/by-luckk/skydive-robot-harness/blob/main/RESULTS.md">fixed-layout evaluation ↗</a> for a separate ten-task comparison.</p>
+    <div class="scroll"><table aria-label="Selected Skydive runs by task">
+      <thead><tr><th>Task</th><th>Version</th><th>Result</th><th>Points</th><th>Seconds</th><th>Commands</th></tr></thead>
       <tbody id="records"></tbody>
     </table></div>
   </section>
   <section id="protocol" class="lower">
     <h2>Protocol</h2>
     <div class="method">
-      <div><h3>Observe</h3><p>Both operators receive a task, three RGB views and robot readings. Tools use camera calibration and table height. Object poses, depth and scores stay outside the observation.</p></div>
-      <div><h3>Act</h3><p>Skydive types into a desktop window. Codex sends commands through a visual client. Isaac Sim pauses between commands while the recorded clock continues.</p></div>
-      <div><h3>Select</h3><p>We keep the latest completed autonomous run with a valid RoboDojo verdict for each task ID, across seeds and layouts. Named random variants have distinct IDs. Scripted replays and interruptions are excluded.</p></div>
+      <div><h3>Observe</h3><p>Skydive receives a task, three RGB views and robot readings. Tools use camera calibration and table height. Object poses, depth and scores stay outside the observation.</p></div>
+      <div><h3>Act</h3><p>Skydive types into a desktop window. Isaac Sim pauses between commands while the recorded clock continues.</p></div>
+      <div><h3>Select</h3><p>Only Skydive runs with a valid RoboDojo verdict qualify. We select by success first and completion time second across seeds and layouts. Named random variants have distinct IDs. Scripted replays and interruptions are excluded.</p></div>
     </div>
     <a class="more" href="https://github.com/by-luckk/skydive-robot-harness/tree/main/latest">Browse data and commands ↗</a>
   </section>

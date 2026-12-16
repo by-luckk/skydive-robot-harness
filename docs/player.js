@@ -11,6 +11,12 @@ const trace = key => repo + "latest/commands/" + key + ".csv";
 const result = t => t.passed ? '<span class="pass">Passed</span>' : '<span class="fail">Failed</span>';
 let current;
 let speed = 1;
+const episodes = Object.values(tasks);
+const passes = episodes.filter(t => t.passed).length;
+$("tasks").textContent = episodes.length;
+$("solved").textContent = passes;
+$("failed").textContent = episodes.length - passes;
+$("submissions").textContent = episodes.reduce((sum,t) => sum + t.submits, 0).toLocaleString("en-US");
 
 for (const key of gallery.playlist) {
   const task = tasks[key];
@@ -18,7 +24,7 @@ for (const key of gallery.playlist) {
   button.className = "item";
   button.dataset.key = key;
   button.innerHTML = '<img alt="" src="media/' + key + '.jpg?run=' + task.run + '"><span><strong>' + task.title +
-    '</strong><small>' + task.operator + ' · ' + seconds(task.elapsed_ms / 1000) + ' · ' + result(task) + '</small></span>';
+    '</strong><small>' + task.version + ' · ' + seconds(task.elapsed_ms / 1000) + ' · ' + result(task) + '</small></span>';
   button.onclick = () => {
     if (current !== task) load(key);
     history.replaceState(null, "", "#" + key);
@@ -32,7 +38,7 @@ function filter() {
   let visible = 0;
   for (const b of $("playlist").children) {
     const t = tasks[b.dataset.key];
-    b.hidden = !!($("operator").value && t.operator !== $("operator").value) ||
+    b.hidden = !!($("outcome").value && (t.passed ? "pass" : "fail") !== $("outcome").value) ||
       ![t.title, t.task, t.run, t.version].some(x => x.toLowerCase().includes(query));
     if (!b.hidden) visible++;
   }
@@ -40,14 +46,14 @@ function filter() {
   $("empty").hidden = visible !== 0;
   $("playlist").scrollTop = 0;
 }
-$("find").oninput = $("operator").onchange = filter;
+$("find").oninput = $("outcome").onchange = filter;
 filter();
 for (const t of Object.values(tasks)) {
   const row = $("records").insertRow();
   const button = document.createElement("button");
   button.textContent = t.title;
   button.onclick = () => {
-    $("find").value = $("operator").value = "";
+    $("find").value = $("outcome").value = "";
     filter();
     const entry = $("playlist").querySelector('[data-key="' + t.task + '"]');
     $("playlist").scrollTop = entry.offsetTop;
@@ -55,19 +61,18 @@ for (const t of Object.values(tasks)) {
     $("player").scrollIntoView({block:"center"});
   };
   row.insertCell().append(button);
-  row.insertCell().textContent = t.operator;
+  row.insertCell().textContent = t.version;
   row.insertCell().innerHTML = result(t);
   row.insertCell().textContent = t.points;
   row.insertCell().textContent = (t.elapsed_ms / 1000).toFixed(3);
   row.insertCell().innerHTML = '<a href="' + trace(t.task) + '">' + t.submits + ' ↗</a>';
 }
 
-// Source rectangles for the four station layouts, in encoded pixels.
+// Source rectangles for the station layouts, in encoded pixels.
 const views = {
   legacy: [[318,182,730,546],[1250,162,352,264],[1250,464,352,264]],
   station: [[180,154,610,456],[966,138,292,218],[966,392,292,218]],
   row: [[20,148,456,342],[492,148,456,342],[962,148,456,342]],
-  direct: [[2,78,476,356],[482,78,476,356],[962,78,476,356]]
 };
 function draw() {
   if (video.readyState < 2) return;

@@ -20,7 +20,7 @@ def build():
     runs = set()
     for row in read(LATEST / "episodes.csv"):
         key = row["task"]
-        if key in tasks or row["run"] in runs or row["operator"] not in ("Skydive", "Codex"):
+        if key in tasks or row["run"] in runs or row["operator"] != "Skydive":
             raise ValueError(f"Duplicate or ineligible entry for {key}")
         runs.add(row["run"])
         digest = hashlib.sha256((MEDIA / (key + ".mp4")).read_bytes()).hexdigest()
