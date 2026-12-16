@@ -13,6 +13,7 @@ Each task links to the most recent successful run. If there was no success, it l
 | [Fold clothes](https://by-luckk.github.io/skydive-robot-harness/#fold_clothes) | G9 | 0 / 0 | Failed | 20 | 115.465 | [31](commands/fold_clothes.csv) |
 | [Fold clothes · random](https://by-luckk.github.io/skydive-robot-harness/#fold_clothes_random) | G6 | 0 / 0 | Failed | 0 | 185.914 | [27](commands/fold_clothes_random.csv) |
 | [Hang mugs](https://by-luckk.github.io/skydive-robot-harness/#hang_mugs) | G6 | 0 / 0 | Failed | 0 | 175.888 | [43](commands/hang_mugs.csv) |
+| [Hang mugs · random](https://by-luckk.github.io/skydive-robot-harness/#hang_mugs_random) | G12 | 0 / 0 | Failed | 0 | 619.603 | [42](commands/hang_mugs_random.csv) |
 | [Insert tubes](https://by-luckk.github.io/skydive-robot-harness/#insert_tubes) | v8 | 0 / 0 | Passed | 100 | 74.883 | [18](commands/insert_tubes.csv) |
 | [Mahjong kong](https://by-luckk.github.io/skydive-robot-harness/#make_kong) | G6 | 0 / 0 | Failed | 0 | 207.979 | [43](commands/make_kong.csv) |
 | [Pack a box](https://by-luckk.github.io/skydive-robot-harness/#pack_objects_into_box) | G8 | 0 / 0 | Failed | 10 | 169.303 | [46](commands/pack_objects_into_box.csv) |
@@ -25,6 +26,7 @@ Each task links to the most recent successful run. If there was no success, it l
 | [Sort dolls · random](https://by-luckk.github.io/skydive-robot-harness/#sort_nesting_dolls_by_size_random) | G6 | 0 / 0 | Failed | 0 | 329.221 | [45](commands/sort_nesting_dolls_by_size_random.csv) |
 | [Stack blocks](https://by-luckk.github.io/skydive-robot-harness/#stack_blocks) | G6 | 0 / 1 | Passed | 100 | 178.412 | [36](commands/stack_blocks.csv) |
 | [Stack bowls](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls) | G8 | 0 / 1 | Passed | 100 | 172.480 | [44](commands/stack_bowls.csv) |
+| [Stack by color](https://by-luckk.github.io/skydive-robot-harness/#stack_blocks_by_language) | G12 | 0 / 0 | Passed | 100 | 228.522 | [27](commands/stack_blocks_by_language.csv) |
 | [Store devices · random](https://by-luckk.github.io/skydive-robot-harness/#store_laptop_and_headphones_random) | G6 | 0 / 0 | Failed | 0 | 237.451 | [49](commands/store_laptop_and_headphones_random.csv) |
 | [Store laptop & headphones](https://by-luckk.github.io/skydive-robot-harness/#store_laptop_and_headphones) | G6 | 0 / 0 | Failed | 0 | 329.144 | [45](commands/store_laptop_and_headphones.csv) |
 | [Swap blocks](https://by-luckk.github.io/skydive-robot-harness/#swap_blocks) | v7 | 0 / 0 | Passed | 100 | 63.527 | [28](commands/swap_blocks.csv) |

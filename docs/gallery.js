@@ -6,10 +6,11 @@ const gallery = {
     "put_bottles_into_dustbin",
     "insert_tubes",
     "push_T",
-    "hang_mugs",
     "stack_blocks",
     "general_pickup",
     "press_by_number",
+    "stack_blocks_by_language",
+    "hang_mugs",
     "deposit_coin",
     "fasten_screws",
     "fill_egg_holder",
@@ -24,7 +25,8 @@ const gallery = {
     "store_laptop_and_headphones",
     "store_laptop_and_headphones_random",
     "sweep_blocks",
-    "sweep_blocks_random"
+    "sweep_blocks_random",
+    "hang_mugs_random"
   ],
   "tasks": {
     "stack_bowls": {
@@ -222,7 +224,8 @@ const gallery = {
           172450,
           "DONE"
         ]
-      ]
+      ],
+      "waits": []
     },
     "swap_blocks": {
       "task": "swap_blocks",
@@ -355,7 +358,8 @@ const gallery = {
           63497,
           "DONE"
         ]
-      ]
+      ],
+      "waits": []
     },
     "put_bottles_into_dustbin": {
       "task": "put_bottles_into_dustbin",
@@ -480,7 +484,8 @@ const gallery = {
           114048,
           "DONE"
         ]
-      ]
+      ],
+      "waits": []
     },
     "insert_tubes": {
       "task": "insert_tubes",
@@ -573,7 +578,8 @@ const gallery = {
           74846,
           "DONE"
         ]
-      ]
+      ],
+      "waits": []
     },
     "push_T": {
       "task": "push_T",
@@ -682,7 +688,456 @@ const gallery = {
           71825,
           "DONE"
         ]
-      ]
+      ],
+      "waits": []
+    },
+    "stack_blocks": {
+      "task": "stack_blocks",
+      "title": "Stack blocks",
+      "operator": "Skydive",
+      "version": "G6",
+      "run": "rg-f6b02-05",
+      "seed": 0,
+      "layout": 1,
+      "passed": true,
+      "points": 100,
+      "submits": 36,
+      "steps": 526,
+      "step_limit": 550,
+      "reason": "success",
+      "clock": "present",
+      "elapsed_ms": 178412,
+      "view": "station",
+      "goal": "Stack the three blocks with different textures.",
+      "turns": [
+        [
+          2771,
+          "R VIEW"
+        ],
+        [
+          6843,
+          "R LOOK 460 270 0 60"
+        ],
+        [
+          9361,
+          "R TRI 460 270 261 147"
+        ],
+        [
+          11685,
+          "R TRI 437 226 78 99"
+        ],
+        [
+          16246,
+          "R TAKE 437 226 16 22 90 100"
+        ],
+        [
+          25613,
+          "R XY 279 -179 | R Z 40"
+        ],
+        [
+          31755,
+          "R G | R Z 100"
+        ],
+        [
+          40085,
+          "R HOME"
+        ],
+        [
+          45628,
+          "R VIEW"
+        ],
+        [
+          48569,
+          "R LOOK 412 233 0 50"
+        ],
+        [
+          53408,
+          "R TRI 412 233 261 162"
+        ],
+        [
+          55121,
+          "R TRI 455 249 381 81"
+        ],
+        [
+          70189,
+          "R TAKE 455 249 20 22 0 100"
+        ],
+        [
+          78564,
+          "R PIN 471 232 98"
+        ],
+        [
+          81853,
+          "R CARRY 279 -179 70 90 0"
+        ],
+        [
+          88412,
+          "R CARRY 279 -179 50 90 0"
+        ],
+        [
+          94759,
+          "R WIDTH 46 | R Z 100 | R G"
+        ],
+        [
+          99777,
+          "R TRI 471 264 315 183"
+        ],
+        [
+          102061,
+          "R HOME"
+        ],
+        [
+          105415,
+          "R VIEW"
+        ],
+        [
+          108354,
+          "R LOOK 468 263 0 70"
+        ],
+        [
+          112486,
+          "R TRI 471 262 264 195"
+        ],
+        [
+          119702,
+          "R FIT 412 233 117 205"
+        ],
+        [
+          122526,
+          "R TRI 412 235 113 217"
+        ],
+        [
+          124687,
+          "R TAKE 412 235 27.5 22 90 110"
+        ],
+        [
+          131055,
+          "R XY 284 -180 | R Z 75"
+        ],
+        [
+          134923,
+          "R G | R Z 120"
+        ],
+        [
+          145095,
+          "R TAKE 471 290 30 22 0 100"
+        ],
+        [
+          155589,
+          "R XY 279 -179 | R Z 55"
+        ],
+        [
+          158208,
+          "R G | R Z 100"
+        ],
+        [
+          163903,
+          "R TAKE 479 325 30 22 0 100"
+        ],
+        [
+          167574,
+          "R XY 279 -179 | R Z 85"
+        ],
+        [
+          170054,
+          "R G"
+        ],
+        [
+          173120,
+          "R Z 120"
+        ],
+        [
+          175508,
+          "R HOME"
+        ],
+        [
+          178378,
+          "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "general_pickup": {
+      "task": "general_pickup",
+      "title": "Pick up scissors",
+      "operator": "Skydive",
+      "version": "v1",
+      "run": "ten-rgrab",
+      "seed": 0,
+      "layout": 0,
+      "passed": true,
+      "points": 100,
+      "submits": 8,
+      "steps": 130,
+      "step_limit": 200,
+      "reason": "success",
+      "clock": "request",
+      "elapsed_ms": 30355,
+      "view": "station",
+      "goal": "Lift the scissors at least 100 mm and hold them in the gripper.",
+      "turns": [
+        [
+          1749,
+          "R VIEW"
+        ],
+        [
+          9777,
+          "R Z 105"
+        ],
+        [
+          13455,
+          "R AIM 495 224 4"
+        ],
+        [
+          18930,
+          "R Z 10"
+        ],
+        [
+          22013,
+          "R F"
+        ],
+        [
+          24788,
+          "R D 0 0 25"
+        ],
+        [
+          27275,
+          "R Z 150"
+        ],
+        [
+          30334,
+          "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "press_by_number": {
+      "task": "press_by_number",
+      "title": "Press by number",
+      "operator": "Skydive",
+      "version": "v3",
+      "run": "isaac-e1",
+      "seed": 0,
+      "layout": 0,
+      "passed": true,
+      "points": 100,
+      "submits": 19,
+      "steps": 570,
+      "step_limit": 700,
+      "reason": "success",
+      "clock": "request",
+      "elapsed_ms": 67866,
+      "view": "station",
+      "goal": "Press the left and middle red buttons as many times as the cards indicate. Confirm each group with blue.",
+      "turns": [
+        [
+          2616,
+          "L VIEW"
+        ],
+        [
+          6899,
+          "L Z 105"
+        ],
+        [
+          10248,
+          "L SNAP 244 266 15"
+        ],
+        [
+          16033,
+          "L F"
+        ],
+        [
+          18455,
+          "L TAP 20 80 1"
+        ],
+        [
+          23396,
+          "L G"
+        ],
+        [
+          24911,
+          "L HOME"
+        ],
+        [
+          27555,
+          "R VIEW"
+        ],
+        [
+          30113,
+          "R Z 105"
+        ],
+        [
+          31819,
+          "R SNAP 396 266 15"
+        ],
+        [
+          34256,
+          "R F"
+        ],
+        [
+          35981,
+          "R TAP 20 80 1"
+        ],
+        [
+          39290,
+          "R SNAP 320 266 15"
+        ],
+        [
+          41980,
+          "R TAP 20 80 9"
+        ],
+        [
+          57878,
+          "R XY 153.6 -166.7"
+        ],
+        [
+          60058,
+          "R TAP 20 80 1"
+        ],
+        [
+          62603,
+          "R G"
+        ],
+        [
+          64245,
+          "R HOME"
+        ],
+        [
+          67838,
+          "DONE"
+        ]
+      ],
+      "waits": []
+    },
+    "stack_blocks_by_language": {
+      "task": "stack_blocks_by_language",
+      "title": "Stack by color",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1200402578-01",
+      "seed": 0,
+      "layout": 0,
+      "passed": true,
+      "points": 100,
+      "submits": 27,
+      "steps": 364,
+      "step_limit": 400,
+      "reason": "success",
+      "clock": "present",
+      "elapsed_ms": 228522,
+      "view": "row",
+      "goal": "stack the blocks from bottom to top in the order of blue, yellow, and orange, then reset the robot arm.",
+      "turns": [
+        [
+          5694,
+          "L LOOK 358 250 15 45"
+        ],
+        [
+          20754,
+          "L TRI 358 250 382 165"
+        ],
+        [
+          23312,
+          "L SITE"
+        ],
+        [
+          27508,
+          "L VIEW"
+        ],
+        [
+          31475,
+          "L LOOK 143 250 15 45"
+        ],
+        [
+          40857,
+          "L TRI 143 250 394 154"
+        ],
+        [
+          54887,
+          "L TRI 137 242 362 113"
+        ],
+        [
+          66011,
+          "L ? WTAKE 394 154 20 18 0 150 TO 358 250 32 50"
+        ],
+        [
+          75237,
+          "GO"
+        ],
+        [
+          84120,
+          "L PLACE"
+        ],
+        [
+          90385,
+          "L HOME"
+        ],
+        [
+          98154,
+          "R LOOK 360 240 45 80"
+        ],
+        [
+          111797,
+          "R TRI 360 240 271 221"
+        ],
+        [
+          118771,
+          "R TRI 355 232 238 211"
+        ],
+        [
+          136197,
+          "R TRI 360 240 250 238"
+        ],
+        [
+          150329,
+          "R VIEW"
+        ],
+        [
+          153258,
+          "R LOOK 391 229 15 45"
+        ],
+        [
+          161097,
+          "R TRI 391 229 240 220"
+        ],
+        [
+          166192,
+          "R TRI 391 229 260 254"
+        ],
+        [
+          184099,
+          "R TRI 360 245 326 342"
+        ],
+        [
+          193843,
+          "R SITE"
+        ],
+        [
+          198921,
+          "R ? WTAKE 238 252 32 20 0 150 TO 360 245 65 85"
+        ],
+        [
+          201363,
+          "GO"
+        ],
+        [
+          207659,
+          "R PLACE"
+        ],
+        [
+          212839,
+          "L HOME | R HOME"
+        ],
+        [
+          223423,
+          "R WAIT"
+        ],
+        [
+          228482,
+          "DONE"
+        ]
+      ],
+      "waits": []
     },
     "hang_mugs": {
       "task": "hang_mugs",
@@ -875,322 +1330,8 @@ const gallery = {
           175860,
           "STOP"
         ]
-      ]
-    },
-    "stack_blocks": {
-      "task": "stack_blocks",
-      "title": "Stack blocks",
-      "operator": "Skydive",
-      "version": "G6",
-      "run": "rg-f6b02-05",
-      "seed": 0,
-      "layout": 1,
-      "passed": true,
-      "points": 100,
-      "submits": 36,
-      "steps": 526,
-      "step_limit": 550,
-      "reason": "success",
-      "clock": "present",
-      "elapsed_ms": 178412,
-      "view": "station",
-      "goal": "Stack the three blocks with different textures.",
-      "turns": [
-        [
-          2771,
-          "R VIEW"
-        ],
-        [
-          6843,
-          "R LOOK 460 270 0 60"
-        ],
-        [
-          9361,
-          "R TRI 460 270 261 147"
-        ],
-        [
-          11685,
-          "R TRI 437 226 78 99"
-        ],
-        [
-          16246,
-          "R TAKE 437 226 16 22 90 100"
-        ],
-        [
-          25613,
-          "R XY 279 -179 | R Z 40"
-        ],
-        [
-          31755,
-          "R G | R Z 100"
-        ],
-        [
-          40085,
-          "R HOME"
-        ],
-        [
-          45628,
-          "R VIEW"
-        ],
-        [
-          48569,
-          "R LOOK 412 233 0 50"
-        ],
-        [
-          53408,
-          "R TRI 412 233 261 162"
-        ],
-        [
-          55121,
-          "R TRI 455 249 381 81"
-        ],
-        [
-          70189,
-          "R TAKE 455 249 20 22 0 100"
-        ],
-        [
-          78564,
-          "R PIN 471 232 98"
-        ],
-        [
-          81853,
-          "R CARRY 279 -179 70 90 0"
-        ],
-        [
-          88412,
-          "R CARRY 279 -179 50 90 0"
-        ],
-        [
-          94759,
-          "R WIDTH 46 | R Z 100 | R G"
-        ],
-        [
-          99777,
-          "R TRI 471 264 315 183"
-        ],
-        [
-          102061,
-          "R HOME"
-        ],
-        [
-          105415,
-          "R VIEW"
-        ],
-        [
-          108354,
-          "R LOOK 468 263 0 70"
-        ],
-        [
-          112486,
-          "R TRI 471 262 264 195"
-        ],
-        [
-          119702,
-          "R FIT 412 233 117 205"
-        ],
-        [
-          122526,
-          "R TRI 412 235 113 217"
-        ],
-        [
-          124687,
-          "R TAKE 412 235 27.5 22 90 110"
-        ],
-        [
-          131055,
-          "R XY 284 -180 | R Z 75"
-        ],
-        [
-          134923,
-          "R G | R Z 120"
-        ],
-        [
-          145095,
-          "R TAKE 471 290 30 22 0 100"
-        ],
-        [
-          155589,
-          "R XY 279 -179 | R Z 55"
-        ],
-        [
-          158208,
-          "R G | R Z 100"
-        ],
-        [
-          163903,
-          "R TAKE 479 325 30 22 0 100"
-        ],
-        [
-          167574,
-          "R XY 279 -179 | R Z 85"
-        ],
-        [
-          170054,
-          "R G"
-        ],
-        [
-          173120,
-          "R Z 120"
-        ],
-        [
-          175508,
-          "R HOME"
-        ],
-        [
-          178378,
-          "DONE"
-        ]
-      ]
-    },
-    "general_pickup": {
-      "task": "general_pickup",
-      "title": "Pick up scissors",
-      "operator": "Skydive",
-      "version": "v1",
-      "run": "ten-rgrab",
-      "seed": 0,
-      "layout": 0,
-      "passed": true,
-      "points": 100,
-      "submits": 8,
-      "steps": 130,
-      "step_limit": 200,
-      "reason": "success",
-      "clock": "request",
-      "elapsed_ms": 30355,
-      "view": "station",
-      "goal": "Lift the scissors at least 100 mm and hold them in the gripper.",
-      "turns": [
-        [
-          1749,
-          "R VIEW"
-        ],
-        [
-          9777,
-          "R Z 105"
-        ],
-        [
-          13455,
-          "R AIM 495 224 4"
-        ],
-        [
-          18930,
-          "R Z 10"
-        ],
-        [
-          22013,
-          "R F"
-        ],
-        [
-          24788,
-          "R D 0 0 25"
-        ],
-        [
-          27275,
-          "R Z 150"
-        ],
-        [
-          30334,
-          "DONE"
-        ]
-      ]
-    },
-    "press_by_number": {
-      "task": "press_by_number",
-      "title": "Press by number",
-      "operator": "Skydive",
-      "version": "v3",
-      "run": "isaac-e1",
-      "seed": 0,
-      "layout": 0,
-      "passed": true,
-      "points": 100,
-      "submits": 19,
-      "steps": 570,
-      "step_limit": 700,
-      "reason": "success",
-      "clock": "request",
-      "elapsed_ms": 67866,
-      "view": "station",
-      "goal": "Press the left and middle red buttons as many times as the cards indicate. Confirm each group with blue.",
-      "turns": [
-        [
-          2616,
-          "L VIEW"
-        ],
-        [
-          6899,
-          "L Z 105"
-        ],
-        [
-          10248,
-          "L SNAP 244 266 15"
-        ],
-        [
-          16033,
-          "L F"
-        ],
-        [
-          18455,
-          "L TAP 20 80 1"
-        ],
-        [
-          23396,
-          "L G"
-        ],
-        [
-          24911,
-          "L HOME"
-        ],
-        [
-          27555,
-          "R VIEW"
-        ],
-        [
-          30113,
-          "R Z 105"
-        ],
-        [
-          31819,
-          "R SNAP 396 266 15"
-        ],
-        [
-          34256,
-          "R F"
-        ],
-        [
-          35981,
-          "R TAP 20 80 1"
-        ],
-        [
-          39290,
-          "R SNAP 320 266 15"
-        ],
-        [
-          41980,
-          "R TAP 20 80 9"
-        ],
-        [
-          57878,
-          "R XY 153.6 -166.7"
-        ],
-        [
-          60058,
-          "R TAP 20 80 1"
-        ],
-        [
-          62603,
-          "R G"
-        ],
-        [
-          64245,
-          "R HOME"
-        ],
-        [
-          67838,
-          "DONE"
-        ]
-      ]
+      ],
+      "waits": []
     },
     "deposit_coin": {
       "task": "deposit_coin",
@@ -1339,7 +1480,8 @@ const gallery = {
           95683,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "fasten_screws": {
       "task": "fasten_screws",
@@ -1464,7 +1606,8 @@ const gallery = {
           195043,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "fill_egg_holder": {
       "task": "fill_egg_holder",
@@ -1657,7 +1800,8 @@ const gallery = {
           299735,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "fold_clothes": {
       "task": "fold_clothes",
@@ -1802,7 +1946,8 @@ const gallery = {
           115433,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "fold_clothes_random": {
       "task": "fold_clothes_random",
@@ -1931,7 +2076,8 @@ const gallery = {
           185882,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "make_kong": {
       "task": "make_kong",
@@ -2124,7 +2270,8 @@ const gallery = {
           207943,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "pack_objects_into_box": {
       "task": "pack_objects_into_box",
@@ -2329,7 +2476,8 @@ const gallery = {
           169265,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "pour_balls_into_vase": {
       "task": "pour_balls_into_vase",
@@ -2542,7 +2690,8 @@ const gallery = {
           206714,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "pour_liquid_into_cup": {
       "task": "pour_liquid_into_cup",
@@ -2651,7 +2800,8 @@ const gallery = {
           84732,
           "DONE"
         ]
-      ]
+      ],
+      "waits": []
     },
     "pour_liquid_into_cup_random": {
       "task": "pour_liquid_into_cup_random",
@@ -2808,7 +2958,8 @@ const gallery = {
           225325,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "sort_nesting_dolls_by_size_random": {
       "task": "sort_nesting_dolls_by_size_random",
@@ -3009,7 +3160,8 @@ const gallery = {
           329183,
           "DONE"
         ]
-      ]
+      ],
+      "waits": []
     },
     "store_laptop_and_headphones": {
       "task": "store_laptop_and_headphones",
@@ -3210,7 +3362,8 @@ const gallery = {
           329104,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "store_laptop_and_headphones_random": {
       "task": "store_laptop_and_headphones_random",
@@ -3427,7 +3580,8 @@ const gallery = {
           237414,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "sweep_blocks": {
       "task": "sweep_blocks",
@@ -3648,7 +3802,8 @@ const gallery = {
           189686,
           "STOP"
         ]
-      ]
+      ],
+      "waits": []
     },
     "sweep_blocks_random": {
       "task": "sweep_blocks_random",
@@ -3868,6 +4023,202 @@ const gallery = {
         [
           320540,
           "R Z 20 | R D -90 20 0"
+        ]
+      ],
+      "waits": []
+    },
+    "hang_mugs_random": {
+      "task": "hang_mugs_random",
+      "title": "Hang mugs \u00b7 random",
+      "operator": "Skydive",
+      "version": "G12",
+      "run": "rg-sd1200402578-00",
+      "seed": 0,
+      "layout": 0,
+      "passed": false,
+      "points": 0,
+      "submits": 42,
+      "steps": 355,
+      "step_limit": 800,
+      "reason": "policy_eof",
+      "clock": "request",
+      "elapsed_ms": 619603,
+      "view": "row",
+      "goal": "Hang all the mugs on the mug rack.",
+      "turns": [
+        [
+          6628,
+          "L LOOK 190 305 0 100"
+        ],
+        [
+          16635,
+          "L ? TAKE 193 305 65 35 90 220"
+        ],
+        [
+          17928,
+          "GO"
+        ],
+        [
+          41891,
+          "R LOOK 186 128 100 250"
+        ],
+        [
+          58228,
+          "R TRI 186 128 250 165"
+        ],
+        [
+          64281,
+          "R SITE"
+        ],
+        [
+          65233,
+          "R HOME"
+        ],
+        [
+          103719,
+          "L PIN 171 263 230"
+        ],
+        [
+          106731,
+          "L ? CARRY -270 0 260 90 90"
+        ],
+        [
+          107875,
+          "L ? GUIDE -270 0 260 90 90"
+        ],
+        [
+          109731,
+          "L ? CARRY -210 -150 250 90 90"
+        ],
+        [
+          110892,
+          "GO"
+        ],
+        [
+          122726,
+          "L ? CARRY -240 -60 250 90 90"
+        ],
+        [
+          125064,
+          "L ? CARRY -235 -80 235 75 90"
+        ],
+        [
+          126083,
+          "GO"
+        ],
+        [
+          133425,
+          "L ? CARRY -250 20 220 75 90"
+        ],
+        [
+          136434,
+          "L ? CARRY -250 20 220 90 30"
+        ],
+        [
+          145074,
+          "L SITE 253 146 185"
+        ],
+        [
+          147102,
+          "L ? CARRY -140 -40 235 90 90"
+        ],
+        [
+          150252,
+          "L ? GUIDE -140 -40 235 90 90"
+        ],
+        [
+          157031,
+          "L ? CARRY -210 -150 250 90 90"
+        ],
+        [
+          157667,
+          "GO"
+        ],
+        [
+          162957,
+          "L ? PUT 267 324 0 35 240"
+        ],
+        [
+          164300,
+          "GO"
+        ],
+        [
+          472637,
+          "L HOME"
+        ],
+        [
+          489848,
+          "R LOOK 234 68 150 300"
+        ],
+        [
+          496826,
+          "L LOOK 234 68 150 300"
+        ],
+        [
+          503046,
+          "L TRI 234 68 578 82"
+        ],
+        [
+          509631,
+          "L TRI 234 68 376 84"
+        ],
+        [
+          512759,
+          "L SITE"
+        ],
+        [
+          519210,
+          "L ? POSE -219 349 180 90 90"
+        ],
+        [
+          522033,
+          "L VIEW"
+        ],
+        [
+          526257,
+          "L ? POSE -219 349 180 90 90"
+        ],
+        [
+          528397,
+          "L ? FLEX -219 349 180 90 90"
+        ],
+        [
+          543908,
+          "L ? PASS -219 349 180"
+        ],
+        [
+          558115,
+          "L MAP 253 140 60"
+        ],
+        [
+          575984,
+          "L ? TAKE 225 317 50 35 90 180 TO 253 140 60 100"
+        ],
+        [
+          578809,
+          "L ? TAKE 225 317 50 35 0 180 TO 253 140 60 100"
+        ],
+        [
+          592973,
+          "GO"
+        ],
+        [
+          599526,
+          "L G"
+        ],
+        [
+          609981,
+          "L HOME"
+        ],
+        [
+          619563,
+          "STOP"
+        ]
+      ],
+      "waits": [
+        [
+          168766,
+          472637
         ]
       ]
     }

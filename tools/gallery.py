@@ -17,6 +17,9 @@ def read(path):
 
 def build():
     tasks = {}
+    waits = {}
+    for gap in read(LATEST / "waits.csv"):
+        waits.setdefault(gap["run"], []).append((int(gap["start_offset_ms"]), int(gap["end_offset_ms"])))
     runs = set()
     for row in read(LATEST / "episodes.csv"):
         key = row["task"]
@@ -26,8 +29,12 @@ def build():
         digest = hashlib.sha256((MEDIA / (key + ".mp4")).read_bytes()).hexdigest()
         if row.pop("sha256") != digest or not (MEDIA / (key + ".jpg")).stat().st_size:
             raise ValueError(f"Media mismatch for {key}")
-        for field in ("steps", "step_limit", "submits", "points", "elapsed_ms", "layout", "seed"):
+        for field in ("steps", "step_limit", "submits", "elapsed_ms", "layout", "seed"):
             row[field] = int(row[field])
+        points = float(row["points"])
+        if not 0 <= points <= 100:
+            raise ValueError(f"Invalid score for {key}")
+        row["points"] = int(points) if points.is_integer() else points
         row["passed"] = bool(int(row["passed"]))
         times = []
         for i, cmd in enumerate(read(LATEST / "commands" / (key + ".csv")), 1):
@@ -37,7 +44,13 @@ def build():
             times.append([ms, cmd["command"]])
         if len(times) != row["submits"]:
             raise ValueError(f"Command count mismatch for {key}")
-        tasks[key] = dict(row, turns=times)
+        gaps = waits.pop(row["run"], [])
+        for start, stop in gaps:
+            if not 0 <= start < stop <= row["elapsed_ms"] or stop not in {ms for ms, _ in times}:
+                raise ValueError(f"Invalid desktop wait for {key}")
+        tasks[key] = dict(row, turns=times, waits=gaps)
+    if waits:
+        raise ValueError("Unknown run in waits.csv")
     for folder, ext in [(MEDIA, "*.mp4"), (LATEST / "commands", "*.csv")]:
         if set(tasks) != {p.stem for p in folder.glob(ext)}:
             raise ValueError(f"Unexpected files in {folder}")

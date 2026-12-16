@@ -4,7 +4,7 @@
 
 **Two simulated arms, three camera views, one command at a time.**
 
-[Explore 24 tasks](https://by-luckk.github.io/skydive-robot-harness/) · [Selected runs](latest/) · [MIT](LICENSE) · [Reproduce](#reproduce) · [Run Skydive](guides/running.md#live-skydive) · [GPU setup](WORKER.md)
+[Explore 26 tasks](https://by-luckk.github.io/skydive-robot-harness/) · [Selected runs](latest/) · [MIT](LICENSE) · [Reproduce](#reproduce) · [Run Skydive](guides/running.md#live-skydive) · [GPU setup](WORKER.md)
 
 [![Two ARX X5 arms nest three bowls, seen from the head and both wrists. Open the interactive replay.](validation/stack-bowls.webp)](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls)
 
@@ -16,13 +16,13 @@ Skydive reads a desktop window and types commands to control two ARX X5 arms in 
 
 ## One replay per task
 
-The [Skydive gallery](https://by-luckk.github.io/skydive-robot-harness/) covers **24 of 54 tasks**. Skydive passed **8** of those tasks at least once. We show the most recent successful attempt, or the latest completed attempt if none passed. Attempt counts and layouts vary, so this selection cannot measure first-try success.
+The [Skydive gallery](https://by-luckk.github.io/skydive-robot-harness/) covers **26 of 54 tasks**. Skydive passed **9** of those tasks at least once. We show the most recent successful attempt, or the latest completed attempt if none passed. Attempt counts and layouts vary, so this selection cannot measure first-try success.
 
 [Stack bowls](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls) · [Stack blocks](https://by-luckk.github.io/skydive-robot-harness/#stack_blocks) · [Bin the bottles](https://by-luckk.github.io/skydive-robot-harness/#put_bottles_into_dustbin) · [Hang mugs](https://by-luckk.github.io/skydive-robot-harness/#hang_mugs)
 
 Use the arrows to step through the commands or switch to **Desktop** to see the full observation. The [manifest](latest/episodes.csv) records the version, seed, layout, score, time and video checksum. [Selection and timing](guides/gallery.md) · [Command traces](latest/commands/)
 
-中文速览 · [查看 24 个 Skydive 任务](https://by-luckk.github.io/skydive-robot-harness/)。每项优先展示最近一次成功，未通过的保留最近一次完整尝试。下方复现命令对应原始十题固定布局实验。
+中文速览 · [查看 26 个 Skydive 任务](https://by-luckk.github.io/skydive-robot-harness/)。每项优先展示最近一次成功，未通过的保留最近一次完整尝试。下方复现命令对应原始十题固定布局实验。
 
 ## Reproduce
 
@@ -66,7 +66,7 @@ The following protocol describes the fixed-layout suite.
 | [profiles/](profiles/) · [prompts/](prompts/) | Five historical controller versions and the original Chinese prompts |
 | [suite.json](suite.json) · [assets.lock.json](assets.lock.json) | Task definitions, run IDs and upstream asset hashes |
 | [validation/](validation/) | Replay checks, differences on fresh renders and preview media |
-| [docs/](docs/) | [Interactive replay site](https://by-luckk.github.io/skydive-robot-harness/) and 24 recordings · [Local preview](guides/gallery.md) |
+| [docs/](docs/) | [Interactive replay site](https://by-luckk.github.io/skydive-robot-harness/) and 26 recordings · [Local preview](guides/gallery.md) |
 
 The project uses [RoboDojo](https://github.com/RoboDojo-Benchmark/RoboDojo) and Isaac Sim. See [worker setup](WORKER.md) for pinned sources, asset terms and installation. Simulator binaries and scene assets are excluded.
 

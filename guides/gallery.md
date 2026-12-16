@@ -16,6 +16,7 @@ The [manifest](../latest/episodes.csv) lists each run, operator, version, seed, 
 
 - Skydive typed commands into the desktop window. Use the result filter to find successful runs or tasks still without a pass.
 - The videos preserve recorded observations, submissions and waits. Intermediate physics states are invisible between observations. The player crops all three views from a single time-aligned H.264 stream. **Desktop** shows the full recorded interface. The README preview samples the bowl replay once a second and shows those samples at 8×.
+- The [wait log](../latest/waits.csv) marks intervals that include a desktop lock. Each interval runs from the last ready observation to the next command. The exact lock duration is unknown. The player offers a skip button during these intervals and the raw video keeps the entire wait.
 - The [original ten-task benchmark](../RESULTS.md) stays frozen for reproducibility. Later versions and layouts in the gallery can have different outcomes. The archived controllers support the original ten-task suite. The expanded gallery provides recorded evidence and commands.
 
 ## Updating the page

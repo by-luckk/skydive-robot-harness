@@ -83,6 +83,9 @@ function draw() {
 }
 function update() {
   const t = video.currentTime || 0;
+  const wait = current.waits.find(([start, stop]) => start <= Math.round(t * 1000) && Math.round(t * 1000) < stop);
+  $("skip").hidden = !wait;
+  $("skip").onclick = wait ? () => { video.currentTime = wait[1] / 1000; update(); } : null;
   $("clock").textContent = seconds(t);
   $("seek").value = t;
   $("seek").style.setProperty("--played", (100000 * t / current.elapsed_ms) + "%");
@@ -102,7 +105,8 @@ function load(key) {
   $("title").textContent = current.title;
   $("byline").textContent = [current.operator, current.version, "Seed " + current.seed,
     "Layout " + current.layout, current.points + "/100", current.passed ? "Passed" : "Failed"].join("  ·  ");
-  $("goal").textContent = current.goal;
+  $("goal").textContent = current.goal + (current.waits.length ?
+    " Elapsed time includes a desktop lock. You can skip the wait during playback." : "");
   $("trace").href = trace(key);
   $("length").textContent = seconds(current.elapsed_ms / 1000);
   $("seek").max = current.elapsed_ms / 1000;
