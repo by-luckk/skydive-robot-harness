@@ -122,3 +122,19 @@ footer.wrap{border-top:1px solid var(--line);justify-content:space-between;margi
  td,th{padding:10px 7px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.bigplay{transition:none}}
+@media(max-width:640px){
+ table,tbody{display:block}
+ thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ tr{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:5px 12px;border-bottom:1px solid var(--line);padding:12px 0}
+ td,td:first-child{font-size:12px;padding:0;border:none}
+ td:first-child{font-size:15px;grid-column:1;white-space:normal}
+ td:nth-child(2){grid-column:2}
+ td:nth-child(3){grid-row:2;text-align:left}
+ td:nth-child(3)::after{content:" pts"}
+ td:nth-child(4){grid-row:2}
+ td:nth-child(4)::after{content:" steps"}
+ td:nth-child(5){grid-row:2}
+ td:nth-child(5)::after{content:" s"}
+ td:nth-child(6){grid-column:3;grid-row:1;text-align:right}
+ td:nth-child(6)::before{content:"Trace ";color:var(--muted)}
+}
