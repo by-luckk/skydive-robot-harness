@@ -4,7 +4,7 @@
 
 **Two simulated arms, three camera views, one command at a time.**
 
-[Explore 54 tasks](https://by-luckk.github.io/skydive-robot-harness/) · [Selected runs](latest/) · [MIT](LICENSE) · [Reproduce](#reproduce) · [Run Skydive](guides/running.md#live-skydive) · [GPU setup](WORKER.md)
+[Explore 54 tasks](https://by-luckk.github.io/skydive-robot-harness/) · [Selected runs](latest/) · [MIT](LICENSE) · [Reproduce](#reproduce) · [Run Skydive](guides/running.md#live-skydive) · [GPU setup](WORKER.md) · [Camera calibration](calibration/)
 
 [![Two ARX X5 arms nest three bowls, seen from the head and both wrists. Open the interactive replay.](validation/stack-bowls.webp)](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls)
 
@@ -47,6 +47,12 @@ This checks the input hashes, recomputes [RESULTS.md](RESULTS.md) and writes `re
 
 The two scripted replays reuse saved decisions. See the [run guide](guides/running.md) for setup, expected differences and the live task groups.
 
+## Calibrate a physical rig
+
+The [calibration kit](calibration/) estimates the pose of a fixed head camera and the camera mount on each wrist. It uses one printed A4 board, RGB images, camera intrinsics, table height and measured flange poses. Run the 49-frame offline demo first, then connect a read-only hardware adapter. Validation so far uses synthetic data. RoboDojo replays use simulator calibration.
+
+[中文真机标定与开机复核](calibration/README.zh-CN.md) · [Standard A4 board](calibration/boards/board-a4.pdf) · [Wide A4 board](calibration/boards/board-wide-a4.pdf)
+
 ## Protocol
 
 The following protocol describes the fixed-layout suite.
@@ -65,6 +71,7 @@ The following protocol describes the fixed-layout suite.
 | [reference/](reference/) | Initial state, timestamped commands, motion requests and evaluations |
 | [profiles/](profiles/) · [prompts/](prompts/) | Five historical controller versions and the original Chinese prompts |
 | [suite.json](suite.json) · [assets.lock.json](assets.lock.json) | Task definitions, run IDs and upstream asset hashes |
+| [calibration/](calibration/) | Printable boards, capture, hand–eye calibration and startup checks |
 | [validation/](validation/) | Replay checks, differences on fresh renders and preview media |
 | [docs/](docs/) | [Interactive replay site](https://by-luckk.github.io/skydive-robot-harness/) and 54 recordings · [Local preview](guides/gallery.md) |
 

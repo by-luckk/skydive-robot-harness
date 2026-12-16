@@ -1,0 +1,4113 @@
+{
+  "synthetic": true,
+  "render": {
+    "frames": 49,
+    "detected_corners": 2352,
+    "passed": true,
+    "known_pose_error": {
+      "head": {
+        "mm": 2.3311500534485106,
+        "deg": 0.17891585553041317
+      },
+      "left": {
+        "mm": 0.04103515615953901,
+        "deg": 0.007101931972412513
+      },
+      "right": {
+        "mm": 0.061635487164251254,
+        "deg": 0.009188392942632786
+      }
+    },
+    "quality": {
+      "excitation_deg": {
+        "left": [
+          29.108999337001862,
+          17.959678436686087,
+          9.584143394802158
+        ],
+        "right": [
+          26.70842503051819,
+          12.980615946340595,
+          7.436297592635109
+        ]
+      },
+      "tilt_deg": 27.018524793847618,
+      "head_tilt": {
+        "n": 1,
+        "pixel": {
+          "median": 0.12722752604644286,
+          "p95": 0.217728984861263,
+          "max": 0.2547081230181381
+        }
+      },
+      "left_tilt": {
+        "n": 3,
+        "pixel": {
+          "median": 0.10555807781743709,
+          "p95": 0.5443179518347608,
+          "max": 0.6981977532584636
+        }
+      },
+      "right_tilt": {
+        "n": 3,
+        "pixel": {
+          "median": 0.1359451330727085,
+          "p95": 0.45830242409263433,
+          "max": 0.9837105550545565
+        }
+      },
+      "table_error_mm": 0.027930536038724085,
+      "head_fit": {
+        "n": 1,
+        "pixel": {
+          "median": 0.3277017704732561,
+          "p95": 0.562912219277571,
+          "max": 0.7445267289500904
+        },
+        "plane_mm": {
+          "median": 0.2712597418736139,
+          "p95": 0.48904476492992804,
+          "max": 0.6269086002527863
+        }
+      },
+      "left_fit": {
+        "n": 12,
+        "pixel": {
+          "median": 0.11369659924902352,
+          "p95": 0.5047280215258394,
+          "max": 0.8458041047958494
+        },
+        "plane_mm": {
+          "median": 0.05824725090815863,
+          "p95": 0.2574041105379211,
+          "max": 0.46054729967435454
+        }
+      },
+      "left_hold": {
+        "n": 4,
+        "pixel": {
+          "median": 0.08174380003649204,
+          "p95": 0.4630046524785368,
+          "max": 0.6798745424186602
+        },
+        "plane_mm": {
+          "median": 0.04418343845820606,
+          "p95": 0.25069532185850896,
+          "max": 0.33506722638072317
+        }
+      },
+      "right_fit": {
+        "n": 12,
+        "pixel": {
+          "median": 0.08936564293541367,
+          "p95": 0.5265912633256158,
+          "max": 0.8883205592391195
+        },
+        "plane_mm": {
+          "median": 0.04730159053550953,
+          "p95": 0.26957613930830265,
+          "max": 0.4561786513487691
+        }
+      },
+      "right_hold": {
+        "n": 4,
+        "pixel": {
+          "median": 0.05397812088674579,
+          "p95": 0.2609000710025446,
+          "max": 0.5618603865650602
+        },
+        "plane_mm": {
+          "median": 0.030663766969044562,
+          "p95": 0.11253221862262641,
+          "max": 0.240333122815294
+        }
+      },
+      "check_move_mm": 90.01777732269368,
+      "head_check": {
+        "n": 1,
+        "pixel": {
+          "median": 0.39985174639326515,
+          "p95": 0.7243451862975797,
+          "max": 0.9431889278634105
+        },
+        "plane_mm": {
+          "median": 0.329129841515641,
+          "p95": 0.5938089507342992,
+          "max": 0.7542802543307956
+        }
+      },
+      "left_check": {
+        "n": 4,
+        "pixel": {
+          "median": 0.12471061319861307,
+          "p95": 0.5082995969857943,
+          "max": 0.696604963474552
+        },
+        "plane_mm": {
+          "median": 0.0597935776747713,
+          "p95": 0.21108743139757813,
+          "max": 0.29861447619395576
+        }
+      },
+      "right_check": {
+        "n": 4,
+        "pixel": {
+          "median": 0.06742507841602241,
+          "p95": 0.36131553939954225,
+          "max": 0.784858429163611
+        },
+        "plane_mm": {
+          "median": 0.03438447031631318,
+          "p95": 0.16814402019836544,
+          "max": 0.32368271069118415
+        }
+      }
+    }
+  },
+  "corners": {
+    "pixel_std": 0.25,
+    "fk_translation_std_mm": 0.15,
+    "fk_rotation_std_deg": 0.025,
+    "n": 24,
+    "passed": 24,
+    "passed_pose_errors": {
+      "head": {
+        "mm": {
+          "median": 1.419905593881956,
+          "p95": 4.156977210921557,
+          "max": 4.994547115441022
+        },
+        "deg": {
+          "median": 0.10513905532449813,
+          "p95": 0.315131857498857,
+          "max": 0.3828493197487923
+        }
+      },
+      "left": {
+        "mm": {
+          "median": 0.5224557475579512,
+          "p95": 1.0683305916472448,
+          "max": 1.0962230543137563
+        },
+        "deg": {
+          "median": 0.0722633577431992,
+          "p95": 0.16116613973296656,
+          "max": 0.16540302292708775
+        }
+      },
+      "right": {
+        "mm": {
+          "median": 0.45744314468986813,
+          "p95": 0.8222797814214473,
+          "max": 1.010735559288153
+        },
+        "deg": {
+          "median": 0.06426696869709451,
+          "p95": 0.14772354132575888,
+          "max": 0.15174695714406666
+        }
+      }
+    },
+    "validation": {
+      "head_check_mm": {
+        "median": 0.5411318710837356,
+        "p95": 0.6759330914098512,
+        "max": 0.9533346946905513
+      },
+      "worst_wrist_hold_mm": {
+        "median": 0.5613440812974224,
+        "p95": 0.705122109902604,
+        "max": 0.79268838647635
+      },
+      "grid_p95_mm": {
+        "median": 0.5037481202099667,
+        "p95": 1.3182324917374824,
+        "max": 1.8141765171757593
+      }
+    },
+    "trials": [
+      {
+        "seed": 100,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 1.3316264404859197,
+        "known_pose_error": {
+          "head": {
+            "mm": 4.069906844728285,
+            "deg": 0.30856352406472687
+          },
+          "left": {
+            "mm": 1.0757708472512115,
+            "deg": 0.16540302292708775
+          },
+          "right": {
+            "mm": 0.8234821235232282,
+            "deg": 0.12792168604333
+          }
+        },
+        "head_check_mm": 0.6576470265720651,
+        "worst_wrist_hold_mm": 0.510330251463467
+      },
+      {
+        "seed": 101,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.31023425355448453,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.0964135517968043,
+            "deg": 0.09382735287207085
+          },
+          "left": {
+            "mm": 0.8755424541030182,
+            "deg": 0.11006031503772724
+          },
+          "right": {
+            "mm": 0.8128149856285309,
+            "deg": 0.11016634904453916
+          }
+        },
+        "head_check_mm": 0.6791600440282841,
+        "worst_wrist_hold_mm": 0.7133726285497854
+      },
+      {
+        "seed": 102,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.7214982251476125,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.647605575573596,
+            "deg": 0.20402530681211883
+          },
+          "left": {
+            "mm": 0.4210656696553487,
+            "deg": 0.06227359165386557
+          },
+          "right": {
+            "mm": 0.468701942091891,
+            "deg": 0.05851661868183173
+          }
+        },
+        "head_check_mm": 0.5242601851659474,
+        "worst_wrist_hold_mm": 0.6573477656363358
+      },
+      {
+        "seed": 103,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 1.2423334488296713,
+        "known_pose_error": {
+          "head": {
+            "mm": 4.172342569661547,
+            "deg": 0.3162909751637035
+          },
+          "left": {
+            "mm": 0.4901037055186644,
+            "deg": 0.07985587571753934
+          },
+          "right": {
+            "mm": 0.38228588094968646,
+            "deg": 0.07707877562317632
+          }
+        },
+        "head_check_mm": 0.4885296457336624,
+        "worst_wrist_hold_mm": 0.61583921095796
+      },
+      {
+        "seed": 104,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.6955359123289784,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.4088571648215313,
+            "deg": 0.12918654418031583
+          },
+          "left": {
+            "mm": 0.5642634079704819,
+            "deg": 0.06808232407107465
+          },
+          "right": {
+            "mm": 0.4145736793480042,
+            "deg": 0.05512657543412243
+          }
+        },
+        "head_check_mm": 0.5715162268851334,
+        "worst_wrist_hold_mm": 0.559079400335788
+      },
+      {
+        "seed": 105,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.5871010215905181,
+        "known_pose_error": {
+          "head": {
+            "mm": 0.557003280881325,
+            "deg": 0.04937433501386242
+          },
+          "left": {
+            "mm": 0.6870136968900982,
+            "deg": 0.04599157678213258
+          },
+          "right": {
+            "mm": 0.6354333403103906,
+            "deg": 0.029046114266114233
+          }
+        },
+        "head_check_mm": 0.6175432029723864,
+        "worst_wrist_hold_mm": 0.79268838647635
+      },
+      {
+        "seed": 106,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.5255750683330502,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.4746519174233916,
+            "deg": 0.10496780424476285
+          },
+          "left": {
+            "mm": 0.27562819197254523,
+            "deg": 0.04771143220544785
+          },
+          "right": {
+            "mm": 0.41569022813974343,
+            "deg": 0.06149345712880936
+          }
+        },
+        "head_check_mm": 0.48141398905997446,
+        "worst_wrist_hold_mm": 0.6483799088612381
+      },
+      {
+        "seed": 107,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 1.8141765171757593,
+        "known_pose_error": {
+          "head": {
+            "mm": 4.994547115441022,
+            "deg": 0.3828493197487923
+          },
+          "left": {
+            "mm": 0.9039275171358109,
+            "deg": 0.16259610413209677
+          },
+          "right": {
+            "mm": 0.7910978968836843,
+            "deg": 0.15121798637559933
+          }
+        },
+        "head_check_mm": 0.9533346946905513,
+        "worst_wrist_hold_mm": 0.6270966258199804
+      },
+      {
+        "seed": 108,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.3306019652408741,
+        "known_pose_error": {
+          "head": {
+            "mm": 0.8136126407830674,
+            "deg": 0.05357396426856667
+          },
+          "left": {
+            "mm": 0.364816255730632,
+            "deg": 0.059461473169258275
+          },
+          "right": {
+            "mm": 0.32301755265907584,
+            "deg": 0.06704048026537968
+          }
+        },
+        "head_check_mm": 0.5107338606258333,
+        "worst_wrist_hold_mm": 0.5656510462175025
+      },
+      {
+        "seed": 109,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.6676789865224877,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.718651527913707,
+            "deg": 0.20904060641267952
+          },
+          "left": {
+            "mm": 0.5223801810803678,
+            "deg": 0.08290674721628923
+          },
+          "right": {
+            "mm": 0.37888487481696553,
+            "deg": 0.055397827829657804
+          }
+        },
+        "head_check_mm": 0.47830627438132817,
+        "worst_wrist_hold_mm": 0.6191159028115909
+      },
+      {
+        "seed": 110,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.8093883673096847,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.4309540229423807,
+            "deg": 0.1551057198604234
+          },
+          "left": {
+            "mm": 0.6687552377112252,
+            "deg": 0.1530630081378955
+          },
+          "right": {
+            "mm": 0.7176756042957141,
+            "deg": 0.15174695714406666
+          }
+        },
+        "head_check_mm": 0.6216887929533944,
+        "worst_wrist_hold_mm": 0.5181958385092207
+      },
+      {
+        "seed": 111,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.37323585222046773,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.0331896769681588,
+            "deg": 0.08908275999016672
+          },
+          "left": {
+            "mm": 0.3120324117778675,
+            "deg": 0.031001578752790502
+          },
+          "right": {
+            "mm": 0.14617507627342657,
+            "deg": 0.03322082521468188
+          }
+        },
+        "head_check_mm": 0.6212747010663672,
+        "worst_wrist_hold_mm": 0.4814542980889338
+      },
+      {
+        "seed": 112,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.26627164592534847,
+        "known_pose_error": {
+          "head": {
+            "mm": 0.5764562283741084,
+            "deg": 0.05982973702490925
+          },
+          "left": {
+            "mm": 0.4808921291373427,
+            "deg": 0.0953038183306044
+          },
+          "right": {
+            "mm": 0.5663299738278343,
+            "deg": 0.0751382466634565
+          }
+        },
+        "head_check_mm": 0.6010919264868749,
+        "worst_wrist_hold_mm": 0.5079248272236079
+      },
+      {
+        "seed": 113,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.55951322313021,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.4957873664874348,
+            "deg": 0.10531030640423343
+          },
+          "left": {
+            "mm": 0.7239369512411284,
+            "deg": 0.09253630626428094
+          },
+          "right": {
+            "mm": 0.4294609398609163,
+            "deg": 0.07494408215915659
+          }
+        },
+        "head_check_mm": 0.5580035570015239,
+        "worst_wrist_hold_mm": 0.5636087622590569
+      },
+      {
+        "seed": 114,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.42602183473020194,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.0478232550288489,
+            "deg": 0.07194000237507411
+          },
+          "left": {
+            "mm": 0.7758276895740596,
+            "deg": 0.11529457978496511
+          },
+          "right": {
+            "mm": 0.5092316354322929,
+            "deg": 0.0612563501388895
+          }
+        },
+        "head_check_mm": 0.5168178149345202,
+        "worst_wrist_hold_mm": 0.6396880135040537
+      },
+      {
+        "seed": 115,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.3911432714179167,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.4008221320887253,
+            "deg": 0.09896401150065928
+          },
+          "left": {
+            "mm": 0.21091746071341574,
+            "deg": 0.029548623894403284
+          },
+          "right": {
+            "mm": 0.5874598088545514,
+            "deg": 0.06917958316075201
+          }
+        },
+        "head_check_mm": 0.6129821891824743,
+        "worst_wrist_hold_mm": 0.5276299462193011
+      },
+      {
+        "seed": 116,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.45997080762724596,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.3264422729885583,
+            "deg": 0.1010506611375098
+          },
+          "left": {
+            "mm": 0.41742588872468445,
+            "deg": 0.04775681156617449
+          },
+          "right": {
+            "mm": 0.24445190917721304,
+            "deg": 0.04149766282902028
+          }
+        },
+        "head_check_mm": 0.4786954629020311,
+        "worst_wrist_hold_mm": 0.405628700921782
+      },
+      {
+        "seed": 117,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.9678632048393788,
+        "known_pose_error": {
+          "head": {
+            "mm": 3.230741392905073,
+            "deg": 0.24649180961999342
+          },
+          "left": {
+            "mm": 0.5078080892057986,
+            "deg": 0.06725110371402843
+          },
+          "right": {
+            "mm": 0.31017570726332705,
+            "deg": 0.05233858185127789
+          }
+        },
+        "head_check_mm": 0.516358652825868,
+        "worst_wrist_hold_mm": 0.5218662482627117
+      },
+      {
+        "seed": 118,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.9143335076029615,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.626591898213169,
+            "deg": 0.13091793251090555
+          },
+          "left": {
+            "mm": 0.17171313982062253,
+            "deg": 0.06640138463086319
+          },
+          "right": {
+            "mm": 0.8154665095113554,
+            "deg": 0.08391576353214214
+          }
+        },
+        "head_check_mm": 0.6574300274904601,
+        "worst_wrist_hold_mm": 0.6400093267053438
+      },
+      {
+        "seed": 119,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.4742665422178731,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.643586682638672,
+            "deg": 0.12358219860342697
+          },
+          "left": {
+            "mm": 0.34932377758833744,
+            "deg": 0.06628191539290208
+          },
+          "right": {
+            "mm": 0.4360188798988336,
+            "deg": 0.05596301908696665
+          }
+        },
+        "head_check_mm": 0.5055156524037424,
+        "worst_wrist_hold_mm": 0.5391609012949564
+      },
+      {
+        "seed": 120,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.48192117208688334,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.442048711544561,
+            "deg": 0.11131118803817712
+          },
+          "left": {
+            "mm": 0.5610809115222203,
+            "deg": 0.07644439141532375
+          },
+          "right": {
+            "mm": 0.19197112442931452,
+            "deg": 0.047258345947885076
+          }
+        },
+        "head_check_mm": 0.5215056815623403,
+        "worst_wrist_hold_mm": 0.4576199404813826
+      },
+      {
+        "seed": 121,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.2446349535529184,
+        "known_pose_error": {
+          "head": {
+            "mm": 0.41523282404996487,
+            "deg": 0.016387134425471107
+          },
+          "left": {
+            "mm": 1.026169143224767,
+            "deg": 0.1347025898856755
+          },
+          "right": {
+            "mm": 1.010735559288153,
+            "deg": 0.11797771164294439
+          }
+        },
+        "head_check_mm": 0.5880529933137865,
+        "worst_wrist_hold_mm": 0.5505952380706323
+      },
+      {
+        "seed": 122,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.26961386941794685,
+        "known_pose_error": {
+          "head": {
+            "mm": 0.6661424726583556,
+            "deg": 0.07036014134424676
+          },
+          "left": {
+            "mm": 0.5225313140355347,
+            "deg": 0.06567338016064493
+          },
+          "right": {
+            "mm": 0.4461843472878453,
+            "deg": 0.055033305834815485
+          }
+        },
+        "head_check_mm": 0.48564581054779093,
+        "worst_wrist_hold_mm": 0.5124832802086181
+      },
+      {
+        "seed": 123,
+        "passed": true,
+        "reasons": [],
+        "grid_p95_mm": 0.34244193977965,
+        "known_pose_error": {
+          "head": {
+            "mm": 0.6791744888001948,
+            "deg": 0.048091264032260155
+          },
+          "left": {
+            "mm": 1.0962230543137563,
+            "deg": 0.15025435502446266
+          },
+          "right": {
+            "mm": 0.772469760890144,
+            "deg": 0.08866136694473692
+          }
+        },
+        "head_check_mm": 0.4815016074063167,
+        "worst_wrist_hold_mm": 0.6583691709019099
+      }
+    ]
+  },
+  "moderate": {
+    "pixel_std": 0.5,
+    "fk_translation_std_mm": 0.5,
+    "fk_rotation_std_deg": 0.1,
+    "n": 24,
+    "passed": 0,
+    "passed_pose_errors": {},
+    "validation": {},
+    "trials": [
+      {
+        "seed": 100,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.145 > 2.0",
+          "left tilt p95 px 2.910 > 2.0",
+          "right worst tilt frame p95 px 3.344 > 2.0",
+          "right tilt p95 px 3.068 > 2.0",
+          "left_fit_0.png p95 px 2.349 > 2.0",
+          "left_fit_1.png p95 px 2.524 > 2.0",
+          "left_fit_3.png p95 px 2.178 > 2.0",
+          "left_fit_4.png p95 px 3.376 > 2.0",
+          "left_fit_5.png p95 px 2.544 > 2.0",
+          "left_fit_7.png p95 px 2.920 > 2.0",
+          "left_fit_11.png p95 px 2.106 > 2.0",
+          "left_fit p95 px 2.548 > 2.0",
+          "left_hold_1.png p95 px 2.991 > 2.0",
+          "left_hold_2.png p95 px 2.575 > 2.0",
+          "left_hold_3.png p95 px 3.521 > 2.0",
+          "left_hold p95 px 3.078 > 2.0",
+          "right_fit_1.png p95 px 2.014 > 2.0",
+          "right_fit_4.png p95 px 2.674 > 2.0",
+          "right_fit_5.png p95 px 2.588 > 2.0",
+          "right_fit_6.png p95 px 4.190 > 2.0",
+          "right_fit_7.png p95 px 4.296 > 2.0",
+          "right_fit_9.png p95 px 2.380 > 2.0",
+          "right_fit_11.png p95 px 3.514 > 2.0",
+          "right_fit p95 px 3.718 > 2.0",
+          "right_hold_0.png p95 px 2.648 > 2.0",
+          "right_hold_1.png p95 px 2.803 > 2.0",
+          "right_hold_2.png p95 px 2.678 > 2.0",
+          "right_hold_3.png p95 px 3.320 > 2.0",
+          "right_hold p95 px 2.798 > 2.0",
+          "left_check_0.png p95 px 2.663 > 2.0",
+          "left_check_1.png p95 px 2.184 > 2.0",
+          "left_check_2.png p95 px 2.449 > 2.0",
+          "left_check p95 px 2.448 > 2.0",
+          "right_check_0.png p95 px 3.331 > 2.0",
+          "right_check_1.png p95 px 2.614 > 2.0",
+          "right_check_2.png p95 px 3.846 > 2.0",
+          "right_check_3.png p95 px 6.326 > 2.0",
+          "right_check p95 px 5.959 > 2.0"
+        ],
+        "grid_p95_mm": 4.22975823109878,
+        "known_pose_error": {
+          "head": {
+            "mm": 12.946617410422698,
+            "deg": 1.000255824274699
+          },
+          "left": {
+            "mm": 3.3397039415395096,
+            "deg": 0.5340561313896772
+          },
+          "right": {
+            "mm": 2.349475249617829,
+            "deg": 0.4064365209617627
+          }
+        },
+        "head_check_mm": 1.6349387495181504,
+        "worst_wrist_hold_mm": 1.4909106228175153
+      },
+      {
+        "seed": 101,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.442 > 2.0",
+          "left tilt p95 px 3.210 > 2.0",
+          "right worst tilt frame p95 px 3.125 > 2.0",
+          "right tilt p95 px 2.848 > 2.0",
+          "left_fit_0.png p95 px 2.642 > 2.0",
+          "left_fit_1.png p95 px 2.683 > 2.0",
+          "left_fit_2.png p95 px 3.176 > 2.0",
+          "left_fit_4.png p95 px 2.431 > 2.0",
+          "left_fit_5.png p95 px 2.932 > 2.0",
+          "left_fit_6.png p95 px 2.184 > 2.0",
+          "left_fit_8.png p95 px 2.499 > 2.0",
+          "left_fit_10.png p95 px 3.368 > 2.0",
+          "left_fit p95 px 2.755 > 2.0",
+          "left_hold_0.png p95 px 2.496 > 2.0",
+          "left_hold_1.png p95 px 4.009 > 2.0",
+          "left_hold_2.png p95 px 2.274 > 2.0",
+          "left_hold_3.png p95 px 3.691 > 2.0",
+          "left_hold p95 px 3.702 > 2.0",
+          "right_fit_0.png p95 px 2.603 > 2.0",
+          "right_fit_2.png p95 px 3.918 > 2.0",
+          "right_fit_3.png p95 px 2.952 > 2.0",
+          "right_fit_4.png p95 px 2.673 > 2.0",
+          "right_fit_5.png p95 px 2.365 > 2.0",
+          "right_fit_6.png p95 px 2.512 > 2.0",
+          "right_fit_8.png p95 px 2.142 > 2.0",
+          "right_fit_9.png p95 px 2.258 > 2.0",
+          "right_fit_10.png p95 px 2.220 > 2.0",
+          "right_fit_11.png p95 px 2.134 > 2.0",
+          "right_fit p95 px 2.979 > 2.0",
+          "right_hold_0.png p95 px 2.991 > 2.0",
+          "right_hold_1.png p95 px 2.854 > 2.0",
+          "right_hold_2.png p95 px 2.629 > 2.0",
+          "right_hold_3.png p95 px 2.117 > 2.0",
+          "right_hold p95 px 2.805 > 2.0",
+          "left_check_0.png p95 px 3.021 > 2.0",
+          "left_check_1.png p95 px 3.163 > 2.0",
+          "left_check_2.png p95 px 2.523 > 2.0",
+          "left_check p95 px 2.877 > 2.0",
+          "right_check_0.png p95 px 2.285 > 2.0",
+          "right_check_2.png p95 px 4.653 > 2.0",
+          "right_check p95 px 4.100 > 2.0"
+        ],
+        "grid_p95_mm": 1.0764837123982884,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.460097434288415,
+            "deg": 0.24542436634379652
+          },
+          "left": {
+            "mm": 3.7676981846261217,
+            "deg": 0.4747187598308714
+          },
+          "right": {
+            "mm": 2.9338348588419043,
+            "deg": 0.399965563265102
+          }
+        },
+        "head_check_mm": 1.84110517983398,
+        "worst_wrist_hold_mm": 2.128733265887586
+      },
+      {
+        "seed": 102,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.795 > 2.0",
+          "left tilt p95 px 2.566 > 2.0",
+          "right worst tilt frame p95 px 3.666 > 2.0",
+          "right tilt p95 px 3.280 > 2.0",
+          "left_fit_1.png p95 px 2.673 > 2.0",
+          "left_fit_2.png p95 px 2.732 > 2.0",
+          "left_fit_3.png p95 px 3.100 > 2.0",
+          "left_fit_4.png p95 px 4.102 > 2.0",
+          "left_fit_6.png p95 px 3.312 > 2.0",
+          "left_fit_7.png p95 px 3.201 > 2.0",
+          "left_fit_8.png p95 px 2.487 > 2.0",
+          "left_fit_10.png p95 px 2.236 > 2.0",
+          "left_fit p95 px 3.043 > 2.0",
+          "left_hold_0.png p95 px 2.795 > 2.0",
+          "left_hold_1.png p95 px 2.338 > 2.0",
+          "left_hold p95 px 2.359 > 2.0",
+          "right_fit_0.png p95 px 2.880 > 2.0",
+          "right_fit_1.png p95 px 2.215 > 2.0",
+          "right_fit_3.png p95 px 2.321 > 2.0",
+          "right_fit_5.png p95 px 2.527 > 2.0",
+          "right_fit_7.png p95 px 2.363 > 2.0",
+          "right_fit_8.png p95 px 2.757 > 2.0",
+          "right_fit_9.png p95 px 2.026 > 2.0",
+          "right_fit p95 px 2.554 > 2.0",
+          "right_hold_0.png p95 px 2.953 > 2.0",
+          "right_hold_1.png p95 px 3.520 > 2.0",
+          "right_hold_2.png p95 px 2.327 > 2.0",
+          "right_hold_3.png p95 px 2.625 > 2.0",
+          "right_hold p95 px 3.200 > 2.0",
+          "left_check_1.png p95 px 2.458 > 2.0",
+          "left_check_2.png p95 px 3.534 > 2.0",
+          "left_check p95 px 3.322 > 2.0",
+          "right_check_0.png p95 px 2.036 > 2.0",
+          "right_check_1.png p95 px 2.246 > 2.0",
+          "right_check_3.png p95 px 2.478 > 2.0",
+          "right_check p95 px 2.285 > 2.0"
+        ],
+        "grid_p95_mm": 2.510113084187492,
+        "known_pose_error": {
+          "head": {
+            "mm": 9.085464632556764,
+            "deg": 0.6982124524947277
+          },
+          "left": {
+            "mm": 1.4763650714370464,
+            "deg": 0.22362097593770544
+          },
+          "right": {
+            "mm": 1.5446488571980905,
+            "deg": 0.2046918263752333
+          }
+        },
+        "head_check_mm": 1.1799934673022678,
+        "worst_wrist_hold_mm": 2.0485316018127504
+      },
+      {
+        "seed": 103,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.827 > 2.0",
+          "left tilt p95 px 2.261 > 2.0",
+          "right worst tilt frame p95 px 2.474 > 2.0",
+          "right tilt p95 px 2.279 > 2.0",
+          "left_fit_2.png p95 px 2.425 > 2.0",
+          "left_fit_3.png p95 px 2.284 > 2.0",
+          "left_fit_4.png p95 px 2.201 > 2.0",
+          "left_fit_5.png p95 px 2.472 > 2.0",
+          "left_fit_6.png p95 px 4.298 > 2.0",
+          "left_fit_10.png p95 px 2.083 > 2.0",
+          "left_fit p95 px 2.804 > 2.0",
+          "left_hold_0.png p95 px 2.556 > 2.0",
+          "left_hold_1.png p95 px 3.637 > 2.0",
+          "left_hold_3.png p95 px 3.391 > 2.0",
+          "left_hold p95 px 3.378 > 2.0",
+          "right_fit_0.png p95 px 3.077 > 2.0",
+          "right_fit_1.png p95 px 2.504 > 2.0",
+          "right_fit_2.png p95 px 2.345 > 2.0",
+          "right_fit_3.png p95 px 3.288 > 2.0",
+          "right_fit_4.png p95 px 2.877 > 2.0",
+          "right_fit_5.png p95 px 2.398 > 2.0",
+          "right_fit_7.png p95 px 2.299 > 2.0",
+          "right_fit_11.png p95 px 2.095 > 2.0",
+          "right_fit p95 px 2.602 > 2.0",
+          "right_hold_0.png p95 px 2.128 > 2.0",
+          "right_hold_1.png p95 px 3.757 > 2.0",
+          "right_hold_2.png p95 px 4.411 > 2.0",
+          "right_hold_3.png p95 px 2.906 > 2.0",
+          "right_hold p95 px 4.048 > 2.0",
+          "left_check_0.png p95 px 2.141 > 2.0",
+          "left_check_3.png p95 px 2.607 > 2.0",
+          "left_check p95 px 2.277 > 2.0",
+          "right_check_0.png p95 px 2.304 > 2.0",
+          "right_check_1.png p95 px 3.079 > 2.0",
+          "right_check_2.png p95 px 2.614 > 2.0",
+          "right_check_3.png p95 px 2.119 > 2.0",
+          "right_check p95 px 2.863 > 2.0"
+        ],
+        "grid_p95_mm": 4.36177488472871,
+        "known_pose_error": {
+          "head": {
+            "mm": 14.27958190701298,
+            "deg": 1.0906200270549928
+          },
+          "left": {
+            "mm": 1.5962374175952683,
+            "deg": 0.28510405540066847
+          },
+          "right": {
+            "mm": 1.2793079931799958,
+            "deg": 0.29218697819986456
+          }
+        },
+        "head_check_mm": 1.158387202252702,
+        "worst_wrist_hold_mm": 1.8450210177354986
+      },
+      {
+        "seed": 104,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.836 > 2.0",
+          "left tilt p95 px 2.342 > 2.0",
+          "right worst tilt frame p95 px 2.442 > 2.0",
+          "right tilt p95 px 2.191 > 2.0",
+          "left_fit_2.png p95 px 2.886 > 2.0",
+          "left_fit_6.png p95 px 2.866 > 2.0",
+          "left_fit_8.png p95 px 2.407 > 2.0",
+          "left_fit_10.png p95 px 3.267 > 2.0",
+          "left_fit p95 px 2.668 > 2.0",
+          "left_hold_0.png p95 px 3.344 > 2.0",
+          "left_hold_1.png p95 px 3.215 > 2.0",
+          "left_hold_2.png p95 px 3.604 > 2.0",
+          "left_hold p95 px 3.295 > 2.0",
+          "right_fit_0.png p95 px 2.970 > 2.0",
+          "right_fit_1.png p95 px 2.660 > 2.0",
+          "right_fit_2.png p95 px 2.307 > 2.0",
+          "right_fit_3.png p95 px 4.697 > 2.0",
+          "right_fit_5.png p95 px 2.035 > 2.0",
+          "right_fit_8.png p95 px 2.540 > 2.0",
+          "right_fit_9.png p95 px 2.388 > 2.0",
+          "right_fit_10.png p95 px 2.784 > 2.0",
+          "right_fit_11.png p95 px 2.079 > 2.0",
+          "right_fit p95 px 3.485 > 2.0",
+          "right_hold_3.png p95 px 2.343 > 2.0",
+          "left_check_1.png p95 px 2.175 > 2.0",
+          "left_check_2.png p95 px 2.018 > 2.0",
+          "right_check_2.png p95 px 2.379 > 2.0",
+          "right_check p95 px 2.016 > 2.0"
+        ],
+        "grid_p95_mm": 1.8921378162428253,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.894116957511469,
+            "deg": 0.29071758703471257
+          },
+          "left": {
+            "mm": 1.888389821674687,
+            "deg": 0.2096704415729099
+          },
+          "right": {
+            "mm": 0.9795785064497958,
+            "deg": 0.1338663466577488
+          }
+        },
+        "head_check_mm": 1.3535832456037111,
+        "worst_wrist_hold_mm": 1.6258315111023203
+      },
+      {
+        "seed": 105,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.291 > 2.0",
+          "left tilt p95 px 2.215 > 2.0",
+          "left_fit_0.png p95 px 3.067 > 2.0",
+          "left_fit_4.png p95 px 3.164 > 2.0",
+          "left_fit_5.png p95 px 2.874 > 2.0",
+          "left_fit_9.png p95 px 2.891 > 2.0",
+          "left_fit p95 px 2.712 > 2.0",
+          "left_hold_0.png p95 px 4.841 > 2.0",
+          "left_hold_1.png p95 px 4.090 > 2.0",
+          "left_hold_2.png p95 px 2.679 > 2.0",
+          "left_hold p95 px 4.460 > 2.0",
+          "right_fit_0.png p95 px 2.952 > 2.0",
+          "right_fit_3.png p95 px 2.184 > 2.0",
+          "right_fit_4.png p95 px 2.023 > 2.0",
+          "right_fit_8.png p95 px 3.078 > 2.0",
+          "right_fit_9.png p95 px 4.177 > 2.0",
+          "right_fit_10.png p95 px 3.198 > 2.0",
+          "right_fit p95 px 3.143 > 2.0",
+          "right_hold_0.png p95 px 3.124 > 2.0",
+          "right_hold_1.png p95 px 3.810 > 2.0",
+          "right_hold_2.png p95 px 2.414 > 2.0",
+          "right_hold_3.png p95 px 3.366 > 2.0",
+          "right_hold p95 px 3.574 > 2.0",
+          "left_check_0.png p95 px 2.950 > 2.0",
+          "left_check_2.png p95 px 2.141 > 2.0",
+          "left_check_3.png p95 px 2.821 > 2.0",
+          "left_check p95 px 2.786 > 2.0",
+          "right_check_0.png p95 px 2.551 > 2.0",
+          "right_check_1.png p95 px 2.511 > 2.0",
+          "right_check_3.png p95 px 3.773 > 2.0",
+          "right_check p95 px 3.297 > 2.0"
+        ],
+        "grid_p95_mm": 1.985211138007005,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.438941143978101,
+            "deg": 0.1499377309133654
+          },
+          "left": {
+            "mm": 2.459440492243407,
+            "deg": 0.15944725780947028
+          },
+          "right": {
+            "mm": 2.4266528698952365,
+            "deg": 0.12353229667446332
+          }
+        },
+        "head_check_mm": 1.5199524854590594,
+        "worst_wrist_hold_mm": 2.472514016283337
+      },
+      {
+        "seed": 106,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.448 > 2.0",
+          "left tilt p95 px 2.707 > 2.0",
+          "right worst tilt frame p95 px 3.615 > 2.0",
+          "right tilt p95 px 3.190 > 2.0",
+          "left_fit_0.png p95 px 2.207 > 2.0",
+          "left_fit_4.png p95 px 3.720 > 2.0",
+          "left_fit_5.png p95 px 2.736 > 2.0",
+          "left_fit_6.png p95 px 3.279 > 2.0",
+          "left_fit_7.png p95 px 2.610 > 2.0",
+          "left_fit_11.png p95 px 2.807 > 2.0",
+          "left_fit p95 px 2.834 > 2.0",
+          "left_hold_0.png p95 px 2.193 > 2.0",
+          "left_hold_1.png p95 px 2.015 > 2.0",
+          "left_hold_2.png p95 px 2.268 > 2.0",
+          "left_hold_3.png p95 px 4.340 > 2.0",
+          "left_hold p95 px 3.954 > 2.0",
+          "right_fit_0.png p95 px 2.759 > 2.0",
+          "right_fit_4.png p95 px 4.179 > 2.0",
+          "right_fit_5.png p95 px 4.289 > 2.0",
+          "right_fit_6.png p95 px 2.173 > 2.0",
+          "right_fit_8.png p95 px 2.511 > 2.0",
+          "right_fit_10.png p95 px 2.181 > 2.0",
+          "right_fit_11.png p95 px 3.004 > 2.0",
+          "right_fit p95 px 3.634 > 2.0",
+          "right_hold_0.png p95 px 3.038 > 2.0",
+          "right_hold_1.png p95 px 3.692 > 2.0",
+          "right_hold_2.png p95 px 2.241 > 2.0",
+          "right_hold_3.png p95 px 4.339 > 2.0",
+          "right_hold p95 px 3.788 > 2.0",
+          "left_check_1.png p95 px 3.455 > 2.0",
+          "left_check_2.png p95 px 2.072 > 2.0",
+          "left_check_3.png p95 px 3.320 > 2.0",
+          "left_check p95 px 3.243 > 2.0",
+          "right_check_0.png p95 px 2.940 > 2.0",
+          "right_check_1.png p95 px 2.278 > 2.0",
+          "right_check_2.png p95 px 2.715 > 2.0",
+          "right_check_3.png p95 px 3.063 > 2.0",
+          "right_check p95 px 2.867 > 2.0"
+        ],
+        "grid_p95_mm": 2.0234248450641106,
+        "known_pose_error": {
+          "head": {
+            "mm": 5.127602721629043,
+            "deg": 0.3522922259894878
+          },
+          "left": {
+            "mm": 0.8175204314590102,
+            "deg": 0.12557013644352172
+          },
+          "right": {
+            "mm": 1.5679451251979835,
+            "deg": 0.22554086460912842
+          }
+        },
+        "head_check_mm": 1.1054945296587781,
+        "worst_wrist_hold_mm": 1.871326187619736
+      },
+      {
+        "seed": 107,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.757 > 2.0",
+          "left tilt p95 px 2.492 > 2.0",
+          "right worst tilt frame p95 px 2.320 > 2.0",
+          "right tilt p95 px 2.162 > 2.0",
+          "left_fit_1.png p95 px 2.654 > 2.0",
+          "left_fit_2.png p95 px 2.271 > 2.0",
+          "left_fit_8.png p95 px 3.697 > 2.0",
+          "left_fit_9.png p95 px 2.012 > 2.0",
+          "left_fit p95 px 2.536 > 2.0",
+          "left_hold_0.png p95 px 2.018 > 2.0",
+          "left_hold_1.png p95 px 2.584 > 2.0",
+          "left_hold_2.png p95 px 2.200 > 2.0",
+          "left_hold p95 px 2.363 > 2.0",
+          "right_fit_1.png p95 px 2.663 > 2.0",
+          "right_fit_3.png p95 px 3.375 > 2.0",
+          "right_fit_5.png p95 px 2.347 > 2.0",
+          "right_fit_6.png p95 px 2.285 > 2.0",
+          "right_fit_7.png p95 px 2.139 > 2.0",
+          "right_fit_9.png p95 px 2.023 > 2.0",
+          "right_fit_10.png p95 px 2.637 > 2.0",
+          "right_fit p95 px 2.576 > 2.0",
+          "right_hold_2.png p95 px 2.148 > 2.0",
+          "right_hold_3.png p95 px 4.120 > 2.0",
+          "right_hold p95 px 3.726 > 2.0",
+          "head_check_0.png p95 px 2.960 > 2.0",
+          "head_check p95 px 2.960 > 2.0",
+          "left_check_0.png p95 px 3.962 > 2.0",
+          "left_check_1.png p95 px 2.734 > 2.0",
+          "left_check_2.png p95 px 2.296 > 2.0",
+          "left_check p95 px 3.559 > 2.0",
+          "right_check_0.png p95 px 3.444 > 2.0",
+          "right_check_1.png p95 px 2.875 > 2.0",
+          "right_check_2.png p95 px 2.558 > 2.0",
+          "right_check_3.png p95 px 3.402 > 2.0",
+          "right_check p95 px 3.339 > 2.0"
+        ],
+        "grid_p95_mm": 5.577555377569533,
+        "known_pose_error": {
+          "head": {
+            "mm": 14.97161214992467,
+            "deg": 1.1644710146880395
+          },
+          "left": {
+            "mm": 3.2891262623601056,
+            "deg": 0.5735502521090537
+          },
+          "right": {
+            "mm": 2.9969493392366555,
+            "deg": 0.5350040255256783
+          }
+        },
+        "head_check_mm": 2.4476541098805114,
+        "worst_wrist_hold_mm": 2.0080961152543204
+      },
+      {
+        "seed": 108,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.601 > 2.0",
+          "left tilt p95 px 2.955 > 2.0",
+          "right worst tilt frame p95 px 2.533 > 2.0",
+          "right tilt p95 px 2.307 > 2.0",
+          "left_fit_4.png p95 px 3.471 > 2.0",
+          "left_fit_5.png p95 px 2.632 > 2.0",
+          "left_fit_11.png p95 px 2.287 > 2.0",
+          "left_fit p95 px 2.497 > 2.0",
+          "left_hold_1.png p95 px 4.249 > 2.0",
+          "left_hold_2.png p95 px 2.589 > 2.0",
+          "left_hold p95 px 3.749 > 2.0",
+          "right_fit_1.png p95 px 3.418 > 2.0",
+          "right_fit_4.png p95 px 2.712 > 2.0",
+          "right_fit_5.png p95 px 3.113 > 2.0",
+          "right_fit_6.png p95 px 2.095 > 2.0",
+          "right_fit_7.png p95 px 2.615 > 2.0",
+          "right_fit_8.png p95 px 3.946 > 2.0",
+          "right_fit_9.png p95 px 2.394 > 2.0",
+          "right_fit_11.png p95 px 2.671 > 2.0",
+          "right_fit p95 px 3.176 > 2.0",
+          "right_hold_0.png p95 px 2.537 > 2.0",
+          "right_hold_1.png p95 px 2.124 > 2.0",
+          "right_hold_2.png p95 px 3.005 > 2.0",
+          "right_hold p95 px 2.635 > 2.0",
+          "left_check_1.png p95 px 2.059 > 2.0",
+          "left_check_2.png p95 px 2.834 > 2.0",
+          "left_check_3.png p95 px 3.599 > 2.0",
+          "left_check p95 px 3.105 > 2.0",
+          "right_check_2.png p95 px 2.969 > 2.0",
+          "right_check_3.png p95 px 2.207 > 2.0",
+          "right_check p95 px 2.707 > 2.0"
+        ],
+        "grid_p95_mm": 0.9513131323607174,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.6354754786156247,
+            "deg": 0.10965308742617923
+          },
+          "left": {
+            "mm": 1.169725512292965,
+            "deg": 0.17798598685643593
+          },
+          "right": {
+            "mm": 0.9763655522518443,
+            "deg": 0.2000419957924545
+          }
+        },
+        "head_check_mm": 1.089694112448794,
+        "worst_wrist_hold_mm": 1.7530129597747923
+      },
+      {
+        "seed": 109,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.011 > 2.0",
+          "left tilt p95 px 2.782 > 2.0",
+          "left_fit_0.png p95 px 3.196 > 2.0",
+          "left_fit_1.png p95 px 4.683 > 2.0",
+          "left_fit_3.png p95 px 2.061 > 2.0",
+          "left_fit_5.png p95 px 2.436 > 2.0",
+          "left_fit_8.png p95 px 2.487 > 2.0",
+          "left_fit_11.png p95 px 2.363 > 2.0",
+          "left_fit p95 px 3.780 > 2.0",
+          "left_hold_0.png p95 px 4.399 > 2.0",
+          "left_hold_2.png p95 px 2.251 > 2.0",
+          "left_hold_3.png p95 px 3.699 > 2.0",
+          "left_hold p95 px 4.057 > 2.0",
+          "right_fit_0.png p95 px 2.076 > 2.0",
+          "right_fit_1.png p95 px 3.326 > 2.0",
+          "right_fit_3.png p95 px 4.324 > 2.0",
+          "right_fit_5.png p95 px 4.720 > 2.0",
+          "right_fit_6.png p95 px 3.150 > 2.0",
+          "right_fit_7.png p95 px 2.725 > 2.0",
+          "right_fit_8.png p95 px 2.457 > 2.0",
+          "right_fit_9.png p95 px 2.419 > 2.0",
+          "right_fit p95 px 3.745 > 2.0",
+          "right_hold_0.png p95 px 2.934 > 2.0",
+          "right_hold_2.png p95 px 3.953 > 2.0",
+          "right_hold p95 px 3.557 > 2.0",
+          "left_check_2.png p95 px 2.341 > 2.0",
+          "left_check_3.png p95 px 2.143 > 2.0",
+          "left_check p95 px 2.129 > 2.0",
+          "right_check_1.png p95 px 2.686 > 2.0",
+          "right_check_2.png p95 px 2.825 > 2.0",
+          "right_check p95 px 2.559 > 2.0"
+        ],
+        "grid_p95_mm": 1.959242682174362,
+        "known_pose_error": {
+          "head": {
+            "mm": 7.65357245822196,
+            "deg": 0.6163630796823523
+          },
+          "left": {
+            "mm": 1.8090948594603704,
+            "deg": 0.3202499810622096
+          },
+          "right": {
+            "mm": 1.1003426480246532,
+            "deg": 0.24067607783132278
+          }
+        },
+        "head_check_mm": 1.204862051886602,
+        "worst_wrist_hold_mm": 1.9569188762345628
+      },
+      {
+        "seed": 110,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.472 > 2.0",
+          "left tilt p95 px 2.143 > 2.0",
+          "right worst tilt frame p95 px 5.503 > 2.0",
+          "right tilt p95 px 5.109 > 2.0",
+          "left_fit_0.png p95 px 2.817 > 2.0",
+          "left_fit_1.png p95 px 2.073 > 2.0",
+          "left_fit_2.png p95 px 2.854 > 2.0",
+          "left_fit_3.png p95 px 2.749 > 2.0",
+          "left_fit_8.png p95 px 2.867 > 2.0",
+          "left_fit_11.png p95 px 2.801 > 2.0",
+          "left_fit p95 px 2.536 > 2.0",
+          "left_hold_0.png p95 px 2.863 > 2.0",
+          "left_hold_2.png p95 px 4.125 > 2.0",
+          "left_hold_3.png p95 px 2.070 > 2.0",
+          "left_hold p95 px 3.324 > 2.0",
+          "right_fit_0.png p95 px 2.003 > 2.0",
+          "right_fit_1.png p95 px 2.789 > 2.0",
+          "right_fit_2.png p95 px 3.192 > 2.0",
+          "right_fit_3.png p95 px 2.734 > 2.0",
+          "right_fit_4.png p95 px 2.013 > 2.0",
+          "right_fit_5.png p95 px 2.439 > 2.0",
+          "right_fit_6.png p95 px 2.542 > 2.0",
+          "right_fit_7.png p95 px 2.093 > 2.0",
+          "right_fit_9.png p95 px 2.555 > 2.0",
+          "right_fit_10.png p95 px 4.199 > 2.0",
+          "right_fit_11.png p95 px 2.237 > 2.0",
+          "right_fit p95 px 3.314 > 2.0",
+          "right_hold_1.png p95 px 2.197 > 2.0",
+          "right_hold_2.png p95 px 3.006 > 2.0",
+          "right_hold_3.png p95 px 4.488 > 2.0",
+          "right_hold p95 px 4.059 > 2.0",
+          "head_check_0.png p95 px 2.027 > 2.0",
+          "head_check p95 px 2.027 > 2.0",
+          "left_check_2.png p95 px 3.256 > 2.0",
+          "left_check_3.png p95 px 2.852 > 2.0",
+          "left_check p95 px 2.934 > 2.0",
+          "right_check_0.png p95 px 2.484 > 2.0",
+          "right_check_3.png p95 px 4.252 > 2.0",
+          "right_check p95 px 3.816 > 2.0"
+        ],
+        "grid_p95_mm": 2.957454192230019,
+        "known_pose_error": {
+          "head": {
+            "mm": 5.4283585442485185,
+            "deg": 0.6044452432161229
+          },
+          "left": {
+            "mm": 2.5788389501339144,
+            "deg": 0.6015600578269371
+          },
+          "right": {
+            "mm": 2.2940438488631476,
+            "deg": 0.5743392646520199
+          }
+        },
+        "head_check_mm": 1.744485884481235,
+        "worst_wrist_hold_mm": 1.7381091113124498
+      },
+      {
+        "seed": 111,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 5.669 > 2.0",
+          "left tilt p95 px 5.503 > 2.0",
+          "right worst tilt frame p95 px 2.748 > 2.0",
+          "right tilt p95 px 2.515 > 2.0",
+          "left_fit_0.png p95 px 2.554 > 2.0",
+          "left_fit_1.png p95 px 3.354 > 2.0",
+          "left_fit_3.png p95 px 2.691 > 2.0",
+          "left_fit_4.png p95 px 2.309 > 2.0",
+          "left_fit_5.png p95 px 2.395 > 2.0",
+          "left_fit_8.png p95 px 2.098 > 2.0",
+          "left_fit_9.png p95 px 2.390 > 2.0",
+          "left_fit_10.png p95 px 2.578 > 2.0",
+          "left_fit p95 px 2.625 > 2.0",
+          "left_hold_0.png p95 px 3.092 > 2.0",
+          "left_hold_1.png p95 px 2.653 > 2.0",
+          "left_hold_2.png p95 px 2.177 > 2.0",
+          "left_hold_3.png p95 px 2.501 > 2.0",
+          "left_hold p95 px 2.849 > 2.0",
+          "right_fit_0.png p95 px 3.874 > 2.0",
+          "right_fit_7.png p95 px 2.368 > 2.0",
+          "right_fit_8.png p95 px 2.949 > 2.0",
+          "right_fit p95 px 2.873 > 2.0",
+          "right_hold_2.png p95 px 3.338 > 2.0",
+          "right_hold p95 px 2.663 > 2.0",
+          "left_check_0.png p95 px 2.239 > 2.0",
+          "left_check_1.png p95 px 3.125 > 2.0",
+          "left_check_2.png p95 px 2.338 > 2.0",
+          "left_check p95 px 2.698 > 2.0",
+          "right_check_0.png p95 px 3.286 > 2.0",
+          "right_check_1.png p95 px 2.229 > 2.0",
+          "right_check_2.png p95 px 3.207 > 2.0",
+          "right_check p95 px 3.032 > 2.0"
+        ],
+        "grid_p95_mm": 1.1404015685979692,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.5817986198989415,
+            "deg": 0.1861007300632065
+          },
+          "left": {
+            "mm": 2.0963122694823375,
+            "deg": 0.2319271128560033
+          },
+          "right": {
+            "mm": 0.8116919448103649,
+            "deg": 0.13993680850049942
+          }
+        },
+        "head_check_mm": 1.3839516096198659,
+        "worst_wrist_hold_mm": 1.497447615511063
+      },
+      {
+        "seed": 112,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.025 > 2.0",
+          "left tilt p95 px 2.504 > 2.0",
+          "right worst tilt frame p95 px 2.032 > 2.0",
+          "left_fit_0.png p95 px 2.371 > 2.0",
+          "left_fit_1.png p95 px 2.361 > 2.0",
+          "left_fit_2.png p95 px 2.710 > 2.0",
+          "left_fit_3.png p95 px 2.725 > 2.0",
+          "left_fit_4.png p95 px 2.430 > 2.0",
+          "left_fit_5.png p95 px 2.324 > 2.0",
+          "left_fit_7.png p95 px 2.677 > 2.0",
+          "left_fit p95 px 2.437 > 2.0",
+          "left_hold_0.png p95 px 2.933 > 2.0",
+          "left_hold_2.png p95 px 2.470 > 2.0",
+          "left_hold_3.png p95 px 2.481 > 2.0",
+          "left_hold p95 px 2.736 > 2.0",
+          "right_fit_0.png p95 px 3.673 > 2.0",
+          "right_fit_2.png p95 px 2.532 > 2.0",
+          "right_fit_3.png p95 px 2.019 > 2.0",
+          "right_fit_4.png p95 px 2.255 > 2.0",
+          "right_fit_5.png p95 px 2.263 > 2.0",
+          "right_fit_6.png p95 px 3.293 > 2.0",
+          "right_fit_9.png p95 px 2.394 > 2.0",
+          "right_fit_11.png p95 px 2.487 > 2.0",
+          "right_fit p95 px 2.610 > 2.0",
+          "right_hold_0.png p95 px 2.135 > 2.0",
+          "right_hold_2.png p95 px 2.343 > 2.0",
+          "right_hold_3.png p95 px 2.837 > 2.0",
+          "right_hold p95 px 2.524 > 2.0",
+          "left_check_0.png p95 px 2.530 > 2.0",
+          "left_check_2.png p95 px 2.133 > 2.0",
+          "left_check p95 px 2.299 > 2.0",
+          "right_check_0.png p95 px 2.397 > 2.0",
+          "right_check_1.png p95 px 2.633 > 2.0",
+          "right_check p95 px 2.388 > 2.0"
+        ],
+        "grid_p95_mm": 1.039523935308592,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.425080365798688,
+            "deg": 0.18064541164776826
+          },
+          "left": {
+            "mm": 1.4785527630861377,
+            "deg": 0.3422888565881978
+          },
+          "right": {
+            "mm": 1.7143165958761268,
+            "deg": 0.23155402926007176
+          }
+        },
+        "head_check_mm": 1.3218943421863782,
+        "worst_wrist_hold_mm": 1.602309470046541
+      },
+      {
+        "seed": 113,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.425 > 2.0",
+          "left tilt p95 px 2.240 > 2.0",
+          "right worst tilt frame p95 px 2.866 > 2.0",
+          "right tilt p95 px 2.688 > 2.0",
+          "left_fit_0.png p95 px 2.732 > 2.0",
+          "left_fit_6.png p95 px 2.130 > 2.0",
+          "left_fit_10.png p95 px 2.357 > 2.0",
+          "left_fit_11.png p95 px 2.324 > 2.0",
+          "left_fit p95 px 2.140 > 2.0",
+          "left_hold_1.png p95 px 2.729 > 2.0",
+          "left_hold_2.png p95 px 3.825 > 2.0",
+          "left_hold_3.png p95 px 3.238 > 2.0",
+          "left_hold p95 px 3.328 > 2.0",
+          "right_fit_0.png p95 px 2.824 > 2.0",
+          "right_fit_1.png p95 px 2.263 > 2.0",
+          "right_fit_2.png p95 px 2.473 > 2.0",
+          "right_fit_4.png p95 px 4.419 > 2.0",
+          "right_fit_5.png p95 px 2.769 > 2.0",
+          "right_fit_8.png p95 px 2.362 > 2.0",
+          "right_fit_11.png p95 px 2.609 > 2.0",
+          "right_fit p95 px 2.851 > 2.0",
+          "right_hold_3.png p95 px 3.231 > 2.0",
+          "right_hold p95 px 2.810 > 2.0",
+          "left_check_1.png p95 px 2.002 > 2.0",
+          "left_check_2.png p95 px 2.514 > 2.0",
+          "left_check_3.png p95 px 2.382 > 2.0",
+          "left_check p95 px 2.319 > 2.0",
+          "right_check_0.png p95 px 2.146 > 2.0"
+        ],
+        "grid_p95_mm": 1.8057928033548276,
+        "known_pose_error": {
+          "head": {
+            "mm": 4.501398124338939,
+            "deg": 0.34372649050650605
+          },
+          "left": {
+            "mm": 2.5690404325057257,
+            "deg": 0.338003523524788
+          },
+          "right": {
+            "mm": 1.5205940232089319,
+            "deg": 0.2763809882912835
+          }
+        },
+        "head_check_mm": 1.1279023582024605,
+        "worst_wrist_hold_mm": 1.5273688559631393
+      },
+      {
+        "seed": 114,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.727 > 2.0",
+          "left tilt p95 px 2.412 > 2.0",
+          "right worst tilt frame p95 px 3.264 > 2.0",
+          "right tilt p95 px 2.856 > 2.0",
+          "left_fit_0.png p95 px 2.361 > 2.0",
+          "left_fit_2.png p95 px 2.425 > 2.0",
+          "left_fit_3.png p95 px 2.043 > 2.0",
+          "left_fit_4.png p95 px 2.008 > 2.0",
+          "left_fit_5.png p95 px 2.670 > 2.0",
+          "left_fit_7.png p95 px 3.199 > 2.0",
+          "left_fit_8.png p95 px 3.194 > 2.0",
+          "left_fit_10.png p95 px 2.391 > 2.0",
+          "left_fit_11.png p95 px 2.583 > 2.0",
+          "left_fit p95 px 2.663 > 2.0",
+          "right_fit_1.png p95 px 2.919 > 2.0",
+          "right_fit_2.png p95 px 2.835 > 2.0",
+          "right_fit_4.png p95 px 2.431 > 2.0",
+          "right_fit_5.png p95 px 2.990 > 2.0",
+          "right_fit_6.png p95 px 2.574 > 2.0",
+          "right_fit_9.png p95 px 4.440 > 2.0",
+          "right_fit_11.png p95 px 2.672 > 2.0",
+          "right_fit p95 px 3.503 > 2.0",
+          "right_hold_0.png p95 px 5.136 > 2.0",
+          "right_hold_2.png p95 px 3.682 > 2.0",
+          "right_hold p95 px 4.433 > 2.0",
+          "left_check_0.png p95 px 2.859 > 2.0",
+          "left_check_1.png p95 px 3.153 > 2.0",
+          "left_check_2.png p95 px 2.209 > 2.0",
+          "left_check_3.png p95 px 2.857 > 2.0",
+          "left_check p95 px 3.005 > 2.0",
+          "right_check_0.png p95 px 2.878 > 2.0",
+          "right_check_2.png p95 px 2.443 > 2.0",
+          "right_check p95 px 2.472 > 2.0"
+        ],
+        "grid_p95_mm": 1.6997474547777065,
+        "known_pose_error": {
+          "head": {
+            "mm": 3.783350618980837,
+            "deg": 0.22969107646542028
+          },
+          "left": {
+            "mm": 2.543177210472198,
+            "deg": 0.37880933197563454
+          },
+          "right": {
+            "mm": 1.833912259639412,
+            "deg": 0.22797033796512592
+          }
+        },
+        "head_check_mm": 1.16691389786331,
+        "worst_wrist_hold_mm": 2.0697689700235804
+      },
+      {
+        "seed": 115,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.848 > 2.0",
+          "left tilt p95 px 2.742 > 2.0",
+          "right worst tilt frame p95 px 2.150 > 2.0",
+          "right tilt p95 px 2.012 > 2.0",
+          "left_fit_0.png p95 px 2.827 > 2.0",
+          "left_fit_1.png p95 px 2.550 > 2.0",
+          "left_fit_4.png p95 px 2.906 > 2.0",
+          "left_fit_8.png p95 px 2.550 > 2.0",
+          "left_fit_9.png p95 px 2.489 > 2.0",
+          "left_fit_10.png p95 px 2.123 > 2.0",
+          "left_fit_11.png p95 px 2.170 > 2.0",
+          "left_fit p95 px 2.645 > 2.0",
+          "left_hold_0.png p95 px 4.430 > 2.0",
+          "left_hold_1.png p95 px 3.179 > 2.0",
+          "left_hold_2.png p95 px 2.584 > 2.0",
+          "left_hold p95 px 3.480 > 2.0",
+          "right_fit_2.png p95 px 2.206 > 2.0",
+          "right_fit_4.png p95 px 2.673 > 2.0",
+          "right_fit_5.png p95 px 3.024 > 2.0",
+          "right_fit_6.png p95 px 2.425 > 2.0",
+          "right_fit_7.png p95 px 2.774 > 2.0",
+          "right_fit_8.png p95 px 2.077 > 2.0",
+          "right_fit_10.png p95 px 2.378 > 2.0",
+          "right_fit_11.png p95 px 3.645 > 2.0",
+          "right_fit p95 px 2.816 > 2.0",
+          "right_hold_1.png p95 px 3.167 > 2.0",
+          "right_hold_2.png p95 px 3.436 > 2.0",
+          "right_hold_3.png p95 px 2.962 > 2.0",
+          "right_hold p95 px 3.162 > 2.0",
+          "left_check_2.png p95 px 2.635 > 2.0",
+          "left_check_3.png p95 px 3.032 > 2.0",
+          "left_check p95 px 2.658 > 2.0",
+          "right_check_0.png p95 px 2.866 > 2.0",
+          "right_check_1.png p95 px 2.344 > 2.0",
+          "right_check_2.png p95 px 2.774 > 2.0",
+          "right_check_3.png p95 px 2.866 > 2.0",
+          "right_check p95 px 2.769 > 2.0"
+        ],
+        "grid_p95_mm": 1.4198066146824657,
+        "known_pose_error": {
+          "head": {
+            "mm": 5.38280220371212,
+            "deg": 0.3955580078599886
+          },
+          "left": {
+            "mm": 1.0580963858752004,
+            "deg": 0.12112843718899075
+          },
+          "right": {
+            "mm": 2.18655604908969,
+            "deg": 0.2534237142204605
+          }
+        },
+        "head_check_mm": 1.4038284287062521,
+        "worst_wrist_hold_mm": 1.633557139782703
+      },
+      {
+        "seed": 116,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.214 > 2.0",
+          "left tilt p95 px 2.098 > 2.0",
+          "right worst tilt frame p95 px 3.152 > 2.0",
+          "right tilt p95 px 2.834 > 2.0",
+          "left_fit_0.png p95 px 2.162 > 2.0",
+          "left_fit_1.png p95 px 2.817 > 2.0",
+          "left_fit_4.png p95 px 3.149 > 2.0",
+          "left_fit_6.png p95 px 2.355 > 2.0",
+          "left_fit_8.png p95 px 2.161 > 2.0",
+          "left_fit_9.png p95 px 2.276 > 2.0",
+          "left_fit_11.png p95 px 2.133 > 2.0",
+          "left_fit p95 px 2.558 > 2.0",
+          "right_fit_2.png p95 px 2.230 > 2.0",
+          "right_fit_3.png p95 px 2.223 > 2.0",
+          "right_fit_9.png p95 px 2.194 > 2.0",
+          "right_fit_11.png p95 px 2.445 > 2.0",
+          "right_hold_1.png p95 px 2.525 > 2.0",
+          "right_hold_3.png p95 px 2.040 > 2.0",
+          "right_hold p95 px 2.170 > 2.0",
+          "left_check_1.png p95 px 3.248 > 2.0",
+          "left_check_2.png p95 px 3.595 > 2.0",
+          "left_check p95 px 3.120 > 2.0",
+          "right_check_1.png p95 px 2.669 > 2.0",
+          "right_check_2.png p95 px 2.963 > 2.0",
+          "right_check_3.png p95 px 3.054 > 2.0",
+          "right_check p95 px 2.901 > 2.0"
+        ],
+        "grid_p95_mm": 1.537726135397191,
+        "known_pose_error": {
+          "head": {
+            "mm": 4.660372011488434,
+            "deg": 0.33761793071429597
+          },
+          "left": {
+            "mm": 1.444597313867286,
+            "deg": 0.16090207988828245
+          },
+          "right": {
+            "mm": 0.6562394686340832,
+            "deg": 0.10236098974183319
+          }
+        },
+        "head_check_mm": 1.157318898013767,
+        "worst_wrist_hold_mm": 1.0839849687247
+      },
+      {
+        "seed": 117,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.727 > 2.0",
+          "left tilt p95 px 2.416 > 2.0",
+          "right worst tilt frame p95 px 2.083 > 2.0",
+          "left_fit_1.png p95 px 2.095 > 2.0",
+          "left_fit_5.png p95 px 3.068 > 2.0",
+          "left_fit_6.png p95 px 2.073 > 2.0",
+          "left_fit_7.png p95 px 2.596 > 2.0",
+          "left_fit_8.png p95 px 2.047 > 2.0",
+          "left_fit_11.png p95 px 3.117 > 2.0",
+          "left_fit p95 px 2.482 > 2.0",
+          "left_hold_3.png p95 px 2.516 > 2.0",
+          "left_hold p95 px 2.112 > 2.0",
+          "right_fit_1.png p95 px 2.340 > 2.0",
+          "right_fit_2.png p95 px 2.365 > 2.0",
+          "right_fit_3.png p95 px 2.795 > 2.0",
+          "right_fit_11.png p95 px 2.588 > 2.0",
+          "right_fit p95 px 2.310 > 2.0",
+          "right_hold_0.png p95 px 3.041 > 2.0",
+          "right_hold_3.png p95 px 2.256 > 2.0",
+          "right_hold p95 px 2.582 > 2.0",
+          "left_check_0.png p95 px 2.646 > 2.0",
+          "left_check_1.png p95 px 2.728 > 2.0",
+          "left_check_2.png p95 px 2.377 > 2.0",
+          "left_check p95 px 2.557 > 2.0",
+          "right_check_1.png p95 px 2.546 > 2.0",
+          "right_check p95 px 2.296 > 2.0"
+        ],
+        "grid_p95_mm": 2.7100629037377124,
+        "known_pose_error": {
+          "head": {
+            "mm": 9.049231218268622,
+            "deg": 0.6867782644681525
+          },
+          "left": {
+            "mm": 1.4968130764306715,
+            "deg": 0.19591796097546724
+          },
+          "right": {
+            "mm": 0.874329531028087,
+            "deg": 0.15600972169793867
+          }
+        },
+        "head_check_mm": 1.1701745831730497,
+        "worst_wrist_hold_mm": 1.5249587763697536
+      },
+      {
+        "seed": 118,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 2.335 > 2.0",
+          "left tilt p95 px 2.195 > 2.0",
+          "right worst tilt frame p95 px 5.696 > 2.0",
+          "right tilt p95 px 4.904 > 2.0",
+          "left_fit_2.png p95 px 2.327 > 2.0",
+          "left_fit_3.png p95 px 2.249 > 2.0",
+          "left_fit_4.png p95 px 2.468 > 2.0",
+          "left_fit_6.png p95 px 2.295 > 2.0",
+          "left_fit_7.png p95 px 2.040 > 2.0",
+          "left_fit_8.png p95 px 2.402 > 2.0",
+          "left_fit_10.png p95 px 2.485 > 2.0",
+          "left_fit_11.png p95 px 2.283 > 2.0",
+          "left_fit p95 px 2.291 > 2.0",
+          "left_hold_0.png p95 px 3.440 > 2.0",
+          "left_hold_1.png p95 px 2.240 > 2.0",
+          "left_hold_3.png p95 px 2.239 > 2.0",
+          "left_hold p95 px 3.075 > 2.0",
+          "right_fit_0.png p95 px 2.533 > 2.0",
+          "right_fit_2.png p95 px 3.859 > 2.0",
+          "right_fit_3.png p95 px 2.650 > 2.0",
+          "right_fit_4.png p95 px 3.402 > 2.0",
+          "right_fit_6.png p95 px 2.586 > 2.0",
+          "right_fit_8.png p95 px 2.194 > 2.0",
+          "right_fit_9.png p95 px 3.367 > 2.0",
+          "right_fit_10.png p95 px 2.939 > 2.0",
+          "right_fit_11.png p95 px 3.800 > 2.0",
+          "right_fit p95 px 3.269 > 2.0",
+          "right_hold_0.png p95 px 3.990 > 2.0",
+          "right_hold_1.png p95 px 3.228 > 2.0",
+          "right_hold_2.png p95 px 3.729 > 2.0",
+          "right_hold p95 px 3.687 > 2.0",
+          "left_check_0.png p95 px 2.573 > 2.0",
+          "left_check_2.png p95 px 2.136 > 2.0",
+          "left_check_3.png p95 px 2.406 > 2.0",
+          "left_check p95 px 2.434 > 2.0",
+          "right_check_0.png p95 px 3.160 > 2.0",
+          "right_check_2.png p95 px 4.146 > 2.0",
+          "right_check_3.png p95 px 3.545 > 2.0",
+          "right_check p95 px 3.922 > 2.0"
+        ],
+        "grid_p95_mm": 3.0678094201137247,
+        "known_pose_error": {
+          "head": {
+            "mm": 6.937779644007381,
+            "deg": 0.4980012070519812
+          },
+          "left": {
+            "mm": 0.5581403898107249,
+            "deg": 0.19373652732134677
+          },
+          "right": {
+            "mm": 3.0611701370130264,
+            "deg": 0.292736837703829
+          }
+        },
+        "head_check_mm": 1.4162757043750294,
+        "worst_wrist_hold_mm": 1.8313400669299387
+      },
+      {
+        "seed": 119,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.136 > 2.0",
+          "left tilt p95 px 2.755 > 2.0",
+          "right worst tilt frame p95 px 2.021 > 2.0",
+          "left_fit_0.png p95 px 2.333 > 2.0",
+          "left_fit_3.png p95 px 2.514 > 2.0",
+          "left_fit_4.png p95 px 3.720 > 2.0",
+          "left_fit_5.png p95 px 4.026 > 2.0",
+          "left_fit_7.png p95 px 3.560 > 2.0",
+          "left_fit_8.png p95 px 2.530 > 2.0",
+          "left_fit_9.png p95 px 2.816 > 2.0",
+          "left_fit_10.png p95 px 2.035 > 2.0",
+          "left_fit p95 px 3.317 > 2.0",
+          "left_hold_1.png p95 px 2.295 > 2.0",
+          "left_hold_2.png p95 px 2.506 > 2.0",
+          "left_hold_3.png p95 px 2.270 > 2.0",
+          "left_hold p95 px 2.274 > 2.0",
+          "right_fit_1.png p95 px 3.028 > 2.0",
+          "right_fit_4.png p95 px 2.405 > 2.0",
+          "right_fit_5.png p95 px 2.282 > 2.0",
+          "right_fit_6.png p95 px 3.224 > 2.0",
+          "right_fit_7.png p95 px 3.134 > 2.0",
+          "right_fit_8.png p95 px 2.016 > 2.0",
+          "right_fit_9.png p95 px 3.518 > 2.0",
+          "right_fit_10.png p95 px 3.415 > 2.0",
+          "right_fit p95 px 2.993 > 2.0",
+          "right_hold_0.png p95 px 2.782 > 2.0",
+          "right_hold_1.png p95 px 4.223 > 2.0",
+          "right_hold_3.png p95 px 2.502 > 2.0",
+          "right_hold p95 px 3.897 > 2.0",
+          "left_check_0.png p95 px 2.086 > 2.0",
+          "left_check_1.png p95 px 3.342 > 2.0",
+          "left_check_2.png p95 px 2.687 > 2.0",
+          "left_check p95 px 2.885 > 2.0",
+          "right_check_0.png p95 px 4.486 > 2.0",
+          "right_check_1.png p95 px 3.879 > 2.0",
+          "right_check_2.png p95 px 3.200 > 2.0",
+          "right_check p95 px 3.945 > 2.0"
+        ],
+        "grid_p95_mm": 1.3825782266475448,
+        "known_pose_error": {
+          "head": {
+            "mm": 5.139169018157862,
+            "deg": 0.42455441241858566
+          },
+          "left": {
+            "mm": 1.8705534389699112,
+            "deg": 0.3154239643093933
+          },
+          "right": {
+            "mm": 1.2655747975107439,
+            "deg": 0.1186951912136895
+          }
+        },
+        "head_check_mm": 1.0533355630792878,
+        "worst_wrist_hold_mm": 1.6477119924022943
+      },
+      {
+        "seed": 120,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.025 > 2.0",
+          "left tilt p95 px 2.933 > 2.0",
+          "right worst tilt frame p95 px 3.206 > 2.0",
+          "right tilt p95 px 2.753 > 2.0",
+          "left_fit_2.png p95 px 2.943 > 2.0",
+          "left_fit_6.png p95 px 4.572 > 2.0",
+          "left_fit_8.png p95 px 2.920 > 2.0",
+          "left_fit_11.png p95 px 2.914 > 2.0",
+          "left_fit p95 px 3.019 > 2.0",
+          "left_hold_0.png p95 px 2.279 > 2.0",
+          "left_hold_1.png p95 px 2.617 > 2.0",
+          "left_hold_2.png p95 px 2.077 > 2.0",
+          "left_hold_3.png p95 px 2.009 > 2.0",
+          "left_hold p95 px 2.377 > 2.0",
+          "right_fit_0.png p95 px 3.173 > 2.0",
+          "right_fit_2.png p95 px 3.416 > 2.0",
+          "right_fit_3.png p95 px 2.358 > 2.0",
+          "right_fit_4.png p95 px 2.915 > 2.0",
+          "right_fit_6.png p95 px 2.457 > 2.0",
+          "right_fit_10.png p95 px 2.144 > 2.0",
+          "right_fit_11.png p95 px 2.214 > 2.0",
+          "right_fit p95 px 2.739 > 2.0",
+          "left_check_1.png p95 px 2.434 > 2.0",
+          "left_check_3.png p95 px 2.636 > 2.0",
+          "left_check p95 px 2.408 > 2.0",
+          "right_check_1.png p95 px 4.692 > 2.0",
+          "right_check_2.png p95 px 2.068 > 2.0",
+          "right_check_3.png p95 px 3.228 > 2.0",
+          "right_check p95 px 3.618 > 2.0"
+        ],
+        "grid_p95_mm": 1.638297073064681,
+        "known_pose_error": {
+          "head": {
+            "mm": 4.902311641442548,
+            "deg": 0.38377159964945445
+          },
+          "left": {
+            "mm": 2.218712441648633,
+            "deg": 0.3132118748908759
+          },
+          "right": {
+            "mm": 0.8243572296831471,
+            "deg": 0.16322861445781095
+          }
+        },
+        "head_check_mm": 1.2372438030065203,
+        "worst_wrist_hold_mm": 1.3375055831874016
+      },
+      {
+        "seed": 121,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.213 > 2.0",
+          "left tilt p95 px 2.793 > 2.0",
+          "right worst tilt frame p95 px 2.233 > 2.0",
+          "right tilt p95 px 2.013 > 2.0",
+          "left_fit_1.png p95 px 4.556 > 2.0",
+          "left_fit_2.png p95 px 3.360 > 2.0",
+          "left_fit_3.png p95 px 3.591 > 2.0",
+          "left_fit_6.png p95 px 2.490 > 2.0",
+          "left_fit_9.png p95 px 2.023 > 2.0",
+          "left_fit_10.png p95 px 2.521 > 2.0",
+          "left_fit_11.png p95 px 2.211 > 2.0",
+          "left_fit p95 px 3.577 > 2.0",
+          "left_hold_1.png p95 px 2.197 > 2.0",
+          "left_hold_3.png p95 px 2.971 > 2.0",
+          "left_hold p95 px 2.441 > 2.0",
+          "right_fit_1.png p95 px 3.855 > 2.0",
+          "right_fit_3.png p95 px 2.404 > 2.0",
+          "right_fit_6.png p95 px 3.315 > 2.0",
+          "right_fit_7.png p95 px 2.630 > 2.0",
+          "right_fit_8.png p95 px 2.626 > 2.0",
+          "right_fit p95 px 2.950 > 2.0",
+          "right_hold_0.png p95 px 3.344 > 2.0",
+          "right_hold_1.png p95 px 2.165 > 2.0",
+          "right_hold_3.png p95 px 4.264 > 2.0",
+          "right_hold p95 px 3.936 > 2.0",
+          "left_check_0.png p95 px 2.419 > 2.0",
+          "left_check_1.png p95 px 2.218 > 2.0",
+          "left_check_2.png p95 px 2.836 > 2.0",
+          "left_check_3.png p95 px 3.009 > 2.0",
+          "left_check p95 px 2.795 > 2.0",
+          "right_check_1.png p95 px 2.391 > 2.0",
+          "right_check_3.png p95 px 3.360 > 2.0",
+          "right_check p95 px 2.831 > 2.0"
+        ],
+        "grid_p95_mm": 0.8632210799818082,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.05683364041836,
+            "deg": 0.12161667807074372
+          },
+          "left": {
+            "mm": 3.5631170880807552,
+            "deg": 0.4511985102914985
+          },
+          "right": {
+            "mm": 3.074106078436989,
+            "deg": 0.3508959898566197
+          }
+        },
+        "head_check_mm": 1.334915837847287,
+        "worst_wrist_hold_mm": 1.715455000795435
+      },
+      {
+        "seed": 122,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 3.149 > 2.0",
+          "left tilt p95 px 3.005 > 2.0",
+          "right worst tilt frame p95 px 2.089 > 2.0",
+          "left_fit_3.png p95 px 2.423 > 2.0",
+          "left_fit_4.png p95 px 2.006 > 2.0",
+          "left_fit_5.png p95 px 2.282 > 2.0",
+          "left_fit_6.png p95 px 2.854 > 2.0",
+          "left_fit_9.png p95 px 2.575 > 2.0",
+          "left_fit_10.png p95 px 2.629 > 2.0",
+          "left_fit p95 px 2.453 > 2.0",
+          "left_hold_2.png p95 px 3.066 > 2.0",
+          "left_hold p95 px 2.704 > 2.0",
+          "right_fit_0.png p95 px 2.615 > 2.0",
+          "right_fit_1.png p95 px 2.609 > 2.0",
+          "right_fit_2.png p95 px 4.424 > 2.0",
+          "right_fit_3.png p95 px 2.041 > 2.0",
+          "right_fit_4.png p95 px 3.009 > 2.0",
+          "right_fit_6.png p95 px 2.210 > 2.0",
+          "right_fit_7.png p95 px 2.079 > 2.0",
+          "right_fit_8.png p95 px 5.393 > 2.0",
+          "right_fit_11.png p95 px 2.307 > 2.0",
+          "right_fit p95 px 4.188 > 2.0",
+          "right_hold_1.png p95 px 2.227 > 2.0",
+          "right_hold_2.png p95 px 3.483 > 2.0",
+          "right_hold_3.png p95 px 2.704 > 2.0",
+          "right_hold p95 px 3.075 > 2.0",
+          "left_check_3.png p95 px 2.016 > 2.0",
+          "right_check_2.png p95 px 3.082 > 2.0",
+          "right_check p95 px 2.566 > 2.0"
+        ],
+        "grid_p95_mm": 1.4244576356187502,
+        "known_pose_error": {
+          "head": {
+            "mm": 1.4218905147358,
+            "deg": 0.26214664936891574
+          },
+          "left": {
+            "mm": 2.0377143641387323,
+            "deg": 0.29540912940341263
+          },
+          "right": {
+            "mm": 2.250780732575043,
+            "deg": 0.30343373812973495
+          }
+        },
+        "head_check_mm": 1.0895157101212978,
+        "worst_wrist_hold_mm": 1.5602700366017621
+      },
+      {
+        "seed": 123,
+        "passed": false,
+        "reasons": [
+          "right worst tilt frame p95 px 2.559 > 2.0",
+          "right tilt p95 px 2.213 > 2.0",
+          "left_fit_0.png p95 px 2.663 > 2.0",
+          "left_fit_1.png p95 px 2.263 > 2.0",
+          "left_fit_2.png p95 px 2.941 > 2.0",
+          "left_fit_3.png p95 px 2.169 > 2.0",
+          "left_fit_5.png p95 px 2.338 > 2.0",
+          "left_fit_6.png p95 px 2.118 > 2.0",
+          "left_fit_7.png p95 px 3.688 > 2.0",
+          "left_fit_8.png p95 px 2.732 > 2.0",
+          "left_fit_11.png p95 px 2.509 > 2.0",
+          "left_fit p95 px 2.745 > 2.0",
+          "left_hold_0.png p95 px 2.136 > 2.0",
+          "left_hold_1.png p95 px 4.973 > 2.0",
+          "left_hold_3.png p95 px 2.087 > 2.0",
+          "left_hold p95 px 4.600 > 2.0",
+          "right_fit_1.png p95 px 2.107 > 2.0",
+          "right_fit_3.png p95 px 2.803 > 2.0",
+          "right_fit_5.png p95 px 2.154 > 2.0",
+          "right_fit_6.png p95 px 3.578 > 2.0",
+          "right_fit_7.png p95 px 3.123 > 2.0",
+          "right_fit_10.png p95 px 2.188 > 2.0",
+          "right_fit p95 px 2.825 > 2.0",
+          "right_hold_0.png p95 px 3.515 > 2.0",
+          "right_hold_2.png p95 px 4.124 > 2.0",
+          "right_hold_3.png p95 px 2.324 > 2.0",
+          "right_hold p95 px 3.689 > 2.0",
+          "left_check_1.png p95 px 2.112 > 2.0",
+          "left_check_2.png p95 px 2.735 > 2.0",
+          "left_check_3.png p95 px 2.091 > 2.0",
+          "left_check p95 px 2.517 > 2.0",
+          "right_check_0.png p95 px 2.761 > 2.0",
+          "right_check_2.png p95 px 4.188 > 2.0",
+          "right_check p95 px 3.834 > 2.0"
+        ],
+        "grid_p95_mm": 1.3896570333999492,
+        "known_pose_error": {
+          "head": {
+            "mm": 3.0942125643433607,
+            "deg": 0.22771409389554345
+          },
+          "left": {
+            "mm": 4.1934955031377825,
+            "deg": 0.5490893437831691
+          },
+          "right": {
+            "mm": 3.2503425035557765,
+            "deg": 0.3564479408844387
+          }
+        },
+        "head_check_mm": 1.0538672012781065,
+        "worst_wrist_hold_mm": 2.0701733865414504
+      }
+    ]
+  },
+  "large": {
+    "pixel_std": 1.0,
+    "fk_translation_std_mm": 1.0,
+    "fk_rotation_std_deg": 0.25,
+    "n": 24,
+    "passed": 0,
+    "passed_pose_errors": {},
+    "validation": {},
+    "trials": [
+      {
+        "seed": 100,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.312 > 2.0",
+          "head tilt p95 px 2.312 > 2.0",
+          "left worst tilt frame p95 px 6.150 > 2.0",
+          "left tilt p95 px 5.803 > 2.0",
+          "right worst tilt frame p95 px 7.211 > 2.0",
+          "right tilt p95 px 6.711 > 2.0",
+          "head_fit_0.png p95 px 2.335 > 2.0",
+          "head_fit p95 px 2.335 > 2.0",
+          "left_fit_0.png p95 px 4.613 > 2.0",
+          "left_fit_1.png p95 px 5.053 > 2.0",
+          "left_fit_2.png p95 px 3.030 > 2.0",
+          "left_fit_3.png p95 px 4.525 > 2.0",
+          "left_fit_4.png p95 px 7.032 > 2.0",
+          "left_fit_5.png p95 px 4.907 > 2.0",
+          "left_fit_6.png p95 px 3.771 > 2.0",
+          "left_fit_7.png p95 px 6.026 > 2.0",
+          "left_fit_8.png p95 px 3.076 > 2.0",
+          "left_fit_9.png p95 px 4.172 > 2.0",
+          "left_fit_10.png p95 px 3.662 > 2.0",
+          "left_fit_11.png p95 px 4.478 > 2.0",
+          "left_fit p95 px 5.213 > 2.0",
+          "left_hold_0.png p95 px 3.820 > 2.0",
+          "left_hold_1.png p95 px 6.161 > 2.0",
+          "left_hold_2.png p95 px 4.931 > 2.0",
+          "left_hold_3.png p95 px 7.296 > 2.0",
+          "left_hold p95 px 6.368 > 2.0",
+          "right_fit_0.png p95 px 3.958 > 2.0",
+          "right_fit_1.png p95 px 4.340 > 2.0",
+          "right_fit_2.png p95 px 3.278 > 2.0",
+          "right_fit_3.png p95 px 3.756 > 2.0",
+          "right_fit_4.png p95 px 5.243 > 2.0",
+          "right_fit_5.png p95 px 4.872 > 2.0",
+          "right_fit_6.png p95 px 8.399 > 2.0",
+          "right_fit_6.png p95 mm 4.740 > 4.0",
+          "right_fit_7.png p95 px 8.991 > 2.0",
+          "right_fit_7.png p95 mm 4.933 > 4.0",
+          "right_fit_8.png p95 px 3.639 > 2.0",
+          "right_fit_9.png p95 px 5.133 > 2.0",
+          "right_fit_10.png p95 px 3.283 > 2.0",
+          "right_fit_11.png p95 px 7.092 > 2.0",
+          "right_fit p95 px 7.590 > 2.0",
+          "right_hold_0.png p95 px 5.588 > 2.0",
+          "right_hold_1.png p95 px 5.851 > 2.0",
+          "right_hold_2.png p95 px 5.200 > 2.0",
+          "right_hold_3.png p95 px 7.348 > 2.0",
+          "right_hold p95 px 6.079 > 2.0",
+          "head_check_0.png p95 px 4.213 > 2.0",
+          "head_check p95 px 4.213 > 2.0",
+          "left_check_0.png p95 px 5.268 > 2.0",
+          "left_check_1.png p95 px 4.443 > 2.0",
+          "left_check_2.png p95 px 5.172 > 2.0",
+          "left_check_2.png p95 mm 4.401 > 4.0",
+          "left_check_3.png p95 px 3.236 > 2.0",
+          "left_check p95 px 5.075 > 2.0",
+          "right_check_0.png p95 px 8.238 > 2.0",
+          "right_check_1.png p95 px 5.583 > 2.0",
+          "right_check_2.png p95 px 7.798 > 2.0",
+          "right_check_3.png p95 px 12.641 > 2.0",
+          "right_check_3.png p95 mm 6.097 > 4.0",
+          "right_check p95 px 12.096 > 2.0",
+          "right_check p95 mm 5.741 > 4.0"
+        ],
+        "grid_p95_mm": 8.8859235882371,
+        "known_pose_error": {
+          "head": {
+            "mm": 27.130562751972903,
+            "deg": 2.1171236488224747
+          },
+          "left": {
+            "mm": 6.3299723639516685,
+            "deg": 1.036130911279138
+          },
+          "right": {
+            "mm": 4.4542922808047045,
+            "deg": 0.8108465709825636
+          }
+        },
+        "head_check_mm": 3.657874980926768,
+        "worst_wrist_hold_mm": 3.10768199238297
+      },
+      {
+        "seed": 101,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.060 > 2.0",
+          "head tilt p95 px 2.060 > 2.0",
+          "left worst tilt frame p95 px 7.272 > 2.0",
+          "left tilt p95 px 6.880 > 2.0",
+          "right worst tilt frame p95 px 6.805 > 2.0",
+          "right tilt p95 px 6.078 > 2.0",
+          "head_fit_0.png p95 px 2.571 > 2.0",
+          "head_fit p95 px 2.571 > 2.0",
+          "left_fit_0.png p95 px 5.277 > 2.0",
+          "left_fit_1.png p95 px 5.518 > 2.0",
+          "left_fit_2.png p95 px 6.764 > 2.0",
+          "left_fit_3.png p95 px 3.359 > 2.0",
+          "left_fit_4.png p95 px 5.016 > 2.0",
+          "left_fit_5.png p95 px 6.022 > 2.0",
+          "left_fit_6.png p95 px 4.451 > 2.0",
+          "left_fit_7.png p95 px 2.945 > 2.0",
+          "left_fit_8.png p95 px 5.168 > 2.0",
+          "left_fit_9.png p95 px 3.355 > 2.0",
+          "left_fit_10.png p95 px 6.898 > 2.0",
+          "left_fit_10.png p95 mm 4.774 > 4.0",
+          "left_fit_11.png p95 px 3.773 > 2.0",
+          "left_fit p95 px 5.673 > 2.0",
+          "left_hold_0.png p95 px 5.394 > 2.0",
+          "left_hold_1.png p95 px 8.119 > 2.0",
+          "left_hold_1.png p95 mm 4.676 > 4.0",
+          "left_hold_2.png p95 px 4.992 > 2.0",
+          "left_hold_3.png p95 px 7.353 > 2.0",
+          "left_hold p95 px 7.445 > 2.0",
+          "left_hold p95 mm 4.261 > 4.0",
+          "right_fit_0.png p95 px 5.520 > 2.0",
+          "right_fit_1.png p95 px 3.131 > 2.0",
+          "right_fit_2.png p95 px 8.029 > 2.0",
+          "right_fit_2.png p95 mm 4.271 > 4.0",
+          "right_fit_3.png p95 px 5.970 > 2.0",
+          "right_fit_4.png p95 px 5.601 > 2.0",
+          "right_fit_5.png p95 px 4.437 > 2.0",
+          "right_fit_6.png p95 px 5.586 > 2.0",
+          "right_fit_7.png p95 px 3.804 > 2.0",
+          "right_fit_8.png p95 px 4.485 > 2.0",
+          "right_fit_9.png p95 px 4.468 > 2.0",
+          "right_fit_10.png p95 px 4.481 > 2.0",
+          "right_fit_11.png p95 px 4.483 > 2.0",
+          "right_fit p95 px 6.038 > 2.0",
+          "right_hold_0.png p95 px 5.808 > 2.0",
+          "right_hold_1.png p95 px 5.919 > 2.0",
+          "right_hold_1.png p95 mm 4.119 > 4.0",
+          "right_hold_2.png p95 px 5.470 > 2.0",
+          "right_hold_3.png p95 px 4.684 > 2.0",
+          "right_hold p95 px 5.785 > 2.0",
+          "head_check_0.png p95 px 3.747 > 2.0",
+          "head_check p95 px 3.747 > 2.0",
+          "left_check_0.png p95 px 6.357 > 2.0",
+          "left_check_1.png p95 px 6.363 > 2.0",
+          "left_check_2.png p95 px 5.313 > 2.0",
+          "left_check_3.png p95 px 3.749 > 2.0",
+          "left_check p95 px 5.994 > 2.0",
+          "right_check_0.png p95 px 5.014 > 2.0",
+          "right_check_1.png p95 px 4.293 > 2.0",
+          "right_check_2.png p95 px 9.806 > 2.0",
+          "right_check_2.png p95 mm 6.340 > 4.0",
+          "right_check_3.png p95 px 2.461 > 2.0",
+          "right_check p95 px 8.707 > 2.0",
+          "right_check p95 mm 5.422 > 4.0"
+        ],
+        "grid_p95_mm": 2.425353230477029,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.5332797113571375,
+            "deg": 0.41684706530086857
+          },
+          "left": {
+            "mm": 8.28801752933351,
+            "deg": 1.0517110125846973
+          },
+          "right": {
+            "mm": 6.285242191048854,
+            "deg": 0.8643198223195858
+          }
+        },
+        "head_check_mm": 3.823931653505512,
+        "worst_wrist_hold_mm": 4.26136962126425
+      },
+      {
+        "seed": 102,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.188 > 2.0",
+          "head tilt p95 px 2.188 > 2.0",
+          "left worst tilt frame p95 px 5.688 > 2.0",
+          "left tilt p95 px 5.228 > 2.0",
+          "right worst tilt frame p95 px 8.251 > 2.0",
+          "right tilt p95 px 7.395 > 2.0",
+          "head_fit_0.png p95 px 2.339 > 2.0",
+          "head_fit p95 px 2.339 > 2.0",
+          "left_fit_0.png p95 px 2.980 > 2.0",
+          "left_fit_1.png p95 px 5.393 > 2.0",
+          "left_fit_2.png p95 px 5.332 > 2.0",
+          "left_fit_3.png p95 px 6.250 > 2.0",
+          "left_fit_4.png p95 px 7.916 > 2.0",
+          "left_fit_5.png p95 px 3.763 > 2.0",
+          "left_fit_6.png p95 px 7.009 > 2.0",
+          "left_fit_7.png p95 px 6.364 > 2.0",
+          "left_fit_8.png p95 px 5.238 > 2.0",
+          "left_fit_9.png p95 px 3.177 > 2.0",
+          "left_fit_10.png p95 px 4.454 > 2.0",
+          "left_fit_11.png p95 px 2.871 > 2.0",
+          "left_fit p95 px 6.103 > 2.0",
+          "left_hold_0.png p95 px 5.959 > 2.0",
+          "left_hold_1.png p95 px 5.083 > 2.0",
+          "left_hold_2.png p95 px 3.470 > 2.0",
+          "left_hold_3.png p95 px 3.539 > 2.0",
+          "left_hold p95 px 5.079 > 2.0",
+          "right_fit_0.png p95 px 5.950 > 2.0",
+          "right_fit_1.png p95 px 4.574 > 2.0",
+          "right_fit_2.png p95 px 3.487 > 2.0",
+          "right_fit_3.png p95 px 4.996 > 2.0",
+          "right_fit_4.png p95 px 3.247 > 2.0",
+          "right_fit_5.png p95 px 5.371 > 2.0",
+          "right_fit_6.png p95 px 3.944 > 2.0",
+          "right_fit_7.png p95 px 4.673 > 2.0",
+          "right_fit_8.png p95 px 5.556 > 2.0",
+          "right_fit_9.png p95 px 4.478 > 2.0",
+          "right_fit_10.png p95 px 3.079 > 2.0",
+          "right_fit_11.png p95 px 3.652 > 2.0",
+          "right_fit p95 px 5.325 > 2.0",
+          "right_hold_0.png p95 px 6.280 > 2.0",
+          "right_hold_1.png p95 px 7.466 > 2.0",
+          "right_hold_1.png p95 mm 5.147 > 4.0",
+          "right_hold_2.png p95 px 4.713 > 2.0",
+          "right_hold_3.png p95 px 5.453 > 2.0",
+          "right_hold p95 px 6.529 > 2.0",
+          "right_hold p95 mm 4.185 > 4.0",
+          "head_check_0.png p95 px 2.833 > 2.0",
+          "head_check p95 px 2.833 > 2.0",
+          "left_check_0.png p95 px 3.803 > 2.0",
+          "left_check_1.png p95 px 5.104 > 2.0",
+          "left_check_2.png p95 px 7.724 > 2.0",
+          "left_check_3.png p95 px 3.295 > 2.0",
+          "left_check p95 px 7.059 > 2.0",
+          "right_check_0.png p95 px 4.166 > 2.0",
+          "right_check_1.png p95 px 4.608 > 2.0",
+          "right_check_2.png p95 px 3.323 > 2.0",
+          "right_check_3.png p95 px 4.643 > 2.0",
+          "right_check p95 px 4.515 > 2.0"
+        ],
+        "grid_p95_mm": 5.697387574631893,
+        "known_pose_error": {
+          "head": {
+            "mm": 20.692755889500752,
+            "deg": 1.584503417739459
+          },
+          "left": {
+            "mm": 3.1352207998268025,
+            "deg": 0.4619366535803012
+          },
+          "right": {
+            "mm": 3.260723762598744,
+            "deg": 0.4351698644104236
+          }
+        },
+        "head_check_mm": 2.4250046360713378,
+        "worst_wrist_hold_mm": 4.184561186800589
+      },
+      {
+        "seed": 103,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.593 > 2.0",
+          "head tilt p95 px 2.593 > 2.0",
+          "left worst tilt frame p95 px 6.629 > 2.0",
+          "left tilt p95 px 5.505 > 2.0",
+          "right worst tilt frame p95 px 4.981 > 2.0",
+          "right tilt p95 px 4.639 > 2.0",
+          "head_fit_0.png p95 px 2.275 > 2.0",
+          "head_fit p95 px 2.275 > 2.0",
+          "left_fit_0.png p95 px 3.127 > 2.0",
+          "left_fit_1.png p95 px 3.300 > 2.0",
+          "left_fit_2.png p95 px 5.619 > 2.0",
+          "left_fit_3.png p95 px 5.073 > 2.0",
+          "left_fit_4.png p95 px 4.663 > 2.0",
+          "left_fit_5.png p95 px 5.269 > 2.0",
+          "left_fit_6.png p95 px 9.143 > 2.0",
+          "left_fit_6.png p95 mm 4.117 > 4.0",
+          "left_fit_7.png p95 px 2.946 > 2.0",
+          "left_fit_8.png p95 px 3.189 > 2.0",
+          "left_fit_9.png p95 px 3.318 > 2.0",
+          "left_fit_10.png p95 px 4.391 > 2.0",
+          "left_fit_11.png p95 px 3.732 > 2.0",
+          "left_fit p95 px 5.769 > 2.0",
+          "left_hold_0.png p95 px 5.332 > 2.0",
+          "left_hold_1.png p95 px 7.166 > 2.0",
+          "left_hold_2.png p95 px 2.540 > 2.0",
+          "left_hold_3.png p95 px 7.123 > 2.0",
+          "left_hold p95 px 7.035 > 2.0",
+          "right_fit_0.png p95 px 6.433 > 2.0",
+          "right_fit_1.png p95 px 5.234 > 2.0",
+          "right_fit_2.png p95 px 4.753 > 2.0",
+          "right_fit_3.png p95 px 7.240 > 2.0",
+          "right_fit_4.png p95 px 6.313 > 2.0",
+          "right_fit_5.png p95 px 4.886 > 2.0",
+          "right_fit_6.png p95 px 2.849 > 2.0",
+          "right_fit_7.png p95 px 4.726 > 2.0",
+          "right_fit_8.png p95 px 3.152 > 2.0",
+          "right_fit_9.png p95 px 3.917 > 2.0",
+          "right_fit_10.png p95 px 3.225 > 2.0",
+          "right_fit_11.png p95 px 4.151 > 2.0",
+          "right_fit p95 px 5.506 > 2.0",
+          "right_hold_0.png p95 px 4.325 > 2.0",
+          "right_hold_1.png p95 px 7.280 > 2.0",
+          "right_hold_2.png p95 px 9.703 > 2.0",
+          "right_hold_3.png p95 px 5.991 > 2.0",
+          "right_hold p95 px 8.985 > 2.0",
+          "head_check_0.png p95 px 2.900 > 2.0",
+          "head_check p95 px 2.900 > 2.0",
+          "left_check_0.png p95 px 4.654 > 2.0",
+          "left_check_1.png p95 px 3.776 > 2.0",
+          "left_check_2.png p95 px 2.982 > 2.0",
+          "left_check_3.png p95 px 5.304 > 2.0",
+          "left_check p95 px 4.744 > 2.0",
+          "right_check_0.png p95 px 4.983 > 2.0",
+          "right_check_1.png p95 px 6.397 > 2.0",
+          "right_check_2.png p95 px 5.384 > 2.0",
+          "right_check_3.png p95 px 4.718 > 2.0",
+          "right_check p95 px 5.962 > 2.0"
+        ],
+        "grid_p95_mm": 9.797417284836385,
+        "known_pose_error": {
+          "head": {
+            "mm": 32.189408433046275,
+            "deg": 2.463815272068928
+          },
+          "left": {
+            "mm": 3.2543789271985433,
+            "deg": 0.6176847704105964
+          },
+          "right": {
+            "mm": 2.5652147294958834,
+            "deg": 0.6335914653815482
+          }
+        },
+        "head_check_mm": 2.4102300102283243,
+        "worst_wrist_hold_mm": 3.7924678516365513
+      },
+      {
+        "seed": 104,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.601 > 2.0",
+          "head tilt p95 px 2.601 > 2.0",
+          "left worst tilt frame p95 px 5.950 > 2.0",
+          "left tilt p95 px 4.936 > 2.0",
+          "right worst tilt frame p95 px 6.008 > 2.0",
+          "right tilt p95 px 5.238 > 2.0",
+          "head_fit_0.png p95 px 2.067 > 2.0",
+          "head_fit p95 px 2.067 > 2.0",
+          "left_fit_0.png p95 px 3.717 > 2.0",
+          "left_fit_1.png p95 px 3.809 > 2.0",
+          "left_fit_2.png p95 px 6.276 > 2.0",
+          "left_fit_3.png p95 px 3.633 > 2.0",
+          "left_fit_4.png p95 px 3.396 > 2.0",
+          "left_fit_5.png p95 px 3.686 > 2.0",
+          "left_fit_6.png p95 px 6.088 > 2.0",
+          "left_fit_7.png p95 px 3.809 > 2.0",
+          "left_fit_8.png p95 px 4.854 > 2.0",
+          "left_fit_9.png p95 px 3.911 > 2.0",
+          "left_fit_10.png p95 px 6.421 > 2.0",
+          "left_fit_11.png p95 px 3.529 > 2.0",
+          "left_fit p95 px 5.591 > 2.0",
+          "left_hold_0.png p95 px 6.722 > 2.0",
+          "left_hold_1.png p95 px 6.423 > 2.0",
+          "left_hold_2.png p95 px 7.376 > 2.0",
+          "left_hold_3.png p95 px 3.881 > 2.0",
+          "left_hold p95 px 6.777 > 2.0",
+          "right_fit_0.png p95 px 6.657 > 2.0",
+          "right_fit_1.png p95 px 5.407 > 2.0",
+          "right_fit_2.png p95 px 4.588 > 2.0",
+          "right_fit_3.png p95 px 10.494 > 2.0",
+          "right_fit_3.png p95 mm 4.500 > 4.0",
+          "right_fit_4.png p95 px 3.675 > 2.0",
+          "right_fit_5.png p95 px 3.783 > 2.0",
+          "right_fit_6.png p95 px 3.804 > 2.0",
+          "right_fit_7.png p95 px 3.188 > 2.0",
+          "right_fit_8.png p95 px 5.360 > 2.0",
+          "right_fit_9.png p95 px 4.558 > 2.0",
+          "right_fit_10.png p95 px 5.538 > 2.0",
+          "right_fit_11.png p95 px 4.557 > 2.0",
+          "right_fit p95 px 7.728 > 2.0",
+          "right_hold_0.png p95 px 3.525 > 2.0",
+          "right_hold_1.png p95 px 2.785 > 2.0",
+          "right_hold_2.png p95 px 3.648 > 2.0",
+          "right_hold_3.png p95 px 4.778 > 2.0",
+          "right_hold p95 px 3.846 > 2.0",
+          "head_check_0.png p95 px 2.627 > 2.0",
+          "head_check p95 px 2.627 > 2.0",
+          "left_check_0.png p95 px 2.917 > 2.0",
+          "left_check_1.png p95 px 4.256 > 2.0",
+          "left_check_2.png p95 px 3.955 > 2.0",
+          "left_check_3.png p95 px 3.040 > 2.0",
+          "left_check p95 px 3.854 > 2.0",
+          "right_check_0.png p95 px 2.999 > 2.0",
+          "right_check_1.png p95 px 2.743 > 2.0",
+          "right_check_2.png p95 px 5.154 > 2.0",
+          "right_check_3.png p95 px 3.071 > 2.0",
+          "right_check p95 px 4.354 > 2.0"
+        ],
+        "grid_p95_mm": 3.667221924151491,
+        "known_pose_error": {
+          "head": {
+            "mm": 6.405460956004637,
+            "deg": 0.6108508897483406
+          },
+          "left": {
+            "mm": 3.992974153397974,
+            "deg": 0.4120894331901907
+          },
+          "right": {
+            "mm": 1.927035686862402,
+            "deg": 0.28241738659486937
+          }
+        },
+        "head_check_mm": 2.8071246518648456,
+        "worst_wrist_hold_mm": 3.2571321960007102
+      },
+      {
+        "seed": 105,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.424 > 2.0",
+          "head tilt p95 px 2.424 > 2.0",
+          "left worst tilt frame p95 px 4.769 > 2.0",
+          "left tilt p95 px 4.575 > 2.0",
+          "right worst tilt frame p95 px 3.997 > 2.0",
+          "right tilt p95 px 3.719 > 2.0",
+          "head_fit_0.png p95 px 2.475 > 2.0",
+          "head_fit p95 px 2.475 > 2.0",
+          "left_fit_0.png p95 px 6.389 > 2.0",
+          "left_fit_0.png p95 mm 5.056 > 4.0",
+          "left_fit_1.png p95 px 2.755 > 2.0",
+          "left_fit_2.png p95 px 3.623 > 2.0",
+          "left_fit_3.png p95 px 2.997 > 2.0",
+          "left_fit_4.png p95 px 6.484 > 2.0",
+          "left_fit_5.png p95 px 5.728 > 2.0",
+          "left_fit_6.png p95 px 2.779 > 2.0",
+          "left_fit_7.png p95 px 3.188 > 2.0",
+          "left_fit_8.png p95 px 2.652 > 2.0",
+          "left_fit_9.png p95 px 6.515 > 2.0",
+          "left_fit_10.png p95 px 2.722 > 2.0",
+          "left_fit_11.png p95 px 2.356 > 2.0",
+          "left_fit p95 px 5.682 > 2.0",
+          "left_hold_0.png p95 px 9.593 > 2.0",
+          "left_hold_0.png p95 mm 5.235 > 4.0",
+          "left_hold_1.png p95 px 8.411 > 2.0",
+          "left_hold_2.png p95 px 5.830 > 2.0",
+          "left_hold_3.png p95 px 3.099 > 2.0",
+          "left_hold p95 px 8.916 > 2.0",
+          "left_hold p95 mm 4.948 > 4.0",
+          "right_fit_0.png p95 px 6.548 > 2.0",
+          "right_fit_1.png p95 px 3.445 > 2.0",
+          "right_fit_2.png p95 px 3.751 > 2.0",
+          "right_fit_3.png p95 px 4.539 > 2.0",
+          "right_fit_4.png p95 px 3.969 > 2.0",
+          "right_fit_5.png p95 px 2.846 > 2.0",
+          "right_fit_6.png p95 px 3.747 > 2.0",
+          "right_fit_7.png p95 px 3.267 > 2.0",
+          "right_fit_8.png p95 px 6.946 > 2.0",
+          "right_fit_9.png p95 px 8.802 > 2.0",
+          "right_fit_9.png p95 mm 4.079 > 4.0",
+          "right_fit_10.png p95 px 6.591 > 2.0",
+          "right_fit_10.png p95 mm 4.052 > 4.0",
+          "right_fit_11.png p95 px 3.005 > 2.0",
+          "right_fit p95 px 6.606 > 2.0",
+          "right_hold_0.png p95 px 7.215 > 2.0",
+          "right_hold_1.png p95 px 7.915 > 2.0",
+          "right_hold_1.png p95 mm 4.188 > 4.0",
+          "right_hold_2.png p95 px 5.095 > 2.0",
+          "right_hold_3.png p95 px 7.056 > 2.0",
+          "right_hold p95 px 7.472 > 2.0",
+          "head_check_0.png p95 px 3.280 > 2.0",
+          "head_check p95 px 3.280 > 2.0",
+          "left_check_0.png p95 px 6.207 > 2.0",
+          "left_check_1.png p95 px 3.427 > 2.0",
+          "left_check_2.png p95 px 4.334 > 2.0",
+          "left_check_3.png p95 px 6.104 > 2.0",
+          "left_check_3.png p95 mm 4.513 > 4.0",
+          "left_check p95 px 5.906 > 2.0",
+          "right_check_0.png p95 px 5.312 > 2.0",
+          "right_check_1.png p95 px 5.635 > 2.0",
+          "right_check_2.png p95 px 3.116 > 2.0",
+          "right_check_3.png p95 px 7.785 > 2.0",
+          "right_check_3.png p95 mm 4.957 > 4.0",
+          "right_check p95 px 6.695 > 2.0",
+          "right_check p95 mm 4.476 > 4.0"
+        ],
+        "grid_p95_mm": 3.9891296419892224,
+        "known_pose_error": {
+          "head": {
+            "mm": 4.292044656126425,
+            "deg": 0.2993793854741361
+          },
+          "left": {
+            "mm": 4.853976330321037,
+            "deg": 0.32573316749213493
+          },
+          "right": {
+            "mm": 5.234857704662677,
+            "deg": 0.2701634196652824
+          }
+        },
+        "head_check_mm": 3.1681248264699486,
+        "worst_wrist_hold_mm": 4.947913629582886
+      },
+      {
+        "seed": 106,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.507 > 2.0",
+          "head tilt p95 px 2.507 > 2.0",
+          "left worst tilt frame p95 px 6.787 > 2.0",
+          "left tilt p95 px 5.110 > 2.0",
+          "right worst tilt frame p95 px 7.243 > 2.0",
+          "right tilt p95 px 6.447 > 2.0",
+          "head_fit_0.png p95 px 2.691 > 2.0",
+          "head_fit p95 px 2.691 > 2.0",
+          "left_fit_0.png p95 px 4.609 > 2.0",
+          "left_fit_1.png p95 px 3.938 > 2.0",
+          "left_fit_2.png p95 px 3.789 > 2.0",
+          "left_fit_3.png p95 px 3.482 > 2.0",
+          "left_fit_4.png p95 px 7.877 > 2.0",
+          "left_fit_4.png p95 mm 4.158 > 4.0",
+          "left_fit_5.png p95 px 5.300 > 2.0",
+          "left_fit_6.png p95 px 6.950 > 2.0",
+          "left_fit_7.png p95 px 5.297 > 2.0",
+          "left_fit_8.png p95 px 3.216 > 2.0",
+          "left_fit_9.png p95 px 3.744 > 2.0",
+          "left_fit_10.png p95 px 4.502 > 2.0",
+          "left_fit_11.png p95 px 5.712 > 2.0",
+          "left_fit p95 px 5.947 > 2.0",
+          "left_hold_0.png p95 px 4.382 > 2.0",
+          "left_hold_1.png p95 px 4.118 > 2.0",
+          "left_hold_2.png p95 px 5.018 > 2.0",
+          "left_hold_3.png p95 px 8.761 > 2.0",
+          "left_hold_3.png p95 mm 4.089 > 4.0",
+          "left_hold p95 px 8.016 > 2.0",
+          "right_fit_0.png p95 px 6.013 > 2.0",
+          "right_fit_1.png p95 px 3.015 > 2.0",
+          "right_fit_2.png p95 px 3.309 > 2.0",
+          "right_fit_3.png p95 px 3.765 > 2.0",
+          "right_fit_4.png p95 px 8.769 > 2.0",
+          "right_fit_5.png p95 px 8.899 > 2.0",
+          "right_fit_5.png p95 mm 5.736 > 4.0",
+          "right_fit_6.png p95 px 4.455 > 2.0",
+          "right_fit_7.png p95 px 3.105 > 2.0",
+          "right_fit_8.png p95 px 5.419 > 2.0",
+          "right_fit_9.png p95 px 3.717 > 2.0",
+          "right_fit_10.png p95 px 4.650 > 2.0",
+          "right_fit_11.png p95 px 6.102 > 2.0",
+          "right_fit p95 px 7.645 > 2.0",
+          "right_fit p95 mm 4.170 > 4.0",
+          "right_hold_0.png p95 px 6.228 > 2.0",
+          "right_hold_1.png p95 px 7.144 > 2.0",
+          "right_hold_2.png p95 px 4.739 > 2.0",
+          "right_hold_3.png p95 px 9.186 > 2.0",
+          "right_hold_3.png p95 mm 4.420 > 4.0",
+          "right_hold p95 px 8.058 > 2.0",
+          "head_check_0.png p95 px 2.679 > 2.0",
+          "head_check p95 px 2.679 > 2.0",
+          "left_check_0.png p95 px 2.925 > 2.0",
+          "left_check_1.png p95 px 6.921 > 2.0",
+          "left_check_2.png p95 px 4.080 > 2.0",
+          "left_check_3.png p95 px 7.225 > 2.0",
+          "left_check p95 px 6.676 > 2.0",
+          "right_check_0.png p95 px 6.376 > 2.0",
+          "right_check_1.png p95 px 4.827 > 2.0",
+          "right_check_2.png p95 px 6.091 > 2.0",
+          "right_check_3.png p95 px 6.909 > 2.0",
+          "right_check_3.png p95 mm 4.152 > 4.0",
+          "right_check p95 px 6.403 > 2.0"
+        ],
+        "grid_p95_mm": 5.124492731459439,
+        "known_pose_error": {
+          "head": {
+            "mm": 12.846496856078547,
+            "deg": 0.8918468907994574
+          },
+          "left": {
+            "mm": 1.373859679268097,
+            "deg": 0.23337560707702978
+          },
+          "right": {
+            "mm": 3.44326847257523,
+            "deg": 0.49157208917373385
+          }
+        },
+        "head_check_mm": 2.3693807131859437,
+        "worst_wrist_hold_mm": 3.940925199185693
+      },
+      {
+        "seed": 107,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.631 > 2.0",
+          "head tilt p95 px 2.631 > 2.0",
+          "left worst tilt frame p95 px 6.217 > 2.0",
+          "left tilt p95 px 5.689 > 2.0",
+          "right worst tilt frame p95 px 5.463 > 2.0",
+          "right tilt p95 px 4.635 > 2.0",
+          "head_fit_0.png p95 px 2.667 > 2.0",
+          "head_fit p95 px 2.667 > 2.0",
+          "left_fit_0.png p95 px 2.921 > 2.0",
+          "left_fit_1.png p95 px 5.492 > 2.0",
+          "left_fit_2.png p95 px 4.508 > 2.0",
+          "left_fit_3.png p95 px 2.477 > 2.0",
+          "left_fit_4.png p95 px 2.444 > 2.0",
+          "left_fit_5.png p95 px 2.927 > 2.0",
+          "left_fit_6.png p95 px 3.039 > 2.0",
+          "left_fit_7.png p95 px 2.733 > 2.0",
+          "left_fit_8.png p95 px 7.525 > 2.0",
+          "left_fit_9.png p95 px 4.092 > 2.0",
+          "left_fit_10.png p95 px 3.337 > 2.0",
+          "left_fit_11.png p95 px 3.505 > 2.0",
+          "left_fit p95 px 5.095 > 2.0",
+          "left_hold_0.png p95 px 3.954 > 2.0",
+          "left_hold_1.png p95 px 5.462 > 2.0",
+          "left_hold_2.png p95 px 4.566 > 2.0",
+          "left_hold_3.png p95 px 4.006 > 2.0",
+          "left_hold p95 px 4.951 > 2.0",
+          "right_fit_0.png p95 px 2.877 > 2.0",
+          "right_fit_1.png p95 px 5.294 > 2.0",
+          "right_fit_2.png p95 px 4.128 > 2.0",
+          "right_fit_3.png p95 px 6.839 > 2.0",
+          "right_fit_3.png p95 mm 4.093 > 4.0",
+          "right_fit_4.png p95 px 3.333 > 2.0",
+          "right_fit_5.png p95 px 4.703 > 2.0",
+          "right_fit_6.png p95 px 4.952 > 2.0",
+          "right_fit_6.png p95 mm 4.072 > 4.0",
+          "right_fit_7.png p95 px 4.332 > 2.0",
+          "right_fit_8.png p95 px 3.855 > 2.0",
+          "right_fit_9.png p95 px 4.310 > 2.0",
+          "right_fit_10.png p95 px 5.489 > 2.0",
+          "right_fit_11.png p95 px 2.719 > 2.0",
+          "right_fit p95 px 5.206 > 2.0",
+          "right_hold_0.png p95 px 3.201 > 2.0",
+          "right_hold_1.png p95 px 3.959 > 2.0",
+          "right_hold_2.png p95 px 4.541 > 2.0",
+          "right_hold_3.png p95 px 8.648 > 2.0",
+          "right_hold_3.png p95 mm 4.458 > 4.0",
+          "right_hold p95 px 7.814 > 2.0",
+          "right_hold p95 mm 4.189 > 4.0",
+          "head_check_0.png p95 px 5.864 > 2.0",
+          "head_check_0.png p95 mm 4.900 > 4.0",
+          "head_check p95 px 5.864 > 2.0",
+          "head_check p95 mm 4.900 > 4.0",
+          "left_check_0.png p95 px 7.922 > 2.0",
+          "left_check_0.png p95 mm 4.218 > 4.0",
+          "left_check_1.png p95 px 5.625 > 2.0",
+          "left_check_2.png p95 px 4.695 > 2.0",
+          "left_check_3.png p95 px 3.414 > 2.0",
+          "left_check p95 px 7.016 > 2.0",
+          "left_check p95 mm 4.036 > 4.0",
+          "right_check_0.png p95 px 6.665 > 2.0",
+          "right_check_0.png p95 mm 4.159 > 4.0",
+          "right_check_1.png p95 px 6.570 > 2.0",
+          "right_check_2.png p95 px 4.839 > 2.0",
+          "right_check_3.png p95 px 7.288 > 2.0",
+          "right_check p95 px 6.917 > 2.0"
+        ],
+        "grid_p95_mm": 10.93034681414138,
+        "known_pose_error": {
+          "head": {
+            "mm": 28.941499249954557,
+            "deg": 2.283352105190619
+          },
+          "left": {
+            "mm": 7.015973174510492,
+            "deg": 1.2028983849223163
+          },
+          "right": {
+            "mm": 6.393695399366302,
+            "deg": 1.1387840224185564
+          }
+        },
+        "head_check_mm": 4.899986283474713,
+        "worst_wrist_hold_mm": 4.189444716181829
+      },
+      {
+        "seed": 108,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.436 > 2.0",
+          "head tilt p95 px 2.436 > 2.0",
+          "left worst tilt frame p95 px 7.479 > 2.0",
+          "left tilt p95 px 6.196 > 2.0",
+          "right worst tilt frame p95 px 5.758 > 2.0",
+          "right tilt p95 px 5.410 > 2.0",
+          "head_fit_0.png p95 px 2.731 > 2.0",
+          "head_fit p95 px 2.731 > 2.0",
+          "left_fit_0.png p95 px 2.565 > 2.0",
+          "left_fit_1.png p95 px 2.700 > 2.0",
+          "left_fit_2.png p95 px 2.664 > 2.0",
+          "left_fit_3.png p95 px 3.383 > 2.0",
+          "left_fit_4.png p95 px 7.108 > 2.0",
+          "left_fit_4.png p95 mm 4.552 > 4.0",
+          "left_fit_5.png p95 px 5.097 > 2.0",
+          "left_fit_6.png p95 px 3.472 > 2.0",
+          "left_fit_7.png p95 px 2.823 > 2.0",
+          "left_fit_8.png p95 px 2.844 > 2.0",
+          "left_fit_9.png p95 px 3.193 > 2.0",
+          "left_fit_10.png p95 px 3.367 > 2.0",
+          "left_fit_11.png p95 px 4.947 > 2.0",
+          "left_fit p95 px 4.959 > 2.0",
+          "left_hold_0.png p95 px 3.292 > 2.0",
+          "left_hold_1.png p95 px 8.843 > 2.0",
+          "left_hold_1.png p95 mm 4.262 > 4.0",
+          "left_hold_2.png p95 px 5.844 > 2.0",
+          "left_hold_3.png p95 px 3.385 > 2.0",
+          "left_hold p95 px 8.014 > 2.0",
+          "right_fit_0.png p95 px 4.224 > 2.0",
+          "right_fit_1.png p95 px 6.891 > 2.0",
+          "right_fit_2.png p95 px 3.308 > 2.0",
+          "right_fit_3.png p95 px 3.245 > 2.0",
+          "right_fit_4.png p95 px 5.962 > 2.0",
+          "right_fit_5.png p95 px 6.295 > 2.0",
+          "right_fit_6.png p95 px 4.255 > 2.0",
+          "right_fit_7.png p95 px 5.086 > 2.0",
+          "right_fit_8.png p95 px 8.162 > 2.0",
+          "right_fit_9.png p95 px 5.087 > 2.0",
+          "right_fit_10.png p95 px 3.097 > 2.0",
+          "right_fit_11.png p95 px 5.725 > 2.0",
+          "right_fit p95 px 6.613 > 2.0",
+          "right_hold_0.png p95 px 5.260 > 2.0",
+          "right_hold_1.png p95 px 4.152 > 2.0",
+          "right_hold_2.png p95 px 6.410 > 2.0",
+          "right_hold_3.png p95 px 3.735 > 2.0",
+          "right_hold p95 px 5.649 > 2.0",
+          "head_check_0.png p95 px 2.589 > 2.0",
+          "head_check p95 px 2.589 > 2.0",
+          "left_check_0.png p95 px 3.903 > 2.0",
+          "left_check_1.png p95 px 4.366 > 2.0",
+          "left_check_2.png p95 px 5.828 > 2.0",
+          "left_check_3.png p95 px 7.284 > 2.0",
+          "left_check p95 px 6.257 > 2.0",
+          "right_check_0.png p95 px 3.616 > 2.0",
+          "right_check_1.png p95 px 3.716 > 2.0",
+          "right_check_2.png p95 px 6.012 > 2.0",
+          "right_check_3.png p95 px 4.282 > 2.0",
+          "right_check p95 px 5.486 > 2.0"
+        ],
+        "grid_p95_mm": 1.6070012287721411,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.122299444442673,
+            "deg": 0.1506951796459716
+          },
+          "left": {
+            "mm": 2.2319317212051746,
+            "deg": 0.3338105069431418
+          },
+          "right": {
+            "mm": 1.9277601965447222,
+            "deg": 0.37845936597934215
+          }
+        },
+        "head_check_mm": 2.229183378613105,
+        "worst_wrist_hold_mm": 3.7224651759211866
+      },
+      {
+        "seed": 109,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.658 > 2.0",
+          "head tilt p95 px 2.658 > 2.0",
+          "left worst tilt frame p95 px 7.049 > 2.0",
+          "left tilt p95 px 6.095 > 2.0",
+          "right worst tilt frame p95 px 3.293 > 2.0",
+          "right tilt p95 px 3.155 > 2.0",
+          "head_fit_0.png p95 px 2.350 > 2.0",
+          "head_fit p95 px 2.350 > 2.0",
+          "left_fit_0.png p95 px 6.280 > 2.0",
+          "left_fit_1.png p95 px 9.608 > 2.0",
+          "left_fit_1.png p95 mm 5.166 > 4.0",
+          "left_fit_2.png p95 px 3.231 > 2.0",
+          "left_fit_3.png p95 px 4.296 > 2.0",
+          "left_fit_4.png p95 px 3.825 > 2.0",
+          "left_fit_5.png p95 px 5.200 > 2.0",
+          "left_fit_6.png p95 px 3.324 > 2.0",
+          "left_fit_7.png p95 px 2.438 > 2.0",
+          "left_fit_8.png p95 px 5.153 > 2.0",
+          "left_fit_9.png p95 px 3.036 > 2.0",
+          "left_fit_10.png p95 px 3.521 > 2.0",
+          "left_fit_11.png p95 px 4.809 > 2.0",
+          "left_fit p95 px 7.669 > 2.0",
+          "left_fit p95 mm 4.295 > 4.0",
+          "left_hold_0.png p95 px 9.098 > 2.0",
+          "left_hold_0.png p95 mm 4.403 > 4.0",
+          "left_hold_1.png p95 px 3.150 > 2.0",
+          "left_hold_2.png p95 px 4.823 > 2.0",
+          "left_hold_3.png p95 px 7.034 > 2.0",
+          "left_hold p95 px 8.352 > 2.0",
+          "left_hold p95 mm 4.056 > 4.0",
+          "right_fit_0.png p95 px 4.170 > 2.0",
+          "right_fit_1.png p95 px 7.084 > 2.0",
+          "right_fit_2.png p95 px 3.353 > 2.0",
+          "right_fit_3.png p95 px 9.323 > 2.0",
+          "right_fit_4.png p95 px 3.494 > 2.0",
+          "right_fit_5.png p95 px 9.549 > 2.0",
+          "right_fit_5.png p95 mm 4.070 > 4.0",
+          "right_fit_6.png p95 px 6.731 > 2.0",
+          "right_fit_7.png p95 px 5.634 > 2.0",
+          "right_fit_8.png p95 px 5.232 > 2.0",
+          "right_fit_9.png p95 px 5.262 > 2.0",
+          "right_fit_10.png p95 px 2.940 > 2.0",
+          "right_fit_11.png p95 px 3.439 > 2.0",
+          "right_fit p95 px 7.913 > 2.0",
+          "right_hold_0.png p95 px 6.224 > 2.0",
+          "right_hold_1.png p95 px 2.673 > 2.0",
+          "right_hold_2.png p95 px 8.134 > 2.0",
+          "right_hold_2.png p95 mm 4.595 > 4.0",
+          "right_hold_3.png p95 px 3.553 > 2.0",
+          "right_hold p95 px 7.427 > 2.0",
+          "right_hold p95 mm 4.070 > 4.0",
+          "head_check_0.png p95 px 2.894 > 2.0",
+          "head_check p95 px 2.894 > 2.0",
+          "left_check_0.png p95 px 3.662 > 2.0",
+          "left_check_1.png p95 px 4.216 > 2.0",
+          "left_check_2.png p95 px 4.903 > 2.0",
+          "left_check_3.png p95 px 4.274 > 2.0",
+          "left_check p95 px 4.373 > 2.0",
+          "right_check_0.png p95 px 4.142 > 2.0",
+          "right_check_1.png p95 px 5.905 > 2.0",
+          "right_check_2.png p95 px 6.223 > 2.0",
+          "right_check_3.png p95 px 2.853 > 2.0",
+          "right_check p95 px 5.702 > 2.0"
+        ],
+        "grid_p95_mm": 3.7020238404437746,
+        "known_pose_error": {
+          "head": {
+            "mm": 13.871197050423111,
+            "deg": 1.1549137605562838
+          },
+          "left": {
+            "mm": 3.584827206953457,
+            "deg": 0.6974311926843724
+          },
+          "right": {
+            "mm": 2.2055958429248044,
+            "deg": 0.56077959255666
+          }
+        },
+        "head_check_mm": 2.4872296782430174,
+        "worst_wrist_hold_mm": 4.070356177219789
+      },
+      {
+        "seed": 110,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.715 > 2.0",
+          "head tilt p95 px 2.715 > 2.0",
+          "left worst tilt frame p95 px 4.505 > 2.0",
+          "left tilt p95 px 4.194 > 2.0",
+          "right worst tilt frame p95 px 11.565 > 2.0",
+          "right tilt p95 px 10.628 > 2.0",
+          "head_fit_0.png p95 px 2.512 > 2.0",
+          "head_fit p95 px 2.512 > 2.0",
+          "left_fit_0.png p95 px 5.841 > 2.0",
+          "left_fit_1.png p95 px 4.401 > 2.0",
+          "left_fit_2.png p95 px 5.851 > 2.0",
+          "left_fit_3.png p95 px 5.358 > 2.0",
+          "left_fit_4.png p95 px 2.658 > 2.0",
+          "left_fit_5.png p95 px 2.735 > 2.0",
+          "left_fit_6.png p95 px 3.464 > 2.0",
+          "left_fit_7.png p95 px 4.021 > 2.0",
+          "left_fit_8.png p95 px 5.816 > 2.0",
+          "left_fit_9.png p95 px 2.930 > 2.0",
+          "left_fit_10.png p95 px 3.464 > 2.0",
+          "left_fit_11.png p95 px 6.185 > 2.0",
+          "left_fit p95 px 5.127 > 2.0",
+          "left_hold_0.png p95 px 6.168 > 2.0",
+          "left_hold_1.png p95 px 3.147 > 2.0",
+          "left_hold_2.png p95 px 8.568 > 2.0",
+          "left_hold_3.png p95 px 3.963 > 2.0",
+          "left_hold p95 px 6.916 > 2.0",
+          "right_fit_0.png p95 px 4.006 > 2.0",
+          "right_fit_1.png p95 px 6.005 > 2.0",
+          "right_fit_2.png p95 px 6.518 > 2.0",
+          "right_fit_3.png p95 px 5.486 > 2.0",
+          "right_fit_4.png p95 px 3.722 > 2.0",
+          "right_fit_5.png p95 px 5.190 > 2.0",
+          "right_fit_6.png p95 px 5.172 > 2.0",
+          "right_fit_7.png p95 px 4.269 > 2.0",
+          "right_fit_8.png p95 px 3.136 > 2.0",
+          "right_fit_9.png p95 px 5.146 > 2.0",
+          "right_fit_10.png p95 px 9.223 > 2.0",
+          "right_fit_10.png p95 mm 4.855 > 4.0",
+          "right_fit_11.png p95 px 4.707 > 2.0",
+          "right_fit p95 px 7.302 > 2.0",
+          "right_hold_0.png p95 px 3.834 > 2.0",
+          "right_hold_1.png p95 px 4.402 > 2.0",
+          "right_hold_2.png p95 px 6.444 > 2.0",
+          "right_hold_3.png p95 px 9.606 > 2.0",
+          "right_hold_3.png p95 mm 4.134 > 4.0",
+          "right_hold p95 px 8.688 > 2.0",
+          "head_check_0.png p95 px 4.152 > 2.0",
+          "head_check p95 px 4.152 > 2.0",
+          "left_check_0.png p95 px 4.366 > 2.0",
+          "left_check_1.png p95 px 3.803 > 2.0",
+          "left_check_2.png p95 px 6.986 > 2.0",
+          "left_check_3.png p95 px 6.269 > 2.0",
+          "left_check_3.png p95 mm 4.785 > 4.0",
+          "left_check p95 px 6.340 > 2.0",
+          "left_check p95 mm 4.338 > 4.0",
+          "right_check_0.png p95 px 5.846 > 2.0",
+          "right_check_1.png p95 px 2.628 > 2.0",
+          "right_check_2.png p95 px 4.599 > 2.0",
+          "right_check_3.png p95 px 7.878 > 2.0",
+          "right_check_3.png p95 mm 5.475 > 4.0",
+          "right_check p95 px 7.073 > 2.0",
+          "right_check p95 mm 4.977 > 4.0"
+        ],
+        "grid_p95_mm": 6.778025331861924,
+        "known_pose_error": {
+          "head": {
+            "mm": 12.05354148417903,
+            "deg": 1.3150666675952882
+          },
+          "left": {
+            "mm": 5.721964820945647,
+            "deg": 1.3146529393356428
+          },
+          "right": {
+            "mm": 4.37827980529239,
+            "deg": 1.2253867549446589
+          }
+        },
+        "head_check_mm": 3.585077677060285,
+        "worst_wrist_hold_mm": 3.712190981350874
+      },
+      {
+        "seed": 111,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.666 > 2.0",
+          "head tilt p95 px 2.666 > 2.0",
+          "left worst tilt frame p95 px 12.142 > 2.0",
+          "left tilt p95 px 11.892 > 2.0",
+          "right worst tilt frame p95 px 5.773 > 2.0",
+          "right tilt p95 px 5.234 > 2.0",
+          "head_fit_0.png p95 px 2.190 > 2.0",
+          "head_fit p95 px 2.190 > 2.0",
+          "left_fit_0.png p95 px 5.054 > 2.0",
+          "left_fit_1.png p95 px 6.718 > 2.0",
+          "left_fit_2.png p95 px 4.016 > 2.0",
+          "left_fit_3.png p95 px 5.527 > 2.0",
+          "left_fit_4.png p95 px 4.748 > 2.0",
+          "left_fit_5.png p95 px 4.849 > 2.0",
+          "left_fit_6.png p95 px 3.898 > 2.0",
+          "left_fit_7.png p95 px 2.807 > 2.0",
+          "left_fit_8.png p95 px 4.229 > 2.0",
+          "left_fit_9.png p95 px 4.996 > 2.0",
+          "left_fit_10.png p95 px 5.385 > 2.0",
+          "left_fit_11.png p95 px 2.902 > 2.0",
+          "left_fit p95 px 5.329 > 2.0",
+          "left_hold_0.png p95 px 6.552 > 2.0",
+          "left_hold_1.png p95 px 5.678 > 2.0",
+          "left_hold_2.png p95 px 4.677 > 2.0",
+          "left_hold_3.png p95 px 4.965 > 2.0",
+          "left_hold p95 px 6.090 > 2.0",
+          "right_fit_0.png p95 px 7.732 > 2.0",
+          "right_fit_0.png p95 mm 4.306 > 4.0",
+          "right_fit_1.png p95 px 2.395 > 2.0",
+          "right_fit_2.png p95 px 2.749 > 2.0",
+          "right_fit_3.png p95 px 3.428 > 2.0",
+          "right_fit_4.png p95 px 3.439 > 2.0",
+          "right_fit_5.png p95 px 3.578 > 2.0",
+          "right_fit_6.png p95 px 2.668 > 2.0",
+          "right_fit_7.png p95 px 4.839 > 2.0",
+          "right_fit_8.png p95 px 5.966 > 2.0",
+          "right_fit_9.png p95 px 3.630 > 2.0",
+          "right_fit_10.png p95 px 2.018 > 2.0",
+          "right_fit_11.png p95 px 2.734 > 2.0",
+          "right_fit p95 px 5.809 > 2.0",
+          "right_hold_0.png p95 px 3.715 > 2.0",
+          "right_hold_1.png p95 px 3.782 > 2.0",
+          "right_hold_2.png p95 px 6.709 > 2.0",
+          "right_hold_3.png p95 px 3.772 > 2.0",
+          "right_hold p95 px 5.424 > 2.0",
+          "head_check_0.png p95 px 2.641 > 2.0",
+          "head_check p95 px 2.641 > 2.0",
+          "left_check_0.png p95 px 4.587 > 2.0",
+          "left_check_1.png p95 px 6.745 > 2.0",
+          "left_check_2.png p95 px 4.698 > 2.0",
+          "left_check_3.png p95 px 2.627 > 2.0",
+          "left_check p95 px 5.727 > 2.0",
+          "right_check_0.png p95 px 6.896 > 2.0",
+          "right_check_1.png p95 px 4.695 > 2.0",
+          "right_check_2.png p95 px 7.047 > 2.0",
+          "right_check_3.png p95 px 3.415 > 2.0",
+          "right_check p95 px 6.700 > 2.0"
+        ],
+        "grid_p95_mm": 2.2720906681773596,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.791549488142982,
+            "deg": 0.34057223803537323
+          },
+          "left": {
+            "mm": 4.667191889041134,
+            "deg": 0.5100264995103094
+          },
+          "right": {
+            "mm": 1.7440703003981861,
+            "deg": 0.29259458334368965
+          }
+        },
+        "head_check_mm": 2.770256857508338,
+        "worst_wrist_hold_mm": 3.0556122127604715
+      },
+      {
+        "seed": 112,
+        "passed": false,
+        "reasons": [
+          "left worst tilt frame p95 px 7.052 > 2.0",
+          "left tilt p95 px 5.940 > 2.0",
+          "right worst tilt frame p95 px 4.200 > 2.0",
+          "right tilt p95 px 3.899 > 2.0",
+          "head_fit_0.png p95 px 2.429 > 2.0",
+          "head_fit p95 px 2.429 > 2.0",
+          "left_fit_0.png p95 px 4.993 > 2.0",
+          "left_fit_1.png p95 px 4.845 > 2.0",
+          "left_fit_2.png p95 px 5.441 > 2.0",
+          "left_fit_3.png p95 px 5.933 > 2.0",
+          "left_fit_4.png p95 px 5.555 > 2.0",
+          "left_fit_5.png p95 px 4.706 > 2.0",
+          "left_fit_6.png p95 px 2.919 > 2.0",
+          "left_fit_7.png p95 px 5.729 > 2.0",
+          "left_fit_8.png p95 px 2.762 > 2.0",
+          "left_fit_9.png p95 px 3.572 > 2.0",
+          "left_fit_10.png p95 px 3.590 > 2.0",
+          "left_fit_11.png p95 px 3.475 > 2.0",
+          "left_fit p95 px 5.173 > 2.0",
+          "left_hold_0.png p95 px 6.360 > 2.0",
+          "left_hold_1.png p95 px 3.520 > 2.0",
+          "left_hold_2.png p95 px 5.434 > 2.0",
+          "left_hold_3.png p95 px 4.857 > 2.0",
+          "left_hold p95 px 5.734 > 2.0",
+          "right_fit_0.png p95 px 8.040 > 2.0",
+          "right_fit_1.png p95 px 3.029 > 2.0",
+          "right_fit_2.png p95 px 5.474 > 2.0",
+          "right_fit_3.png p95 px 3.937 > 2.0",
+          "right_fit_4.png p95 px 4.690 > 2.0",
+          "right_fit_5.png p95 px 4.483 > 2.0",
+          "right_fit_6.png p95 px 6.641 > 2.0",
+          "right_fit_7.png p95 px 2.950 > 2.0",
+          "right_fit_8.png p95 px 2.400 > 2.0",
+          "right_fit_9.png p95 px 5.384 > 2.0",
+          "right_fit_10.png p95 px 3.233 > 2.0",
+          "right_fit_11.png p95 px 5.072 > 2.0",
+          "right_fit p95 px 5.533 > 2.0",
+          "right_hold_0.png p95 px 4.193 > 2.0",
+          "right_hold_1.png p95 px 2.754 > 2.0",
+          "right_hold_2.png p95 px 5.028 > 2.0",
+          "right_hold_3.png p95 px 5.771 > 2.0",
+          "right_hold p95 px 5.149 > 2.0",
+          "head_check_0.png p95 px 3.097 > 2.0",
+          "head_check p95 px 3.097 > 2.0",
+          "left_check_0.png p95 px 5.185 > 2.0",
+          "left_check_1.png p95 px 3.565 > 2.0",
+          "left_check_2.png p95 px 4.228 > 2.0",
+          "left_check_3.png p95 px 3.870 > 2.0",
+          "left_check p95 px 4.592 > 2.0",
+          "right_check_0.png p95 px 5.482 > 2.0",
+          "right_check_1.png p95 px 5.583 > 2.0",
+          "right_check_2.png p95 px 2.846 > 2.0",
+          "right_check_3.png p95 px 3.055 > 2.0",
+          "right_check p95 px 5.257 > 2.0"
+        ],
+        "grid_p95_mm": 1.9291539801417945,
+        "known_pose_error": {
+          "head": {
+            "mm": 2.5514112295226195,
+            "deg": 0.37032473756366224
+          },
+          "left": {
+            "mm": 2.4293273076645003,
+            "deg": 0.6827910193275779
+          },
+          "right": {
+            "mm": 2.797397332623867,
+            "deg": 0.39977116012855524
+          }
+        },
+        "head_check_mm": 2.8308544096624955,
+        "worst_wrist_hold_mm": 3.356288005598782
+      },
+      {
+        "seed": 113,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.412 > 2.0",
+          "head tilt p95 px 2.412 > 2.0",
+          "left worst tilt frame p95 px 5.627 > 2.0",
+          "left tilt p95 px 4.992 > 2.0",
+          "right worst tilt frame p95 px 6.427 > 2.0",
+          "right tilt p95 px 5.978 > 2.0",
+          "head_fit_0.png p95 px 2.483 > 2.0",
+          "head_fit p95 px 2.483 > 2.0",
+          "left_fit_0.png p95 px 5.650 > 2.0",
+          "left_fit_1.png p95 px 3.374 > 2.0",
+          "left_fit_2.png p95 px 3.038 > 2.0",
+          "left_fit_3.png p95 px 3.116 > 2.0",
+          "left_fit_4.png p95 px 2.558 > 2.0",
+          "left_fit_5.png p95 px 4.402 > 2.0",
+          "left_fit_6.png p95 px 4.600 > 2.0",
+          "left_fit_7.png p95 px 3.499 > 2.0",
+          "left_fit_8.png p95 px 2.324 > 2.0",
+          "left_fit_9.png p95 px 3.320 > 2.0",
+          "left_fit_10.png p95 px 4.966 > 2.0",
+          "left_fit_11.png p95 px 5.188 > 2.0",
+          "left_fit p95 px 4.505 > 2.0",
+          "left_hold_0.png p95 px 4.307 > 2.0",
+          "left_hold_1.png p95 px 5.493 > 2.0",
+          "left_hold_2.png p95 px 8.080 > 2.0",
+          "left_hold_3.png p95 px 6.451 > 2.0",
+          "left_hold p95 px 6.875 > 2.0",
+          "right_fit_0.png p95 px 5.717 > 2.0",
+          "right_fit_1.png p95 px 4.505 > 2.0",
+          "right_fit_2.png p95 px 5.421 > 2.0",
+          "right_fit_3.png p95 px 2.713 > 2.0",
+          "right_fit_4.png p95 px 8.933 > 2.0",
+          "right_fit_5.png p95 px 6.192 > 2.0",
+          "right_fit_6.png p95 px 2.923 > 2.0",
+          "right_fit_7.png p95 px 3.372 > 2.0",
+          "right_fit_8.png p95 px 4.616 > 2.0",
+          "right_fit_9.png p95 px 2.919 > 2.0",
+          "right_fit_10.png p95 px 2.620 > 2.0",
+          "right_fit_11.png p95 px 5.529 > 2.0",
+          "right_fit p95 px 5.955 > 2.0",
+          "right_hold_0.png p95 px 2.522 > 2.0",
+          "right_hold_1.png p95 px 3.705 > 2.0",
+          "right_hold_2.png p95 px 3.257 > 2.0",
+          "right_hold_3.png p95 px 6.837 > 2.0",
+          "right_hold p95 px 5.988 > 2.0",
+          "head_check_0.png p95 px 2.615 > 2.0",
+          "head_check p95 px 2.615 > 2.0",
+          "left_check_0.png p95 px 3.984 > 2.0",
+          "left_check_1.png p95 px 4.165 > 2.0",
+          "left_check_2.png p95 px 4.954 > 2.0",
+          "left_check_3.png p95 px 4.708 > 2.0",
+          "left_check p95 px 4.616 > 2.0",
+          "right_check_0.png p95 px 4.439 > 2.0",
+          "right_check_1.png p95 px 3.191 > 2.0",
+          "right_check_2.png p95 px 3.091 > 2.0",
+          "right_check_3.png p95 px 3.697 > 2.0",
+          "right_check p95 px 4.051 > 2.0"
+        ],
+        "grid_p95_mm": 3.6285891727985513,
+        "known_pose_error": {
+          "head": {
+            "mm": 9.05324626126605,
+            "deg": 0.7180263935144303
+          },
+          "left": {
+            "mm": 5.367669392045474,
+            "deg": 0.7056789787822406
+          },
+          "right": {
+            "mm": 2.4844118268183326,
+            "deg": 0.516860051672471
+          }
+        },
+        "head_check_mm": 2.219997135640432,
+        "worst_wrist_hold_mm": 3.2717101249327967
+      },
+      {
+        "seed": 114,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.332 > 2.0",
+          "head tilt p95 px 2.332 > 2.0",
+          "left worst tilt frame p95 px 5.924 > 2.0",
+          "left tilt p95 px 5.138 > 2.0",
+          "right worst tilt frame p95 px 6.698 > 2.0",
+          "right tilt p95 px 5.864 > 2.0",
+          "head_fit_0.png p95 px 2.833 > 2.0",
+          "head_fit p95 px 2.833 > 2.0",
+          "left_fit_0.png p95 px 4.946 > 2.0",
+          "left_fit_1.png p95 px 3.058 > 2.0",
+          "left_fit_2.png p95 px 4.878 > 2.0",
+          "left_fit_3.png p95 px 4.238 > 2.0",
+          "left_fit_4.png p95 px 3.989 > 2.0",
+          "left_fit_5.png p95 px 5.827 > 2.0",
+          "left_fit_6.png p95 px 3.370 > 2.0",
+          "left_fit_7.png p95 px 6.782 > 2.0",
+          "left_fit_8.png p95 px 6.317 > 2.0",
+          "left_fit_8.png p95 mm 4.276 > 4.0",
+          "left_fit_9.png p95 px 3.728 > 2.0",
+          "left_fit_10.png p95 px 5.282 > 2.0",
+          "left_fit_11.png p95 px 5.295 > 2.0",
+          "left_fit p95 px 5.641 > 2.0",
+          "left_hold_0.png p95 px 3.170 > 2.0",
+          "left_hold_1.png p95 px 3.993 > 2.0",
+          "left_hold_2.png p95 px 3.428 > 2.0",
+          "left_hold_3.png p95 px 3.205 > 2.0",
+          "left_hold p95 px 3.541 > 2.0",
+          "right_fit_0.png p95 px 3.449 > 2.0",
+          "right_fit_1.png p95 px 5.995 > 2.0",
+          "right_fit_2.png p95 px 5.944 > 2.0",
+          "right_fit_2.png p95 mm 4.089 > 4.0",
+          "right_fit_3.png p95 px 4.338 > 2.0",
+          "right_fit_4.png p95 px 4.917 > 2.0",
+          "right_fit_5.png p95 px 5.916 > 2.0",
+          "right_fit_6.png p95 px 5.456 > 2.0",
+          "right_fit_7.png p95 px 2.808 > 2.0",
+          "right_fit_8.png p95 px 4.077 > 2.0",
+          "right_fit_9.png p95 px 9.218 > 2.0",
+          "right_fit_9.png p95 mm 5.466 > 4.0",
+          "right_fit_10.png p95 px 2.984 > 2.0",
+          "right_fit_11.png p95 px 5.353 > 2.0",
+          "right_fit_11.png p95 mm 4.053 > 4.0",
+          "right_fit p95 px 7.327 > 2.0",
+          "right_fit p95 mm 4.523 > 4.0",
+          "right_hold_0.png p95 px 10.474 > 2.0",
+          "right_hold_0.png p95 mm 4.521 > 4.0",
+          "right_hold_1.png p95 px 3.071 > 2.0",
+          "right_hold_1.png p95 mm 4.126 > 4.0",
+          "right_hold_2.png p95 px 7.762 > 2.0",
+          "right_hold_3.png p95 px 3.260 > 2.0",
+          "right_hold p95 px 9.052 > 2.0",
+          "right_hold p95 mm 4.224 > 4.0",
+          "head_check_0.png p95 px 2.819 > 2.0",
+          "head_check p95 px 2.819 > 2.0",
+          "left_check_0.png p95 px 6.259 > 2.0",
+          "left_check_1.png p95 px 6.789 > 2.0",
+          "left_check_2.png p95 px 4.386 > 2.0",
+          "left_check_3.png p95 px 5.727 > 2.0",
+          "left_check p95 px 6.524 > 2.0",
+          "right_check_0.png p95 px 5.983 > 2.0",
+          "right_check_1.png p95 px 2.877 > 2.0",
+          "right_check_2.png p95 px 5.283 > 2.0",
+          "right_check_3.png p95 px 3.753 > 2.0",
+          "right_check p95 px 5.192 > 2.0"
+        ],
+        "grid_p95_mm": 3.7633567869816575,
+        "known_pose_error": {
+          "head": {
+            "mm": 8.551666080434822,
+            "deg": 0.5382437147976118
+          },
+          "left": {
+            "mm": 5.350537171616916,
+            "deg": 0.7832962478050153
+          },
+          "right": {
+            "mm": 3.944804104967415,
+            "deg": 0.4966968797195899
+          }
+        },
+        "head_check_mm": 2.4884716182379547,
+        "worst_wrist_hold_mm": 4.223977465937441
+      },
+      {
+        "seed": 115,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.094 > 2.0",
+          "head tilt p95 px 2.094 > 2.0",
+          "left worst tilt frame p95 px 5.971 > 2.0",
+          "left tilt p95 px 5.596 > 2.0",
+          "right worst tilt frame p95 px 4.603 > 2.0",
+          "right tilt p95 px 4.222 > 2.0",
+          "head_fit_0.png p95 px 2.216 > 2.0",
+          "head_fit p95 px 2.216 > 2.0",
+          "left_fit_0.png p95 px 5.905 > 2.0",
+          "left_fit_1.png p95 px 5.071 > 2.0",
+          "left_fit_2.png p95 px 4.063 > 2.0",
+          "left_fit_3.png p95 px 2.949 > 2.0",
+          "left_fit_4.png p95 px 5.956 > 2.0",
+          "left_fit_5.png p95 px 2.876 > 2.0",
+          "left_fit_6.png p95 px 3.115 > 2.0",
+          "left_fit_7.png p95 px 2.871 > 2.0",
+          "left_fit_8.png p95 px 5.504 > 2.0",
+          "left_fit_9.png p95 px 4.894 > 2.0",
+          "left_fit_10.png p95 px 4.135 > 2.0",
+          "left_fit_11.png p95 px 4.322 > 2.0",
+          "left_fit p95 px 5.453 > 2.0",
+          "left_hold_0.png p95 px 9.900 > 2.0",
+          "left_hold_1.png p95 px 6.878 > 2.0",
+          "left_hold_2.png p95 px 5.228 > 2.0",
+          "left_hold_3.png p95 px 4.497 > 2.0",
+          "left_hold p95 px 7.621 > 2.0",
+          "right_fit_0.png p95 px 3.579 > 2.0",
+          "right_fit_1.png p95 px 3.604 > 2.0",
+          "right_fit_2.png p95 px 4.837 > 2.0",
+          "right_fit_3.png p95 px 3.344 > 2.0",
+          "right_fit_4.png p95 px 5.949 > 2.0",
+          "right_fit_5.png p95 px 5.953 > 2.0",
+          "right_fit_6.png p95 px 4.985 > 2.0",
+          "right_fit_7.png p95 px 6.085 > 2.0",
+          "right_fit_8.png p95 px 4.154 > 2.0",
+          "right_fit_9.png p95 px 3.395 > 2.0",
+          "right_fit_10.png p95 px 4.705 > 2.0",
+          "right_fit_11.png p95 px 7.201 > 2.0",
+          "right_fit p95 px 5.903 > 2.0",
+          "right_hold_0.png p95 px 3.806 > 2.0",
+          "right_hold_1.png p95 px 6.785 > 2.0",
+          "right_hold_2.png p95 px 7.070 > 2.0",
+          "right_hold_3.png p95 px 6.446 > 2.0",
+          "right_hold p95 px 6.593 > 2.0",
+          "head_check_0.png p95 px 3.389 > 2.0",
+          "head_check p95 px 3.389 > 2.0",
+          "left_check_0.png p95 px 3.061 > 2.0",
+          "left_check_1.png p95 px 3.834 > 2.0",
+          "left_check_2.png p95 px 5.105 > 2.0",
+          "left_check_3.png p95 px 6.358 > 2.0",
+          "left_check p95 px 5.461 > 2.0",
+          "right_check_0.png p95 px 5.667 > 2.0",
+          "right_check_1.png p95 px 5.087 > 2.0",
+          "right_check_2.png p95 px 5.996 > 2.0",
+          "right_check_3.png p95 px 5.595 > 2.0",
+          "right_check p95 px 5.663 > 2.0"
+        ],
+        "grid_p95_mm": 3.244753379731564,
+        "known_pose_error": {
+          "head": {
+            "mm": 12.174433276581077,
+            "deg": 0.8971646588793968
+          },
+          "left": {
+            "mm": 2.4683040975521844,
+            "deg": 0.281603485192835
+          },
+          "right": {
+            "mm": 4.47179790986604,
+            "deg": 0.5182894750086802
+          }
+        },
+        "head_check_mm": 3.006641679400422,
+        "worst_wrist_hold_mm": 3.4350090560675084
+      },
+      {
+        "seed": 116,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.211 > 2.0",
+          "head tilt p95 px 2.211 > 2.0",
+          "left worst tilt frame p95 px 5.038 > 2.0",
+          "left tilt p95 px 4.722 > 2.0",
+          "right worst tilt frame p95 px 6.669 > 2.0",
+          "right tilt p95 px 5.958 > 2.0",
+          "head_fit_0.png p95 px 2.031 > 2.0",
+          "head_fit p95 px 2.031 > 2.0",
+          "left_fit_0.png p95 px 4.254 > 2.0",
+          "left_fit_1.png p95 px 6.008 > 2.0",
+          "left_fit_2.png p95 px 3.423 > 2.0",
+          "left_fit_3.png p95 px 3.074 > 2.0",
+          "left_fit_4.png p95 px 6.482 > 2.0",
+          "left_fit_5.png p95 px 3.537 > 2.0",
+          "left_fit_6.png p95 px 5.013 > 2.0",
+          "left_fit_7.png p95 px 3.103 > 2.0",
+          "left_fit_8.png p95 px 4.489 > 2.0",
+          "left_fit_9.png p95 px 4.662 > 2.0",
+          "left_fit_10.png p95 px 3.962 > 2.0",
+          "left_fit_11.png p95 px 4.424 > 2.0",
+          "left_fit p95 px 5.130 > 2.0",
+          "left_hold_0.png p95 px 3.763 > 2.0",
+          "left_hold_1.png p95 px 3.600 > 2.0",
+          "left_hold_2.png p95 px 3.364 > 2.0",
+          "left_hold_3.png p95 px 4.426 > 2.0",
+          "left_hold p95 px 3.854 > 2.0",
+          "right_fit_0.png p95 px 2.393 > 2.0",
+          "right_fit_1.png p95 px 3.044 > 2.0",
+          "right_fit_2.png p95 px 4.566 > 2.0",
+          "right_fit_3.png p95 px 4.379 > 2.0",
+          "right_fit_4.png p95 px 3.594 > 2.0",
+          "right_fit_5.png p95 px 2.731 > 2.0",
+          "right_fit_6.png p95 px 2.770 > 2.0",
+          "right_fit_7.png p95 px 3.036 > 2.0",
+          "right_fit_8.png p95 px 3.988 > 2.0",
+          "right_fit_9.png p95 px 4.440 > 2.0",
+          "right_fit_10.png p95 px 3.012 > 2.0",
+          "right_fit_11.png p95 px 4.722 > 2.0",
+          "right_fit p95 px 4.050 > 2.0",
+          "right_hold_0.png p95 px 4.004 > 2.0",
+          "right_hold_1.png p95 px 5.189 > 2.0",
+          "right_hold_2.png p95 px 3.696 > 2.0",
+          "right_hold_3.png p95 px 3.904 > 2.0",
+          "right_hold p95 px 4.442 > 2.0",
+          "head_check_0.png p95 px 2.502 > 2.0",
+          "head_check p95 px 2.502 > 2.0",
+          "left_check_0.png p95 px 3.389 > 2.0",
+          "left_check_1.png p95 px 7.309 > 2.0",
+          "left_check_2.png p95 px 7.571 > 2.0",
+          "left_check_2.png p95 mm 4.118 > 4.0",
+          "left_check_3.png p95 px 2.956 > 2.0",
+          "left_check p95 px 6.750 > 2.0",
+          "right_check_0.png p95 px 3.461 > 2.0",
+          "right_check_1.png p95 px 5.470 > 2.0",
+          "right_check_2.png p95 px 6.024 > 2.0",
+          "right_check_3.png p95 px 6.150 > 2.0",
+          "right_check p95 px 5.985 > 2.0"
+        ],
+        "grid_p95_mm": 3.21318028039323,
+        "known_pose_error": {
+          "head": {
+            "mm": 10.386797126715969,
+            "deg": 0.7475628649042659
+          },
+          "left": {
+            "mm": 2.980602116647399,
+            "deg": 0.32554201192330523
+          },
+          "right": {
+            "mm": 1.0204282422062496,
+            "deg": 0.13824470152642726
+          }
+        },
+        "head_check_mm": 2.318897872323352,
+        "worst_wrist_hold_mm": 2.2376995337700882
+      },
+      {
+        "seed": 117,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.805 > 2.0",
+          "head tilt p95 px 2.805 > 2.0",
+          "left worst tilt frame p95 px 6.055 > 2.0",
+          "left tilt p95 px 5.324 > 2.0",
+          "right worst tilt frame p95 px 4.981 > 2.0",
+          "right tilt p95 px 4.001 > 2.0",
+          "head_fit_0.png p95 px 2.227 > 2.0",
+          "head_fit p95 px 2.227 > 2.0",
+          "left_fit_0.png p95 px 3.971 > 2.0",
+          "left_fit_1.png p95 px 4.723 > 2.0",
+          "left_fit_2.png p95 px 2.948 > 2.0",
+          "left_fit_3.png p95 px 4.160 > 2.0",
+          "left_fit_4.png p95 px 4.390 > 2.0",
+          "left_fit_5.png p95 px 6.245 > 2.0",
+          "left_fit_6.png p95 px 4.075 > 2.0",
+          "left_fit_7.png p95 px 5.729 > 2.0",
+          "left_fit_8.png p95 px 4.354 > 2.0",
+          "left_fit_9.png p95 px 4.319 > 2.0",
+          "left_fit_10.png p95 px 2.851 > 2.0",
+          "left_fit_11.png p95 px 7.157 > 2.0",
+          "left_fit p95 px 5.266 > 2.0",
+          "left_hold_0.png p95 px 3.830 > 2.0",
+          "left_hold_1.png p95 px 3.294 > 2.0",
+          "left_hold_2.png p95 px 3.957 > 2.0",
+          "left_hold_3.png p95 px 5.245 > 2.0",
+          "left_hold p95 px 4.486 > 2.0",
+          "right_fit_0.png p95 px 3.680 > 2.0",
+          "right_fit_1.png p95 px 4.519 > 2.0",
+          "right_fit_2.png p95 px 5.056 > 2.0",
+          "right_fit_3.png p95 px 5.629 > 2.0",
+          "right_fit_4.png p95 px 4.008 > 2.0",
+          "right_fit_5.png p95 px 3.672 > 2.0",
+          "right_fit_6.png p95 px 3.262 > 2.0",
+          "right_fit_7.png p95 px 3.112 > 2.0",
+          "right_fit_8.png p95 px 2.597 > 2.0",
+          "right_fit_9.png p95 px 3.799 > 2.0",
+          "right_fit_10.png p95 px 3.902 > 2.0",
+          "right_fit_11.png p95 px 5.147 > 2.0",
+          "right_fit p95 px 4.538 > 2.0",
+          "right_hold_0.png p95 px 6.413 > 2.0",
+          "right_hold_1.png p95 px 2.987 > 2.0",
+          "right_hold_2.png p95 px 3.892 > 2.0",
+          "right_hold_3.png p95 px 4.776 > 2.0",
+          "right_hold p95 px 5.419 > 2.0",
+          "head_check_0.png p95 px 2.238 > 2.0",
+          "head_check p95 px 2.238 > 2.0",
+          "left_check_0.png p95 px 5.425 > 2.0",
+          "left_check_1.png p95 px 5.734 > 2.0",
+          "left_check_2.png p95 px 4.905 > 2.0",
+          "left_check_3.png p95 px 3.134 > 2.0",
+          "left_check p95 px 5.442 > 2.0",
+          "right_check_0.png p95 px 4.351 > 2.0",
+          "right_check_1.png p95 px 5.360 > 2.0",
+          "right_check_2.png p95 px 3.843 > 2.0",
+          "right_check_3.png p95 px 2.452 > 2.0",
+          "right_check p95 px 4.671 > 2.0"
+        ],
+        "grid_p95_mm": 5.3949308405357925,
+        "known_pose_error": {
+          "head": {
+            "mm": 18.26396349227033,
+            "deg": 1.380362812906319
+          },
+          "left": {
+            "mm": 3.027755226114585,
+            "deg": 0.38405196166412514
+          },
+          "right": {
+            "mm": 1.7952668515896721,
+            "deg": 0.29504157893978417
+          }
+        },
+        "head_check_mm": 2.5282451770840484,
+        "worst_wrist_hold_mm": 3.182497695062767
+      },
+      {
+        "seed": 118,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.091 > 2.0",
+          "head tilt p95 px 2.091 > 2.0",
+          "left worst tilt frame p95 px 4.545 > 2.0",
+          "left tilt p95 px 4.492 > 2.0",
+          "right worst tilt frame p95 px 13.050 > 2.0",
+          "right tilt p95 px 11.060 > 2.0",
+          "head_fit_0.png p95 px 2.733 > 2.0",
+          "head_fit p95 px 2.733 > 2.0",
+          "left_fit_0.png p95 px 2.757 > 2.0",
+          "left_fit_1.png p95 px 3.561 > 2.0",
+          "left_fit_2.png p95 px 4.716 > 2.0",
+          "left_fit_3.png p95 px 4.808 > 2.0",
+          "left_fit_4.png p95 px 5.060 > 2.0",
+          "left_fit_5.png p95 px 2.416 > 2.0",
+          "left_fit_6.png p95 px 4.654 > 2.0",
+          "left_fit_7.png p95 px 4.324 > 2.0",
+          "left_fit_8.png p95 px 4.932 > 2.0",
+          "left_fit_9.png p95 px 2.922 > 2.0",
+          "left_fit_10.png p95 px 5.009 > 2.0",
+          "left_fit_11.png p95 px 5.126 > 2.0",
+          "left_fit p95 px 4.830 > 2.0",
+          "left_hold_0.png p95 px 6.773 > 2.0",
+          "left_hold_1.png p95 px 4.339 > 2.0",
+          "left_hold_2.png p95 px 3.714 > 2.0",
+          "left_hold_3.png p95 px 4.374 > 2.0",
+          "left_hold p95 px 6.097 > 2.0",
+          "right_fit_0.png p95 px 5.642 > 2.0",
+          "right_fit_1.png p95 px 3.188 > 2.0",
+          "right_fit_2.png p95 px 7.564 > 2.0",
+          "right_fit_3.png p95 px 5.189 > 2.0",
+          "right_fit_4.png p95 px 6.735 > 2.0",
+          "right_fit_5.png p95 px 3.673 > 2.0",
+          "right_fit_6.png p95 px 5.593 > 2.0",
+          "right_fit_7.png p95 px 2.563 > 2.0",
+          "right_fit_8.png p95 px 4.651 > 2.0",
+          "right_fit_9.png p95 px 7.063 > 2.0",
+          "right_fit_10.png p95 px 6.113 > 2.0",
+          "right_fit_11.png p95 px 7.742 > 2.0",
+          "right_fit p95 px 6.738 > 2.0",
+          "right_hold_0.png p95 px 7.942 > 2.0",
+          "right_hold_1.png p95 px 6.840 > 2.0",
+          "right_hold_2.png p95 px 7.537 > 2.0",
+          "right_hold_3.png p95 px 3.670 > 2.0",
+          "right_hold p95 px 7.523 > 2.0",
+          "head_check_0.png p95 px 3.317 > 2.0",
+          "head_check p95 px 3.317 > 2.0",
+          "left_check_0.png p95 px 5.240 > 2.0",
+          "left_check_1.png p95 px 3.864 > 2.0",
+          "left_check_2.png p95 px 4.571 > 2.0",
+          "left_check_3.png p95 px 5.441 > 2.0",
+          "left_check p95 px 5.152 > 2.0",
+          "right_check_0.png p95 px 6.986 > 2.0",
+          "right_check_1.png p95 px 3.336 > 2.0",
+          "right_check_2.png p95 px 8.769 > 2.0",
+          "right_check_2.png p95 mm 4.662 > 4.0",
+          "right_check_3.png p95 px 7.482 > 2.0",
+          "right_check_3.png p95 mm 4.119 > 4.0",
+          "right_check p95 px 8.470 > 2.0",
+          "right_check p95 mm 4.255 > 4.0"
+        ],
+        "grid_p95_mm": 6.089256777673787,
+        "known_pose_error": {
+          "head": {
+            "mm": 14.404960617500388,
+            "deg": 1.0229884586772522
+          },
+          "left": {
+            "mm": 1.457871493648517,
+            "deg": 0.3675759036754253
+          },
+          "right": {
+            "mm": 6.94268649859908,
+            "deg": 0.6648190168276102
+          }
+        },
+        "head_check_mm": 2.8970790323459,
+        "worst_wrist_hold_mm": 3.686101752757625
+      },
+      {
+        "seed": 119,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.270 > 2.0",
+          "head tilt p95 px 2.270 > 2.0",
+          "left worst tilt frame p95 px 7.567 > 2.0",
+          "left tilt p95 px 6.742 > 2.0",
+          "right worst tilt frame p95 px 4.399 > 2.0",
+          "right tilt p95 px 3.992 > 2.0",
+          "head_fit_0.png p95 px 2.438 > 2.0",
+          "head_fit p95 px 2.438 > 2.0",
+          "left_fit_0.png p95 px 5.223 > 2.0",
+          "left_fit_1.png p95 px 3.384 > 2.0",
+          "left_fit_2.png p95 px 3.969 > 2.0",
+          "left_fit_3.png p95 px 5.013 > 2.0",
+          "left_fit_4.png p95 px 7.898 > 2.0",
+          "left_fit_5.png p95 px 8.691 > 2.0",
+          "left_fit_5.png p95 mm 4.707 > 4.0",
+          "left_fit_6.png p95 px 2.538 > 2.0",
+          "left_fit_7.png p95 px 7.401 > 2.0",
+          "left_fit_7.png p95 mm 4.146 > 4.0",
+          "left_fit_8.png p95 px 5.121 > 2.0",
+          "left_fit_9.png p95 px 5.733 > 2.0",
+          "left_fit_10.png p95 px 3.868 > 2.0",
+          "left_fit_11.png p95 px 2.865 > 2.0",
+          "left_fit p95 px 7.002 > 2.0",
+          "left_hold_0.png p95 px 3.719 > 2.0",
+          "left_hold_1.png p95 px 4.913 > 2.0",
+          "left_hold_2.png p95 px 5.051 > 2.0",
+          "left_hold_3.png p95 px 4.323 > 2.0",
+          "left_hold p95 px 4.771 > 2.0",
+          "right_fit_0.png p95 px 3.048 > 2.0",
+          "right_fit_1.png p95 px 6.458 > 2.0",
+          "right_fit_2.png p95 px 2.601 > 2.0",
+          "right_fit_3.png p95 px 3.872 > 2.0",
+          "right_fit_4.png p95 px 4.780 > 2.0",
+          "right_fit_5.png p95 px 4.708 > 2.0",
+          "right_fit_6.png p95 px 6.737 > 2.0",
+          "right_fit_7.png p95 px 6.747 > 2.0",
+          "right_fit_8.png p95 px 3.933 > 2.0",
+          "right_fit_9.png p95 px 7.227 > 2.0",
+          "right_fit_10.png p95 px 6.909 > 2.0",
+          "right_fit_11.png p95 px 2.969 > 2.0",
+          "right_fit p95 px 6.196 > 2.0",
+          "right_hold_0.png p95 px 6.029 > 2.0",
+          "right_hold_1.png p95 px 8.786 > 2.0",
+          "right_hold_2.png p95 px 4.027 > 2.0",
+          "right_hold_3.png p95 px 5.330 > 2.0",
+          "right_hold p95 px 8.092 > 2.0",
+          "head_check_0.png p95 px 2.519 > 2.0",
+          "head_check p95 px 2.519 > 2.0",
+          "left_check_0.png p95 px 4.664 > 2.0",
+          "left_check_1.png p95 px 7.000 > 2.0",
+          "left_check_2.png p95 px 5.177 > 2.0",
+          "left_check_3.png p95 px 3.424 > 2.0",
+          "left_check p95 px 6.048 > 2.0",
+          "right_check_0.png p95 px 9.131 > 2.0",
+          "right_check_0.png p95 mm 4.220 > 4.0",
+          "right_check_1.png p95 px 7.991 > 2.0",
+          "right_check_1.png p95 mm 4.466 > 4.0",
+          "right_check_2.png p95 px 6.509 > 2.0",
+          "right_check_3.png p95 px 2.990 > 2.0",
+          "right_check p95 px 8.072 > 2.0",
+          "right_check p95 mm 4.119 > 4.0"
+        ],
+        "grid_p95_mm": 3.4769704640534598,
+        "known_pose_error": {
+          "head": {
+            "mm": 12.576871374201929,
+            "deg": 1.049918305980666
+          },
+          "left": {
+            "mm": 4.381525354427262,
+            "deg": 0.7049037508446936
+          },
+          "right": {
+            "mm": 2.4080311680347983,
+            "deg": 0.20391757400041519
+          }
+        },
+        "head_check_mm": 2.1235042883631103,
+        "worst_wrist_hold_mm": 3.4063340192286975
+      },
+      {
+        "seed": 120,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.739 > 2.0",
+          "head tilt p95 px 2.739 > 2.0",
+          "left worst tilt frame p95 px 6.367 > 2.0",
+          "left tilt p95 px 6.179 > 2.0",
+          "right worst tilt frame p95 px 7.528 > 2.0",
+          "right tilt p95 px 6.518 > 2.0",
+          "head_fit_0.png p95 px 2.529 > 2.0",
+          "head_fit p95 px 2.529 > 2.0",
+          "left_fit_0.png p95 px 3.361 > 2.0",
+          "left_fit_1.png p95 px 3.819 > 2.0",
+          "left_fit_2.png p95 px 6.024 > 2.0",
+          "left_fit_3.png p95 px 3.949 > 2.0",
+          "left_fit_4.png p95 px 3.414 > 2.0",
+          "left_fit_5.png p95 px 3.602 > 2.0",
+          "left_fit_6.png p95 px 9.419 > 2.0",
+          "left_fit_6.png p95 mm 4.015 > 4.0",
+          "left_fit_7.png p95 px 3.303 > 2.0",
+          "left_fit_8.png p95 px 6.305 > 2.0",
+          "left_fit_9.png p95 px 4.216 > 2.0",
+          "left_fit_10.png p95 px 4.031 > 2.0",
+          "left_fit_11.png p95 px 6.077 > 2.0",
+          "left_fit p95 px 6.154 > 2.0",
+          "left_hold_0.png p95 px 4.587 > 2.0",
+          "left_hold_1.png p95 px 5.410 > 2.0",
+          "left_hold_2.png p95 px 4.474 > 2.0",
+          "left_hold_3.png p95 px 3.965 > 2.0",
+          "left_hold p95 px 4.982 > 2.0",
+          "right_fit_0.png p95 px 6.979 > 2.0",
+          "right_fit_1.png p95 px 3.946 > 2.0",
+          "right_fit_2.png p95 px 6.790 > 2.0",
+          "right_fit_3.png p95 px 4.942 > 2.0",
+          "right_fit_4.png p95 px 6.200 > 2.0",
+          "right_fit_5.png p95 px 3.194 > 2.0",
+          "right_fit_6.png p95 px 4.682 > 2.0",
+          "right_fit_7.png p95 px 4.173 > 2.0",
+          "right_fit_8.png p95 px 3.364 > 2.0",
+          "right_fit_9.png p95 px 3.852 > 2.0",
+          "right_fit_10.png p95 px 4.579 > 2.0",
+          "right_fit_11.png p95 px 4.644 > 2.0",
+          "right_fit p95 px 5.779 > 2.0",
+          "right_hold_0.png p95 px 3.437 > 2.0",
+          "right_hold_1.png p95 px 3.838 > 2.0",
+          "right_hold_2.png p95 px 3.118 > 2.0",
+          "right_hold_3.png p95 px 3.790 > 2.0",
+          "right_hold p95 px 3.637 > 2.0",
+          "head_check_0.png p95 px 3.115 > 2.0",
+          "head_check p95 px 3.115 > 2.0",
+          "left_check_0.png p95 px 2.660 > 2.0",
+          "left_check_1.png p95 px 5.077 > 2.0",
+          "left_check_2.png p95 px 3.838 > 2.0",
+          "left_check_3.png p95 px 5.709 > 2.0",
+          "left_check p95 px 5.079 > 2.0",
+          "right_check_0.png p95 px 2.774 > 2.0",
+          "right_check_1.png p95 px 10.356 > 2.0",
+          "right_check_1.png p95 mm 4.341 > 4.0",
+          "right_check_2.png p95 px 4.071 > 2.0",
+          "right_check_3.png p95 px 6.574 > 2.0",
+          "right_check p95 px 8.027 > 2.0"
+        ],
+        "grid_p95_mm": 2.930541738998068,
+        "known_pose_error": {
+          "head": {
+            "mm": 9.257549018223228,
+            "deg": 0.7573178628701396
+          },
+          "left": {
+            "mm": 5.029964217326663,
+            "deg": 0.6887632161341126
+          },
+          "right": {
+            "mm": 1.9079452868927385,
+            "deg": 0.3025515832371734
+          }
+        },
+        "head_check_mm": 2.5373848646714605,
+        "worst_wrist_hold_mm": 2.7575629414164586
+      },
+      {
+        "seed": 121,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.161 > 2.0",
+          "head tilt p95 px 2.161 > 2.0",
+          "left worst tilt frame p95 px 7.120 > 2.0",
+          "left tilt p95 px 6.412 > 2.0",
+          "right worst tilt frame p95 px 4.965 > 2.0",
+          "right tilt p95 px 4.352 > 2.0",
+          "head_fit_0.png p95 px 2.482 > 2.0",
+          "head_fit p95 px 2.482 > 2.0",
+          "left_fit_0.png p95 px 3.608 > 2.0",
+          "left_fit_1.png p95 px 9.383 > 2.0",
+          "left_fit_1.png p95 mm 4.941 > 4.0",
+          "left_fit_2.png p95 px 6.533 > 2.0",
+          "left_fit_3.png p95 px 7.525 > 2.0",
+          "left_fit_4.png p95 px 3.537 > 2.0",
+          "left_fit_5.png p95 px 3.872 > 2.0",
+          "left_fit_6.png p95 px 5.228 > 2.0",
+          "left_fit_7.png p95 px 3.636 > 2.0",
+          "left_fit_8.png p95 px 3.783 > 2.0",
+          "left_fit_9.png p95 px 4.474 > 2.0",
+          "left_fit_10.png p95 px 5.158 > 2.0",
+          "left_fit_11.png p95 px 4.426 > 2.0",
+          "left_fit p95 px 7.375 > 2.0",
+          "left_hold_0.png p95 px 3.238 > 2.0",
+          "left_hold_1.png p95 px 4.318 > 2.0",
+          "left_hold_2.png p95 px 3.769 > 2.0",
+          "left_hold_3.png p95 px 6.056 > 2.0",
+          "left_hold p95 px 5.049 > 2.0",
+          "right_fit_0.png p95 px 3.772 > 2.0",
+          "right_fit_1.png p95 px 7.871 > 2.0",
+          "right_fit_1.png p95 mm 4.824 > 4.0",
+          "right_fit_2.png p95 px 3.934 > 2.0",
+          "right_fit_3.png p95 px 4.730 > 2.0",
+          "right_fit_4.png p95 px 2.833 > 2.0",
+          "right_fit_5.png p95 px 3.484 > 2.0",
+          "right_fit_6.png p95 px 6.514 > 2.0",
+          "right_fit_7.png p95 px 5.553 > 2.0",
+          "right_fit_8.png p95 px 5.655 > 2.0",
+          "right_fit_9.png p95 px 3.787 > 2.0",
+          "right_fit_10.png p95 px 3.397 > 2.0",
+          "right_fit_11.png p95 px 3.636 > 2.0",
+          "right_fit p95 px 6.057 > 2.0",
+          "right_hold_0.png p95 px 7.195 > 2.0",
+          "right_hold_1.png p95 px 4.565 > 2.0",
+          "right_hold_2.png p95 px 2.991 > 2.0",
+          "right_hold_3.png p95 px 9.029 > 2.0",
+          "right_hold p95 px 8.434 > 2.0",
+          "head_check_0.png p95 px 2.980 > 2.0",
+          "head_check p95 px 2.980 > 2.0",
+          "left_check_0.png p95 px 4.836 > 2.0",
+          "left_check_1.png p95 px 4.655 > 2.0",
+          "left_check_2.png p95 px 5.464 > 2.0",
+          "left_check_3.png p95 px 5.985 > 2.0",
+          "left_check p95 px 5.541 > 2.0",
+          "right_check_0.png p95 px 3.003 > 2.0",
+          "right_check_1.png p95 px 4.666 > 2.0",
+          "right_check_2.png p95 px 3.295 > 2.0",
+          "right_check_3.png p95 px 7.298 > 2.0",
+          "right_check p95 px 6.192 > 2.0"
+        ],
+        "grid_p95_mm": 2.0427166618697465,
+        "known_pose_error": {
+          "head": {
+            "mm": 5.692942644077401,
+            "deg": 0.3588237301557609
+          },
+          "left": {
+            "mm": 7.164395964863655,
+            "deg": 0.8960371928310542
+          },
+          "right": {
+            "mm": 5.792827752987524,
+            "deg": 0.652304599594634
+          }
+        },
+        "head_check_mm": 2.59123320199468,
+        "worst_wrist_hold_mm": 3.594642770673776
+      },
+      {
+        "seed": 122,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.385 > 2.0",
+          "head tilt p95 px 2.385 > 2.0",
+          "left worst tilt frame p95 px 6.485 > 2.0",
+          "left tilt p95 px 6.201 > 2.0",
+          "right worst tilt frame p95 px 4.674 > 2.0",
+          "right tilt p95 px 3.964 > 2.0",
+          "head_fit_0.png p95 px 2.203 > 2.0",
+          "head_fit p95 px 2.203 > 2.0",
+          "left_fit_0.png p95 px 2.797 > 2.0",
+          "left_fit_1.png p95 px 3.759 > 2.0",
+          "left_fit_2.png p95 px 3.693 > 2.0",
+          "left_fit_3.png p95 px 5.061 > 2.0",
+          "left_fit_4.png p95 px 4.336 > 2.0",
+          "left_fit_5.png p95 px 4.798 > 2.0",
+          "left_fit_6.png p95 px 5.397 > 2.0",
+          "left_fit_7.png p95 px 2.916 > 2.0",
+          "left_fit_8.png p95 px 3.269 > 2.0",
+          "left_fit_9.png p95 px 5.409 > 2.0",
+          "left_fit_10.png p95 px 5.637 > 2.0",
+          "left_fit_11.png p95 px 2.595 > 2.0",
+          "left_fit p95 px 4.913 > 2.0",
+          "left_hold_0.png p95 px 3.533 > 2.0",
+          "left_hold_1.png p95 px 3.172 > 2.0",
+          "left_hold_2.png p95 px 6.496 > 2.0",
+          "left_hold_3.png p95 px 2.842 > 2.0",
+          "left_hold p95 px 5.888 > 2.0",
+          "right_fit_0.png p95 px 5.468 > 2.0",
+          "right_fit_1.png p95 px 5.259 > 2.0",
+          "right_fit_2.png p95 px 9.380 > 2.0",
+          "right_fit_2.png p95 mm 4.422 > 4.0",
+          "right_fit_3.png p95 px 3.753 > 2.0",
+          "right_fit_4.png p95 px 6.271 > 2.0",
+          "right_fit_5.png p95 px 2.942 > 2.0",
+          "right_fit_6.png p95 px 4.188 > 2.0",
+          "right_fit_7.png p95 px 3.811 > 2.0",
+          "right_fit_8.png p95 px 10.939 > 2.0",
+          "right_fit_8.png p95 mm 4.419 > 4.0",
+          "right_fit_9.png p95 px 3.349 > 2.0",
+          "right_fit_10.png p95 px 2.921 > 2.0",
+          "right_fit_11.png p95 px 4.808 > 2.0",
+          "right_fit p95 px 8.679 > 2.0",
+          "right_hold_0.png p95 px 4.272 > 2.0",
+          "right_hold_1.png p95 px 5.263 > 2.0",
+          "right_hold_2.png p95 px 7.130 > 2.0",
+          "right_hold_3.png p95 px 5.361 > 2.0",
+          "right_hold p95 px 6.199 > 2.0",
+          "head_check_0.png p95 px 2.839 > 2.0",
+          "head_check p95 px 2.839 > 2.0",
+          "left_check_0.png p95 px 4.688 > 2.0",
+          "left_check_1.png p95 px 2.811 > 2.0",
+          "left_check_2.png p95 px 4.899 > 2.0",
+          "left_check_3.png p95 px 4.177 > 2.0",
+          "left_check p95 px 4.514 > 2.0",
+          "right_check_0.png p95 px 3.781 > 2.0",
+          "right_check_1.png p95 px 2.736 > 2.0",
+          "right_check_2.png p95 px 6.292 > 2.0",
+          "right_check_3.png p95 px 2.916 > 2.0",
+          "right_check p95 px 5.186 > 2.0"
+        ],
+        "grid_p95_mm": 3.540119798877795,
+        "known_pose_error": {
+          "head": {
+            "mm": 4.858091431649308,
+            "deg": 0.6929119821501727
+          },
+          "left": {
+            "mm": 5.027485647189805,
+            "deg": 0.7387984990060324
+          },
+          "right": {
+            "mm": 4.97953940351721,
+            "deg": 0.679102614056746
+          }
+        },
+        "head_check_mm": 2.375831523692463,
+        "worst_wrist_hold_mm": 3.24468327943858
+      },
+      {
+        "seed": 123,
+        "passed": false,
+        "reasons": [
+          "head worst tilt frame p95 px 2.708 > 2.0",
+          "head tilt p95 px 2.708 > 2.0",
+          "left worst tilt frame p95 px 3.676 > 2.0",
+          "left tilt p95 px 3.436 > 2.0",
+          "right worst tilt frame p95 px 5.242 > 2.0",
+          "right tilt p95 px 4.502 > 2.0",
+          "head_fit_0.png p95 px 2.239 > 2.0",
+          "head_fit p95 px 2.239 > 2.0",
+          "left_fit_0.png p95 px 5.752 > 2.0",
+          "left_fit_1.png p95 px 4.511 > 2.0",
+          "left_fit_2.png p95 px 6.438 > 2.0",
+          "left_fit_3.png p95 px 4.288 > 2.0",
+          "left_fit_4.png p95 px 2.495 > 2.0",
+          "left_fit_5.png p95 px 4.951 > 2.0",
+          "left_fit_6.png p95 px 4.307 > 2.0",
+          "left_fit_7.png p95 px 7.462 > 2.0",
+          "left_fit_8.png p95 px 5.822 > 2.0",
+          "left_fit_9.png p95 px 3.081 > 2.0",
+          "left_fit_10.png p95 px 3.503 > 2.0",
+          "left_fit_11.png p95 px 5.233 > 2.0",
+          "left_fit p95 px 5.787 > 2.0",
+          "left_hold_0.png p95 px 4.180 > 2.0",
+          "left_hold_1.png p95 px 10.194 > 2.0",
+          "left_hold_1.png p95 mm 4.635 > 4.0",
+          "left_hold_2.png p95 px 3.081 > 2.0",
+          "left_hold_3.png p95 px 4.536 > 2.0",
+          "left_hold p95 px 9.469 > 2.0",
+          "left_hold p95 mm 4.257 > 4.0",
+          "right_fit_0.png p95 px 3.502 > 2.0",
+          "right_fit_1.png p95 px 4.231 > 2.0",
+          "right_fit_2.png p95 px 3.634 > 2.0",
+          "right_fit_3.png p95 px 5.779 > 2.0",
+          "right_fit_4.png p95 px 3.222 > 2.0",
+          "right_fit_5.png p95 px 4.789 > 2.0",
+          "right_fit_6.png p95 px 7.822 > 2.0",
+          "right_fit_7.png p95 px 6.813 > 2.0",
+          "right_fit_8.png p95 px 3.548 > 2.0",
+          "right_fit_9.png p95 px 2.945 > 2.0",
+          "right_fit_10.png p95 px 4.323 > 2.0",
+          "right_fit_11.png p95 px 4.042 > 2.0",
+          "right_fit p95 px 6.021 > 2.0",
+          "right_hold_0.png p95 px 7.164 > 2.0",
+          "right_hold_1.png p95 px 3.590 > 2.0",
+          "right_hold_2.png p95 px 8.341 > 2.0",
+          "right_hold_2.png p95 mm 4.427 > 4.0",
+          "right_hold_3.png p95 px 4.495 > 2.0",
+          "right_hold p95 px 7.449 > 2.0",
+          "head_check_0.png p95 px 2.458 > 2.0",
+          "head_check p95 px 2.458 > 2.0",
+          "left_check_0.png p95 px 2.637 > 2.0",
+          "left_check_1.png p95 px 4.597 > 2.0",
+          "left_check_2.png p95 px 5.730 > 2.0",
+          "left_check_3.png p95 px 4.062 > 2.0",
+          "left_check p95 px 5.256 > 2.0",
+          "right_check_0.png p95 px 6.051 > 2.0",
+          "right_check_1.png p95 px 4.067 > 2.0",
+          "right_check_2.png p95 px 9.294 > 2.0",
+          "right_check_2.png p95 mm 4.431 > 4.0",
+          "right_check_3.png p95 px 2.995 > 2.0",
+          "right_check p95 px 8.608 > 2.0",
+          "right_check p95 mm 4.099 > 4.0"
+        ],
+        "grid_p95_mm": 3.1113324666905564,
+        "known_pose_error": {
+          "head": {
+            "mm": 7.3000029887359155,
+            "deg": 0.5280288796711867
+          },
+          "left": {
+            "mm": 9.498351068025936,
+            "deg": 1.219780653799756
+          },
+          "right": {
+            "mm": 7.5700999479068605,
+            "deg": 0.8230701698433195
+          }
+        },
+        "head_check_mm": 2.1709233992811323,
+        "worst_wrist_hold_mm": 4.257271987068145
+      }
+    ]
+  }
+}

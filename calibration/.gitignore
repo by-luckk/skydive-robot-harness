@@ -1,0 +1,4 @@
+# Captures, measured poses and installation-specific profiles stay local.
+/rig-session*/
+/rig-extrinsics*.json
+/local/
