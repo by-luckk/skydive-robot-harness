@@ -1,0 +1,127 @@
+"use strict";
+const $ = id => document.getElementById(id);
+const video = $("video");
+const canvas = $("frames");
+const ctx = canvas.getContext("2d");
+const player = $("player");
+const repo = "https://github.com/by-luckk/skydive-robot-harness/blob/main/";
+const tasks = gallery.tasks;
+const seconds = t => Math.floor(t / 60) + ":" + String(Math.floor(t % 60)).padStart(2, "0");
+const trace = key => repo + "reference/" + key + "/turns.csv";
+const result = t => t.passed ? '<span class="pass">Passed</span>' : '<span class="fail">Failed</span>';
+let current;
+let speed = 1;
+
+for (const key of gallery.playlist) {
+  const task = tasks[key];
+  const button = document.createElement("button");
+  button.className = "item";
+  button.dataset.key = key;
+  button.innerHTML = '<img alt="" src="media/' + key + '.jpg"><span><strong>' + task.title +
+    '</strong><small>' + seconds(task.elapsed_ms / 1000) + ' · ' + result(task) + '</small></span>';
+  button.onclick = () => {
+    if (current !== task) load(key);
+    history.replaceState(null, "", "#" + key);
+    $("player").scrollIntoView({block:"nearest"});
+    start();
+  };
+  $("playlist").append(button);
+}
+for (const t of Object.values(tasks)) {
+  const row = $("records").insertRow();
+  for (const x of [t.title, result(t), t.points, t.steps + " / " + t.limit,
+    (t.elapsed_ms / 1000).toFixed(3), '<a href="' + trace(t.task) + '">' + t.submits + ' ↗</a>']) {
+    row.insertCell().innerHTML = x;
+  }
+}
+
+// One decoded frame drives all three views. The rectangles refer to the
+// 1920 × 1080 station recording, including its timestamp strip.
+function draw() {
+  if (video.readyState < 2) return;
+  ctx.drawImage(video,318,182,730,546,0,0,732,552);
+  ctx.drawImage(video,1250,162,352,264,736,0,368,274);
+  ctx.drawImage(video,1250,464,352,264,736,278,368,274);
+}
+function update() {
+  const t = video.currentTime || 0;
+  $("clock").textContent = seconds(t);
+  $("seek").value = t;
+  $("seek").style.setProperty("--played", (100000 * t / current.elapsed_ms) + "%");
+  const turns = current.turns;
+  let count = turns.findIndex(([ms]) => ms > Math.round(t * 1000));
+  if (count === -1) count = turns.length;
+  $("turn").textContent = count + " / " + turns.length;
+  $("cmd").textContent = count ? turns[count - 1][1] : "Waiting for input";
+  $("back").disabled = count === 0 && !t;
+  $("next").disabled = count === turns.length;
+  draw();
+}
+function load(key) {
+  video.pause();
+  current = tasks[key];
+  $("error").hidden = true;
+  $("title").textContent = current.title;
+  $("goal").textContent = current.goal;
+  $("trace").href = trace(key);
+  $("length").textContent = seconds(current.elapsed_ms / 1000);
+  $("seek").max = current.elapsed_ms / 1000;
+  for (const b of $("playlist").children) b.setAttribute("aria-current", b.dataset.key === key);
+  ctx.clearRect(0,0,canvas.width,canvas.height);
+  video.src = $("fallback").href = "media/" + key + ".mp4";
+  video.preload = "auto";
+  video.defaultPlaybackRate = speed;
+  video.playbackRate = speed;
+  video.load();
+  update();
+}
+function start() {
+  video.play().catch(err => {
+    if (err.name !== "AbortError") $("error").hidden = false;
+  });
+}
+function toggle() {
+  if (video.paused) start();
+  else video.pause();
+}
+function playing() {
+  player.classList.toggle("playing", !video.paused);
+  const action = video.paused ? "Play" : "Pause";
+  $("play").setAttribute("aria-label", action);
+  $("surface").setAttribute("aria-label", action + " replay");
+}
+function step(direction) {
+  video.pause();
+  const now = Math.round(video.currentTime * 1000);
+  const times = [0, ...current.turns.map(t => t[0])];
+  const target = direction > 0 ? times.find(t => t > now) : times.reverse().find(t => t < now);
+  if (target !== undefined) video.currentTime = target / 1000;
+  update();
+}
+$("back").onclick = () => step(-1);
+$("next").onclick = () => step(1);
+$("surface").onclick = $("play").onclick = toggle;
+$("seek").oninput = e => {video.currentTime = Number(e.target.value); update();};
+$("mode").onclick = () => {
+  $("mode").textContent = player.classList.toggle("desktop") ? "Cameras" : "Desktop";
+};
+$("speed").onclick = () => {
+  speed = speed === 8 ? 1 : speed * 2;
+  video.playbackRate = speed;
+  $("speed").textContent = speed + "×";
+};
+$("full").onclick = () => {
+  if (document.fullscreenElement) document.exitFullscreen();
+  else if (player.requestFullscreen) player.requestFullscreen();
+  else if (video.webkitEnterFullscreen) video.webkitEnterFullscreen();
+};
+if (!player.requestFullscreen && !video.webkitEnterFullscreen) $("full").remove();
+video.onerror = () => { $("error").hidden = false; };
+video.onplay = video.onpause = playing;
+video.onloadeddata = video.ontimeupdate = video.onseeked = video.onended = update;
+if (video.requestVideoFrameCallback) {
+  const render = () => { update(); video.requestVideoFrameCallback(render); };
+  video.requestVideoFrameCallback(render);
+}
+const entry = location.hash.slice(1);
+load(gallery.playlist.includes(entry) ? entry : gallery.playlist[0]);
