@@ -1,0 +1,69 @@
+.intro{padding:38px 0 29px}
+.intro .headline{font-weight:620;color:var(--ink)}
+:lang(zh-CN) h1,:lang(zh-CN) h2,:lang(zh-CN) h3{letter-spacing:-.025em}
+#language{color:#70402f;font-weight:550}
+.film{aspect-ratio:2;position:relative}
+#start{position:absolute;inset:0 0 18%;display:grid;place-items:center;padding-top:8%}
+#start:hover .bigplay{transform:scale(1.08)}
+#start[hidden]{display:none}
+.strip,.titleline,#tasks,#breakdown,.markers{display:flex;align-items:center}
+.strip{gap:18px;padding:0 18px;height:48px;border-top:1px solid #ffffff27;font:13px var(--mono);color:#f4f4f4}
+.strip button{height:100%;min-width:25px}
+.strip button:hover,.strip a:hover{color:#ffae8b}
+.strip button:disabled{opacity:.35;cursor:default}
+.strip a{margin-left:auto;white-space:nowrap}
+#prev,#next{font:23px Arial}
+#code{color:#ffc8ae;letter-spacing:1px}
+#first,#last{font:14px -apple-system,BlinkMacSystemFont,sans-serif}
+#first{padding-left:20px;border-left:1px solid #ffffff27;height:18px}
+#workspace{scroll-margin-top:18px}
+.caption{margin-top:20px}
+.titleline{gap:14px;flex-wrap:wrap}
+#status{border-radius:5px;padding:4px 9px}
+#status.pass{background:#e1f2e7}
+#status.fail{background:#ffe6d8}
+#details{font:13px/1.65 var(--mono);color:#674835;margin-top:10px}
+#why{font-size:15px}
+aside{min-width:0}
+#tasks{gap:5px;margin-bottom:10px}
+#tasks button{font-size:13px;font-weight:530;border-radius:6px;background:#eeeee9;padding:8px 3px;flex:1 0 auto}
+#tasks button[aria-pressed=true]{color:white;background:var(--ink)}
+#tasks button:hover{box-shadow:inset 0 0 0 1px #888}
+.filters select{min-width:0;padding:9px 5px}
+#initial{flex:1}
+#playlist{max-height:433px;grid-auto-rows:max-content;gap:4px}
+.item{width:100%;min-width:0}
+.item img{width:74px}
+.item span{text-overflow:ellipsis;overflow:hidden}
+.item strong{font-size:15px}
+.item small{font-size:11.5px}
+.item .pass,.item .fail{font-size:12px}
+#empty{padding:15px}
+.lower{margin-top:45px}
+#breakdown{gap:24px;margin:28px 0;align-items:stretch}
+#breakdown article{flex:1;padding:17px 0;border-top:2px solid var(--ink)}
+#breakdown p{font-size:15px}
+#breakdown h3{font-size:21px}
+#breakdown strong{font:560 34px/1.7 -apple-system,BlinkMacSystemFont,Arial,sans-serif;letter-spacing:-1.2px}
+#breakdown small{font:15px var(--mono);margin-left:14px;color:#746a65}
+.markers{gap:8px;margin-top:16px;flex-wrap:wrap}
+.markers button{border-radius:6px;padding:6px 9px;font-size:13px;font-weight:500;background:#eeeee9}
+.markers button:hover{background:#ffe6d8}
+.method{border-top:1px solid var(--line);padding-top:30px;margin-top:17px}
+@media(max-width:1060px){#playlist{max-height:365px}}
+@media(max-width:960px){#playlist{max-height:332px}#breakdown{gap:16px}.filters select{flex:1}#start{inset:0 10% 19%}}
+@media(max-width:740px){#breakdown{flex-direction:column;gap:6px}#breakdown article{width:100%}}
+@media(max-width:640px){
+ .intro{padding:23px 0}
+ .intro p{font-size:15px}
+ .strip{gap:9px;font-size:12px;padding:0 10px;height:42px}
+ #first,#last{font-size:12px}
+ #first{padding-left:10px}
+ #playlist{max-height:302px}
+ #tasks button{padding:10px 3px}
+ #start{padding-top:3%;inset:0 35% 24%}
+ .titleline{gap:8px}
+ .caption h2{font-size:21px}
+ .filters #initial{max-width:65%}
+}
+@media(max-width:385px){.strip{gap:5px;font-size:11px}.strip button{min-width:18px}#first{padding-left:5px}#language{font-size:12px}.github{padding:6px}}
