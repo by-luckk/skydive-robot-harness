@@ -3,3 +3,5 @@
 *.mp4 binary
 *.webp binary
 *.pdf binary
+/tabletop/Assets/**/*.msh binary
+/tabletop/Assets/**/*.png binary

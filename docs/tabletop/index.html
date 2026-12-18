@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>X5 Tabletop · Articulation &amp; cloth — Robot Harness</title>
+<meta name="description" content="96 simulated dual-arm experiments with hinged doors, sliding drawers and deformable shirts. Explore successes and failures from three on-robot cameras.">
+<link rel="icon" href="../mark.svg">
+<link rel="stylesheet" href="../site.css?latest=55">
+<link rel="stylesheet" href="tabletop.css">
+<script defer src="episodes.js"></script>
+<script defer src="tabletop.js"></script>
+</head>
+<body>
+<header><nav class="wrap">
+  <a class="brand" href="../index.html"><img src="../mark.svg" alt="" width="30" height="30">Robot Harness</a>
+  <div class="experiments"><a href="../index.html">RoboDojo</a><a href="./index.html" aria-current="page">X5 Tabletop</a></div>
+  <a href="#results" data-zh="结果">Results</a>
+  <button id="language" lang="zh-CN">中文</button>
+  <a class="github" href="https://github.com/by-luckk/skydive-robot-harness/tree/main/tabletop">GitHub ↗</a>
+</nav></header>
+<main class="wrap">
+  <div class="intro">
+    <h1><span class="headline" data-zh="家具操作">Articulation</span> <span>×</span> <span class="headline" data-zh="柔性衣物">Cloth</span></h1>
+    <p data-zh="双臂 X5 的 96 次仿真。RUA 视觉脚本根据头部和双腕画面控制动作，所有失败样例均保留。">Two X5 arms, three onboard cameras. A scripted RUA controller runs all 96 trials, including the failures.</p>
+  </div>
+  <noscript>Enable JavaScript to browse all 96 runs or <a href="media/C07.mp4">watch a three-fold replay</a>.</noscript>
+  <div id="workspace" class="gallery">
+    <section aria-label="Replay">
+      <div class="player">
+        <div class="film">
+          <video id="movie" controls playsinline muted preload="auto" aria-label="Three camera views"></video>
+          <button id="start" aria-label="Play"><span class="bigplay"></span></button>
+        </div>
+        <div class="strip">
+          <button id="prev" aria-label="Previous replay">‹</button><span id="code"></span><button id="next" aria-label="Next replay">›</button>
+          <button id="first" data-zh="初态">Start</button><button id="last" data-zh="末帧">Final frame</button>
+          <button id="rate">1×</button>
+          <a id="mp4">MP4 ↗</a>
+        </div>
+      </div>
+      <div aria-live="polite" class="caption">
+        <div class="titleline"><h2 id="name"></h2><span id="status"></span></div>
+        <div id="details"></div><p id="why"></p>
+      </div>
+    </section>
+    <aside>
+      <h2><b data-zh="实验回放">Replay library</b><span id="count"></span></h2>
+      <div id="tasks" role="group" aria-label="Task"></div>
+      <div class="filters"><select id="initial" aria-label="Starting condition"></select><select id="outcome" aria-label="Outcome">
+       <option value="" data-zh="所有结果">All results</option><option value="pass" data-zh="通过">Passed</option><option value="fail" data-zh="未通过">Failed</option>
+      </select></div>
+      <div id="playlist"></div>
+      <p id="empty" hidden data-zh="没有符合条件的回放，请调整筛选项。">No matching trials. Change a filter to see more.</p>
+    </aside>
+  </div>
+  <section class="lower" id="results">
+    <h2 data-zh="各任务通过情况">Results by task</h2>
+    <p data-zh="选择下面的样例可跳到对应回放。时长为仿真时间，三路画面分别来自头部、左腕和右腕。">Choose an example below to jump to its replay. The clock follows simulation time. Left is the head view, upper right the left wrist, lower right the right wrist.</p>
+    <div id="breakdown"></div>
+    <div class="method">
+     <div><h3 data-zh="谁在控制">Who acts</h3><p data-zh="Astra 用于编写和调试策略。运行时由 RUA 脚本读取目标、RGB、标定和机器人状态，计算动作。此页未评测 SkyDive 自主操作。">Astra helped develop and debug the policy. At runtime, RUA scripts use the goal, RGB images, calibration and robot readings. SkyDive autonomy was not evaluated here.</p></div>
+     <div><h3 data-zh="家具通过条件">Opening a fixture</h3><p data-zh="同一只手两指都要夹住把手。撤手后抽屉保留至少 90% 行程，柜门至少打开 30°。每个抽屉测一次，每种柜门测三个初态。">Both fingers on at least one hand must grip the handle. After release, drawers must retain 90% of travel and doors at least 30°. Each drawer has one start, each door design three.</p></div>
+     <div><h3 data-zh="衣物通过条件">Folding a shirt</h3><p data-zh="双手实际带起布料，先左后右，再把下摆折向领口，撤手后紧凑稳定。NeDO 接收夹爪运动，布料反力不回传。严格领口对齐等附加检查为 0/20。">Both hands lift cloth on every fold. Left side, right side, then hem toward collar. The bundle must stay compact after release. NeDO cloth forces do not feed back to the arms. The stricter alignment test passed 0/20.</p></div>
+    </div>
+    <a class="more" href="https://github.com/by-luckk/skydive-robot-harness/blob/main/tabletop/episodes.csv" data-zh="逐轮指标与视频校验值 ↗">Per-trial metrics and checksums ↗</a>
+  </section>
+</main>
+<footer class="wrap"><span>RUA · X5 Tabletop</span><a href="../index.html" data-zh="返回 RoboDojo ↗">Back to RoboDojo ↗</a></footer>
+</body></html>

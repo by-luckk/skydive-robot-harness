@@ -161,3 +161,23 @@ td button:hover{color:#ae3c14;text-decoration:underline}
   .filters select{max-width:43%}
   td:nth-child(2){font-size:11px;color:var(--muted)}
 }
+
+/* Keep the two experiments distinct at every viewport. */
+.experiments{display:flex;align-items:center;gap:3px;padding:4px;border:1px solid var(--line);border-radius:10px;background:#eeeee9;white-space:nowrap}
+.experiments a{padding:6px 14px;border-radius:7px;color:#575951;font-weight:550}
+.experiments a[aria-current=page]{background:white;box-shadow:0 1px 4px #191b1f1a;color:var(--ink)}
+.experiments a:hover{color:#a33314;text-decoration:none}
+@media(max-width:960px){
+  nav{gap:16px}
+  nav a[href="#protocol"]{display:none}
+}
+@media(max-width:810px){
+  nav{gap:10px}
+  nav a[href="#results"]{display:none}
+  .experiments a{padding:6px 10px}
+}
+@media(max-width:650px){
+  nav{height:auto;padding:14px 0;flex-wrap:wrap;gap:12px}
+  .experiments{order:5;width:100%;font-size:14px}
+  .experiments a{flex:1;text-align:center}
+}

@@ -4,7 +4,7 @@
 
 **Two simulated arms, three camera views, one command at a time.**
 
-[Explore 54 tasks](https://by-luckk.github.io/skydive-robot-harness/) · [Selected runs](latest/) · [MIT](LICENSE) · [Reproduce](#reproduce) · [Run Skydive](guides/running.md#live-skydive) · [GPU setup](WORKER.md) · [Camera calibration](calibration/)
+[X5 Tabletop · 96 trials](https://by-luckk.github.io/skydive-robot-harness/tabletop/) · [Explore 54 tasks](https://by-luckk.github.io/skydive-robot-harness/) · [Selected runs](latest/) · [MIT](LICENSE) · [Reproduce](#reproduce) · [Run Skydive](guides/running.md#live-skydive) · [GPU setup](WORKER.md) · [Camera calibration](calibration/)
 
 [![Two ARX X5 arms nest three bowls, seen from the head and both wrists. Open the interactive replay.](validation/stack-bowls.webp)](https://by-luckk.github.io/skydive-robot-harness/#stack_bowls)
 
@@ -23,6 +23,12 @@ The [Skydive gallery](https://by-luckk.github.io/skydive-robot-harness/) covers 
 Use the arrows to step through the commands or switch to **Desktop** to see the full observation. The [manifest](latest/episodes.csv) records the version, seed, layout, score, time and video checksum. [Selection and timing](guides/gallery.md) · [Command traces](latest/commands/)
 
 中文速览 · [查看 54 个 Skydive 任务](https://by-luckk.github.io/skydive-robot-harness/)。每项优先展示最近一次成功，未通过的保留最近一次完整尝试。下方复现命令对应原始十题固定布局实验。
+
+## X5 Tabletop
+
+[Open the second gallery](https://by-luckk.github.io/skydive-robot-harness/tabletop/) to compare **52/64 drawers**, **11/12 hinged doors** and **16/20 three-fold shirts**. Filter all 96 trials by starting condition and outcome. These simulations use RUA visual scripts at runtime and have separate scores from the Skydive runs above.
+
+[Run the bundled cabinet scene](tabletop/) · [Trial data](tabletop/episodes.csv) · [中文说明](tabletop/README.zh-CN.md)
 
 ## Reproduce
 

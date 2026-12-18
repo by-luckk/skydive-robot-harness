@@ -1,0 +1,10 @@
+Dual ARX X5 in RUA Twin, derived from RoboDojo assets release 2026.12.01.
+Official asset revision 7289160159f99f9a65d3dc56921b053e14676326, Apache-2.0 (../LICENSE).
+https://huggingface.co/datasets/RoboDojo-Benchmark/RoboDojo/tree/7289160159f99f9a65d3dc56921b053e14676326/Assets/Robots/x5
+The URDF and YAML describe the original joints and mounts. Visual meshes
+and wood texture were converted and reduced. Refer to source-sha256.json.
+Reference configuration and license in official/ from RoboDojo main revision
+1c1755931445fa74c4ccf3a6dcd240fc9bf2f85e (MIT).
+https://github.com/RoboDojo-Benchmark/RoboDojo
+The MuJoCo port, contact approximations and desktop controls are local to RUA.
+URDF and YAML whitespace normalized for this distribution. Source hashes refer to the original files.

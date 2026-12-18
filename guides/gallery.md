@@ -4,9 +4,14 @@ The [project page](https://by-luckk.github.io/skydive-robot-harness/) is a stati
 
 ```bash
 python3 tools/gallery.py --check
+python3 tools/tabletop_gallery.py --check
 ```
 
 Open [docs/index.html](../docs/index.html) directly in Chrome after cloning. HTTP servers need byte-range support for command seeking. The page uses local assets and native browser video decoding.
+
+## X5 Tabletop
+
+The [second gallery](../docs/tabletop/index.html) shows all 96 scripted trials in a separate player. Use [tabletop/episodes.csv](../tabletop/episodes.csv) as the source of truth and run `python3 tools/tabletop_gallery.py` after updating the evidence. These runs must never be added to the Skydive selection. Each MP4 and its thumbnail are named after the episode ID. Links such as `tabletop/#C07` open an individual replay.
 
 ## Selection and timing
 

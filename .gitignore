@@ -7,3 +7,4 @@ native/
 results/
 .env*
 worker.env
+/tabletop/private/
